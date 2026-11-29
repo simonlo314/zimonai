@@ -1973,3 +1973,9 @@ test("Wevo report preserves native electronics-materials terminology",()=>{
  const terms={"zh-tw":["接下來","考慮","配方","萬歐元","歐元","首批樣品","開始","縮短","物流據點","新加坡廠","新加坡","大士","電子材料","灌封料","灌封材料","黏著劑","密封材料","導熱配方","介電行為","牌號","在地生產","在地製造","區域供應","亞太","提高產量","穩定交付","就近生產","生產據點","材料供應","電子組件","年產噸數","實測成績","應用確認"],"zh-cn":["接下来","考虑","配方","万欧元","欧元","首批样品","开始","缩短","物流职能","批准","披露","新加坡工厂","新加坡","大士","电子材料","灌封料","灌封材料","胶粘剂","密封材料","导热配方","介电性能","牌号","区域供应","亚太","逐步提高","稳定交付","就近采购","生产来源","材料供应","电子组件","元器件","年度吨位","材料体系","区位优势","生产环节"]};
  for(const [locale,words]of Object.entries(terms))for(const term of [...words,...["Wevo","WEVO","Tuas","JTC"]]){const text=term+"。";const result=protectCjkText(text,locale);assert.ok(result.includes(">"+text+"</span>"),locale+term);assert.equal(removeProtectionMarkup(result),text);}
 });
+
+
+test("Inrush guide preserves native start-up terminology",()=>{
+ const terms={"zh-tw":["湧入電流","湧入峰值","冷啟動","冷態","熱敏電阻","負溫度係數","負溫度係數熱敏電阻（NTC）","限流電路","限流效果","限流方式","重新上電","上電","啟動條件","啟動情境","初始狀態","初始溫度","斷電間隔","冷卻時間","輸出負載","交流相位","切換方式","正常運作電流","典型值","峰值","安培數","安培","供電線路","保護裝置","斷路器","判定條件","重啟","受熱","限流","電阻","欄位名稱","欄位","最大值","元件","輸入電流","電流波形","樣品實測值","實測值","啟動瞬間","安裝評估","正常輸入電流","開關安排"],"zh-cn":["浪涌电流","输入浪涌电流","浪涌峰值","冷启动","冷态","热敏电阻","负温度系数","负温度系数热敏电阻（NTC）","限流电路","限流能力","限流方案","重新上电","上电","启动条件","启动场景","初始状态","初始温度","断电间隔","冷却时间","输出负载","交流相位","切换方式","稳定工作","典型值","峰值","安培数","安培","供电线路","保护器件","断路器","验收判据","重启","阻值","限流","表头","规格栏","最大值","时间尺度","输入电流","电流波形","样品实测值","实测值","启动瞬间","安装评估","正常输入电流","开关安排"]};
+ for(const [locale,words]of Object.entries(terms))for(const term of [...words,...["XP Power","VER24","NTC","TDK","+25°C","240 VAC","100 VAC","60 A","0.6 A"]]){const text=term+"。";const result=protectCjkText(text,locale);assert.ok(result.includes(">"+text+"</span>"),locale+term);assert.equal(removeProtectionMarkup(result),text);}
+});

@@ -7,6 +7,71 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: compare adapter inrush current under the intended start-up conditions.
+  // Related questions: peak versus operating current; voltage and temperature; cold versus restart; multiple units; purchase evidence.
+  {
+  "id": "knowledge-power-adapter-inrush-current",
+  "key": "powerAdapterInrushCurrent",
+  "contentType": "industry-knowledge",
+  "slug": "knowledge/power-adapter-inrush-current",
+  "category": "product-transport-documents",
+  "products": [
+    "power-adapter",
+    "charger"
+  ],
+  "markets": [
+    "global"
+  ],
+  "keywords": {
+    "en": [
+      "power adapter inrush current",
+      "cold start current specification",
+      "power supply restart conditions"
+    ],
+    "zh-tw": [
+      "電源適配器湧入電流",
+      "冷啟動電流規格",
+      "重新上電條件"
+    ],
+    "zh-cn": [
+      "电源适配器浪涌电流",
+      "冷启动电流规格",
+      "重新上电条件"
+    ]
+  },
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "image": "/assets/editorial-california-maedbs-charger.jpg",
+  "imageWidth": 1028,
+  "imageHeight": 1200,
+  "imageCrop": {
+    "card": "52% 76%",
+    "article": "50% 74%",
+    "mobile": "54% 72%"
+  },
+  "photo": {
+    "photographer": "Fortal Fototeca",
+    "page": "https://www.pexels.com/photo/close-up-photo-of-white-adaptor-14468975/",
+    "license": "https://www.pexels.com/license/"
+  },
+  "sources": [
+    {
+      "publisher": "XP Power",
+      "title": "VER24 series datasheet — 8 July 2025, input specifications on page 2",
+      "url": "https://www.xppower.com/storage/portals/0/pdfs/SF_VER24.pdf"
+    },
+    {
+      "publisher": "RECOM",
+      "title": "Inrush Current – A Guide to the Essentials — 17 June 2020",
+      "url": "https://recom-power.com/en/knowledgebase/media-center/rec-n-inrush-current--a-guide-to-the-essentials-119.html"
+    },
+    {
+      "publisher": "TDK Electronics",
+      "title": "Always on the safe side — NTC temperature behaviour, 19 August 2016",
+      "url": "https://www.tdk-electronics.tdk.com/en/373562/tech-library/articles/applications-cases/applications-cases/always-on-the-safe-side/761864"
+    }
+  ]
+},
   // Search intent: understand Wevo Singapore production start and regional materials supply.
   // Related questions: event date; materials produced; engineering significance; ramp-up; delivery evidence.
   {
@@ -2057,7 +2122,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-11-28",
+  "featuredReviewedThrough": "2026-11-29",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5251,6 +5316,56 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      powerAdapterInrushCurrent: {
+  "topic": "Input current at switch-on",
+  "published": "29 November 2026",
+  "readTime": "5 min read",
+  "title": "Power-adapter inrush current: read the start-up conditions",
+  "description": "Compare adapter inrush specifications with their input voltage, temperature and restart conditions. Learn why a cold-start peak needs context before procurement approval.",
+  "imageAlt": "A white plug-in power adapter on a yellow background, with its metal pins visible.",
+  "imageCaption": "Product-category photograph by Fortal Fototeca, via Pexels. This is not the VER24 adapter discussed below, a current measurement or a ZIMONAI inspection. The existing photograph is resized and compressed, with layout crops only.",
+  "answer": "An inrush-current specification describes the brief input-current demand when a power adapter is energised, distinct from its normal operating current [[source:2]]. A published cold-start value applies to stated conditions; XP Power’s VER24 table, for example, identifies both voltage and temperature [[source:1]]. Overseas buyers need that context when comparing models or planning how equipment will restart. ZIMONAI’s editorial view is to agree on the required start-up scenario before ranking peak amperes, then ask for evidence that connects the offered model to that scenario.",
+  "takeaways": [
+    "Keep a start-up peak separate from normal input current and output current.",
+    "Read the test voltage, temperature and cold-start qualification beside the number.",
+    "A restart requirement needs its own evidence and agreed acceptance criteria."
+  ],
+  "sections": [
+    {
+      "title": "Read the complete specification row",
+      "paragraphs": [
+        "XP Power’s VER24 datasheet lists 60 A in the maximum inrush-current column, at 240 VAC, cold start and +25°C. The same table lists a maximum input current of 0.6 A at 100 VAC [[source:1]]. These are different quantities under different conditions, so their ratio is not a useful purchasing comparison.",
+        "A useful quotation preserves the column heading, units and notes. “60 A inrush” on its own loses information about whether the number is a maximum, a typical value or a measurement from one sample. It also leaves the operating conditions unspecified.",
+        "ZIMONAI recommends recording the exact model and specification revision beside the requirement. When two suppliers use different test conditions, ask for comparable evidence before concluding that the lower number represents a better fit. A missing condition is a question to resolve, not proof of a defective product."
+      ]
+    },
+    {
+      "title": "Cold start and restart are separate questions",
+      "paragraphs": [
+        "TDK explains that an NTC thermistor has higher resistance when cold and lower resistance when hot. Its ability to limit current therefore depends on temperature and the time available to cool after power is removed [[source:3]]. This describes one limiting method; it does not identify the circuit inside every adapter.",
+        "For a buyer, the distinction matters when equipment may be switched off and back on before it returns to its initial state. Ask the supplier which start-up conditions the offered specification covers and whether the intended interruption-and-restart scenario has been assessed. The word “cold” should not disappear between the original datasheet and the purchase specification.",
+        "A proposed evidence record can identify the input voltage, initial temperature, time without power, output load and switching method. Where AC phase is controlled, retain that setting too. These are ZIMONAI’s review questions for the supplier’s procedure, not instructions for conducting a mains test or a universal test standard."
+      ]
+    },
+    {
+      "title": "Approve the intended installation, not just one peak",
+      "paragraphs": [
+        "RECOM notes that several supplies on the same line can still create a combined inrush problem even when each has its own limiting circuit [[source:2]]. A single-adapter specification therefore leaves a separate installation question when many units start together.",
+        "Describe the number of adapters, the intended switching arrangement and the required restart behaviour to the responsible engineer. Ask for an assessment using the actual protective devices and application conditions. Dividing a circuit-breaker rating by a quoted inrush peak is not a substitute for that assessment.",
+        "For procurement acceptance, retain the current waveform or relevant report, its time scale, the tested model and the decision criteria. A sample result supports the tested configuration; later component substitutions or production changes need their own review. The practical aim is a traceable start-up requirement that survives a supplier or model change, rather than a bare ampere figure copied into an order."
+      ]
+    }
+  ],
+  "checklist": [
+    "Are the exact adapter model and specification revision identified?",
+    "Is the figure a maximum, typical value or measured sample result?",
+    "Are input voltage, temperature and cold-start conditions retained?",
+    "Does the evidence cover the intended power-off interval and restart behaviour?",
+    "Has simultaneous operation been assessed for the actual installation?",
+    "Are the waveform, test conditions and acceptance criteria traceable?"
+  ],
+  "limitsText": "Sources checked on 29 November 2026. The VER24 example is a reading of the manufacturer’s 8 July 2025 datasheet, not a ZIMONAI test or a universal charger limit. The cited NTC explanation does not establish that VER24 or another quoted adapter uses that circuit. Documentation suggestions are editorial guidance; electrical safety, protective-device selection, market approval and production consistency require their own evidence. Mains testing belongs with qualified personnel and an appropriate procedure."
+},
       wevoSingaporeElectronicsMaterials: {
   "topic": "Electronics materials",
   "published": "28 November 2026",
@@ -9891,6 +10006,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      powerAdapterInrushCurrent: {
+  "topic": "上電時的輸入電流",
+  "published": "2026 年 11 月 29 日",
+  "readTime": "閱讀約 5 分鐘",
+  "title": "電源適配器湧入電流：先看啟動條件",
+  "description": "電源適配器規格書中的湧入電流，應連同輸入電壓、溫度及冷啟動條件閱讀。釐清重新上電情境，讓採購比較有共同依據。",
+  "imageAlt": "黃色背景上的白色插牆式電源適配器，金屬插腳清楚可見。",
+  "imageCaption": "產品類別示意照片，由 Fortal Fototeca 拍攝，來源為 Pexels。圖中並非本文舉例的 VER24，也不是電流量測或 ZIMONAI 查核現場；沿用既有尺寸調整與壓縮，僅配合版面裁切。",
+  "answer": "湧入電流規格描述電源適配器接通電源時的短暫輸入電流需求，與正常運作電流不同 [[source:2]]。原廠標示的冷啟動數值有其適用條件，例如 XP Power 的 VER24 規格表就同時註明電壓與溫度 [[source:1]]。海外買家在比較型號或規劃設備重新上電時，需要保留這些條件，才能判斷資料是否回答實際需求。ZIMONAI 的判讀是，先約定必須涵蓋的啟動情境，再比較峰值與佐證紀錄，比單看安培數更有採購意義。",
+  "takeaways": [
+    "啟動瞬間的峰值、正常輸入電流與輸出電流，應分開閱讀。",
+    "數字旁的電壓、溫度及冷啟動註記，是規格的一部分。",
+    "重新上電的需求，應有對應證據與驗收條件。"
+  ],
+  "sections": [
+    {
+      "title": "把數字連同欄位一起讀",
+      "paragraphs": [
+        "XP Power 的 VER24 規格書在湧入電流的最大值欄列出 60 A，條件為 240 VAC、冷啟動及 +25°C；同一表格的輸入電流最大值則為 0.6 A，條件是 100 VAC [[source:1]]。兩列的量測項目與條件不同，直接計算倍數並不能幫助採購比較。",
+        "報價附件應保留欄位名稱、單位與註記。單獨列出湧入電流 60 A，會失去最大值、典型值或單一樣品讀值的區別，也無法看出適用的啟動條件。",
+        "ZIMONAI 建議把完整型號及規格書版次與需求一起保存。兩家供應商若使用不同條件，先取得可比較的資料，再判斷較低的峰值是否更符合用途。條件缺漏代表仍有問題需要釐清，不宜直接視為產品缺陷。"
+      ]
+    },
+    {
+      "title": "冷啟動：確認初始狀態",
+      "paragraphs": [
+        "TDK 說明，負溫度係數熱敏電阻（NTC）在冷態時電阻較高，受熱後電阻下降；限流效果因此與溫度及斷電後的冷卻時間有關 [[source:3]]。這是在解釋一種限流方式，不代表每款適配器都採用相同電路。",
+        "設備若可能關閉後很快重新上電，採購就需要知道供應商的資料涵蓋哪種初始狀態，以及預定的斷電與重啟情境是否已評估。原始規格書中的冷啟動限定，不應在整理採購規格時被省略。",
+        "可請供應商在佐證紀錄中交代輸入電壓、初始溫度、斷電間隔、輸出負載及切換方式；若測試有控制交流相位，也應保留該設定。這是 ZIMONAI 對文件審閱的建議，不是市電測試操作指引，也不是所有產品共用的測試標準。"
+      ]
+    },
+    {
+      "title": "讓採購條件對回實際安裝",
+      "paragraphs": [
+        "RECOM 提醒，多台電源接在同一供電線路時，即使各自有限流電路，合併的湧入電流仍可能造成問題 [[source:2]]。因此，多台設備同時啟動的安裝安排，還需要單台規格以外的評估。",
+        "買家可把適配器數量、預定切換方式與重啟需求交給負責的工程人員，請其依實際保護裝置及使用條件評估。把斷路器額定電流除以某個湧入峰值，無法取代這項工作。",
+        "採購驗收應保留電流波形或相關報告、時間刻度、受測型號及判定條件。樣品結果支持的是受測配置；後續零件替換或量產變更，仍須另外審閱。讓啟動需求與證據可以追溯，換供應商或替代型號時，才不會只剩訂單上的一個安培數。"
+      ]
+    }
+  ],
+  "checklist": [
+    "完整型號與規格書版次",
+    "最大值、典型值或樣品實測值的區別",
+    "輸入電壓、溫度與冷啟動條件",
+    "預定斷電間隔與重新上電的證據",
+    "多台同時啟動的安裝評估",
+    "可追溯的波形、測試條件與驗收依據"
+  ],
+  "limitsText": "資料核對截至 2026 年 11 月 29 日。VER24 例子來自原廠 2025 年 7 月 8 日版規格書，屬文件閱讀，不是 ZIMONAI 實測或通用充電器限值。NTC 原理說明並未證明 VER24 或其他報價產品採用該電路。文件建議為編輯判讀；電氣安全、保護裝置選用、市場准入及量產一致性，仍需各自對應的證據。市電測試應由合格人員依適當程序執行。"
+},
       wevoSingaporeElectronicsMaterials: {
   "topic": "電子材料供應",
   "published": "2026 年 11 月 28 日",
@@ -14492,6 +14657,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      powerAdapterInrushCurrent: {
+  "topic": "上电瞬间的输入电流",
+  "published": "2026 年 11 月 29 日",
+  "readTime": "阅读约 5 分钟",
+  "title": "电源适配器浪涌电流：比较启动条件",
+  "description": "读懂电源适配器输入浪涌电流的电压、温度和冷启动限定，并将重新上电需求纳入采购记录，避免只按峰值大小比较型号。",
+  "imageAlt": "白色插墙式电源适配器置于黄色背景前，金属插脚清晰可见。",
+  "imageCaption": "产品类别示意照片，摄影者为 Fortal Fototeca，来源为 Pexels。画面不是本文讨论的 VER24、电流测试或 ZIMONAI 核查现场；保留既有缩放与压缩，仅进行版面裁切。",
+  "answer": "适配器的输入浪涌电流，指接通电源时短暂出现的电流需求，与稳定工作时的输入电流应分别理解 [[source:2]]。规格中的冷启动数值需要结合条件阅读，XP Power 的 VER24 表格便注明了输入电压和温度 [[source:1]]。对于海外采购团队，这些限定关系到型号比较是否公平，也关系到设备重新上电的需求是否得到覆盖。ZIMONAI 的编辑判断是，采购文件应先明确启动场景，再把峰值和相应证据对应起来，单独一个安培数不足以支撑选型。",
+  "takeaways": [
+    "启动峰值、正常输入电流和输出电流属于不同信息。",
+    "比较数据时，保留电压、温度及冷启动限定。",
+    "重新上电场景需要单独核对证据与验收要求。"
+  ],
+  "sections": [
+    {
+      "title": "先辨认数值所在的规格栏",
+      "paragraphs": [
+        "VER24 原厂规格表把 60 A 列在输入浪涌电流的最大值栏，注明 240 VAC、冷启动、+25°C；输入电流一行则是最大 0.6 A，条件为 100 VAC [[source:1]]。两项的含义和条件均不同，用两者的倍数来评价产品并不合适。",
+        "收到报价资料时，应连同表头、单位和注释保存。供应商只列出浪涌电流 60 A，采购就无法判断这是最大值、典型值，还是某次样品测试的读数，也不知道对应什么启动状态。",
+        "ZIMONAI 建议将完整型号与规格版本写入比较记录。面对不同条件下的两组数据，先补齐共同的比较依据，再讨论哪款适配器更适合项目。资料不完整是一项待澄清问题，本身不能作为产品存在缺陷的结论。"
+      ]
+    },
+    {
+      "title": "冷启动：对应初始状态",
+      "paragraphs": [
+        "负温度系数热敏电阻（NTC）是限流方案之一。TDK 的技术说明指出，这种器件在冷态下阻值较高，温度升高后阻值降低，因此限流能力会受到温度及断电后冷却时间的影响 [[source:3]]。了解这一原理，并不等于已经确认某款适配器的内部方案。",
+        "如果应用中可能短暂断电后立即恢复供电，就应向供应商说明这一场景，并询问现有证据是否覆盖。采购规格从原厂资料整理而来时，应保留冷启动条件，避免把一次初始状态下的数值变成对所有重启情形的承诺。",
+        "建议的记录要素包括输入电压、初始温度、断电间隔、输出负载及切换方式；试验若控制了交流相位，也应注明设置。这些要素用于审阅供应商的测试程序，属于 ZIMONAI 编辑建议，并非带电测试步骤或统一检测标准。"
+      ]
+    },
+    {
+      "title": "从单台参数走向安装要求",
+      "paragraphs": [
+        "RECOM 指出，多台电源接入同一供电线路后，即便每台都有限流措施，合并的启动电流仍可能带来问题 [[source:2]]。当项目要求多台设备同时启动时，单台适配器的参数只是评估所需信息的一部分。",
+        "把设备数量、开关安排和恢复供电要求提供给负责的工程人员，请其结合实际保护器件和应用条件判断。直接用断路器额定电流除以浪涌峰值，无法得出可靠的安装数量结论。",
+        "采购档案应留存电流波形或相关报告、时间尺度、受测型号以及验收判据。样品结果对应特定配置，后续更换元器件或调整生产版本仍需复核。形成可追溯的启动要求，才能在更换供应商或采用替代型号时继续使用同一套判断依据。"
+      ]
+    }
+  ],
+  "checklist": [
+    "完整型号和规格版本",
+    "最大值、典型值与样品实测值的区别",
+    "输入电压、温度和冷启动条件",
+    "断电间隔与重新上电的对应证据",
+    "多台同时启动的实际安装评估",
+    "可追溯的波形、测试条件和验收判据"
+  ],
+  "limitsText": "资料核对日期为 2026 年 11 月 29 日。VER24 示例依据原厂 2025 年 7 月 8 日版规格书，仅用于说明读表方法，并非 ZIMONAI 实测或通用限值。文中的 NTC 原理不能用于断言 VER24 或其他产品采用相同电路。文件建议属于编辑判断；电气安全、保护器件选型、市场准入和批量一致性需另有证据。涉及市电的测试应交由合格人员依适当程序完成。"
+},
       wevoSingaporeElectronicsMaterials: {
   "topic": "电子材料供应",
   "published": "2026 年 11 月 28 日",
