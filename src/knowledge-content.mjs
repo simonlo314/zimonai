@@ -7,6 +7,80 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: understand ADI fiscal 2026 results and the supply implications of its FY2027 capital spending plan.
+  // Related questions: growth beyond AI; spending versus available capacity; manufacturing bottlenecks; part-level delivery; follow-up milestones.
+  {
+  "id": "knowledge-adi-fiscal-2026-capacity-spending",
+  "key": "adiFiscal2026CapacitySpending",
+  "contentType": "current-affairs",
+  "slug": "knowledge/adi-fiscal-2026-capacity-spending",
+  "category": "commercial-risk",
+  "products": [
+    "general"
+  ],
+  "markets": [
+    "global"
+  ],
+  "keywords": {
+    "en": [
+      "Analog Devices fiscal 2026 results",
+      "ADI manufacturing capacity",
+      "semiconductor capital spending"
+    ],
+    "zh-tw": [
+      "ADI 財報",
+      "半導體資本支出",
+      "封裝產能"
+    ],
+    "zh-cn": [
+      "ADI 财报",
+      "半导体资本开支",
+      "封装产能"
+    ]
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "image": "/assets/editorial-adi-component-carton.jpg",
+  "imageWidth": 1600,
+  "imageHeight": 1200,
+  "imageCrop": {
+    "card": "54% 32%",
+    "article": "52% 30%",
+    "mobile": "55% 38%"
+  },
+  "photo": {
+    "photographer": "Solomon203",
+    "page": "https://commons.wikimedia.org/wiki/File:Analog_Devices_ADL5536ARKZ-R7_1000pcs_paper_box_20160711.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": [
+    {
+      "publisher": "Analog Devices",
+      "title": "Fourth-quarter and fiscal 2026 results — 24 November 2026",
+      "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html"
+    },
+    {
+      "publisher": "Analog Devices / SEC",
+      "title": "Fiscal 2026 Form 10-K — capital expenditure outlook, filed 24 November 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+    },
+    {
+      "publisher": "The Motley Fool / ADI management transcript",
+      "title": "Q4 2026 earnings call — management remarks, 24 November 2026",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/analog-devices-adi-q4-2026-earnings-call-transcript/"
+    },
+    {
+      "publisher": "Benzinga / Anusuya Lahiri",
+      "title": "Analog Devices results, outlook and supply constraints — 24 November 2026",
+      "url": "https://www.benzinga.com/markets/earnings/26/11/63602283/analog-devices-stock-plunges-nearly-17-whats-going-on"
+    },
+    {
+      "publisher": "Creative Commons",
+      "title": "CC BY-SA 4.0 — licence for the archival photograph",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+},
   // Search intent: compare adapter inrush current under the intended start-up conditions.
   // Related questions: peak versus operating current; voltage and temperature; cold versus restart; multiple units; purchase evidence.
   {
@@ -2122,7 +2196,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-11-29",
+  "featuredReviewedThrough": "2026-11-30",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5316,6 +5390,58 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      adiFiscal2026CapacitySpending: {
+  "topic": "Chip demand and manufacturing capacity",
+  "published": "30 November 2026",
+  "readTime": "4 min read",
+  "title": "ADI plans higher capital spending as growth broadens beyond AI",
+  "description": "Analog Devices reported its fiscal 2026 results on 24 November and plans $1.6–1.9bn in FY2027 capital spending. What does the expansion mean for component supply?",
+  "imageAlt": "An archival photograph of a cardboard shipping box bearing the Analog Devices name and component label.",
+  "imageCaption": "Archival ADI shipping-carton photograph by Solomon203, 2016, via Wikimedia Commons, CC BY-SA 4.0. Resized, compressed and cropped for layout under the same licence. This is not a chip-package image, a 2026 shipment or a ZIMONAI assignment.",
+  "labels": {
+    "summary": "News summary",
+    "checklist": "What to watch next",
+    "limits": "What remains uncertain"
+  },
+  "answer": "Analog Devices reported $4.37 billion in quarterly revenue on 24 November 2026 and plans $1.6–1.9 billion in capital spending for fiscal 2027 [[source:1]][[source:2]]. Management described growth beyond AI alongside manufacturing constraints [[source:3]]. The investment plan brings supply capacity into focus for component buyers, although it sets no delivery promise for an individual part. ZIMONAI sees the practical test as whether added capacity reaches the production stages that constrain the required components.",
+  "takeaways": [
+    "The spending outlook is a plan for fiscal 2027, not capacity already available.",
+    "Management’s non-AI growth statement concerns the increase in annual revenue, not its total share.",
+    "An expansion budget needs to be connected to production milestones before it informs an order schedule."
+  ],
+  "sections": [
+    {
+      "title": "A wider demand base accompanies the results",
+      "paragraphs": [
+        "ADI’s fiscal fourth quarter and full year ended on 31 October 2026. Its release says more than two-thirds of annual growth came from opportunities outside AI-centric markets [[source:1]]. That distinction matters: growth contribution and the composition of total sales are different measures.",
+        "Independent reporting by Benzinga puts industrial revenue at half of quarterly sales, with year-on-year growth of 55% [[source:4]]. The result gives buyers a reason to follow demand across several applications rather than treating the company as a pure data-centre indicator. It remains one supplier’s performance, not a survey of every component market."
+      ]
+    },
+    {
+      "title": "The investment number needs a production context",
+      "paragraphs": [
+        "The annual report records fiscal 2026 net additions to property, plant and equipment of $732.9 million and forecasts $1.6–1.9 billion of capital expenditure for fiscal 2027. ADI connects the higher investment to manufacturing capacity and opportunities beyond fiscal 2027 [[source:2]]. These are fiscal-year figures; the forecast is not a newly commissioned production line.",
+        "On the earnings call, CEO Vincent Roche identified packaging and assembly as the main bottleneck over roughly the preceding six months. CFO Richard Puccio described constraints across internal fabs, back-end operations, outsourced assembly and test, and foundries [[source:3]]. Those are management’s observations, not an independent measurement of the entire industry.",
+        "ZIMONAI’s interpretation is that the location of a bottleneck matters as much as the size of the budget. More wafer capacity would not by itself establish that the required part can pass through every later production stage in time. A purchasing schedule needs evidence relevant to that part and its route through production."
+      ]
+    },
+    {
+      "title": "Watch the path from investment to delivery",
+      "paragraphs": [
+        "Puccio said some new capacity could start coming online in stages as early as the first quarter of fiscal 2028 [[source:3]]. That provides a planning horizon, not a date for every part. For procurement teams, ZIMONAI would track equipment installation, process readiness and availability of the required component as investment becomes usable capacity.",
+        "A supplier using this news to support a delivery claim should still identify the exact part, order quantity and confirmed lead time. Likewise, the announcement alone is not a reason to change an approved component or assume a price increase. A substitute brings a separate engineering and qualification decision.",
+        "The development is significant because a broader demand recovery is now accompanied by a larger manufacturing investment plan. Subsequent production updates and component-specific delivery information will show how much of that plan becomes useful supply; the spending forecast alone leaves that question open."
+      ]
+    }
+  ],
+  "checklist": [
+    "Which production stages receive the additional investment?",
+    "When do subsequent updates show capacity becoming operational?",
+    "Do confirmed lead times improve for the required part and quantity?",
+    "Does broader demand growth persist beyond this reporting period?"
+  ],
+  "limitsText": "Sources reviewed 30 November 2026; the results and management comments date to 24 November. The article separates reported results, company forecasts and ZIMONAI editorial implications. The cited disclosures do not provide a delivery timetable, price commitment or newly qualified capacity for every part. The transcript reproduces management remarks and is not counted as independent reporting; Benzinga supplies that separate editorial source. No ADI supplier relationship or ZIMONAI factory visit is implied."
+},
       powerAdapterInrushCurrent: {
   "topic": "Input current at switch-on",
   "published": "29 November 2026",
@@ -10006,6 +10132,58 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      adiFiscal2026CapacitySpending: {
+  "topic": "晶片需求與製造產能",
+  "published": "2026 年 11 月 30 日",
+  "readTime": "閱讀約 4 分鐘",
+  "title": "ADI 擬提高資本支出，成長動能不只 AI",
+  "description": "ADI 於 11 月 24 日公布財報，預估 2027 財年資本支出達 16–19 億美元。成長來源與製造瓶頸，如何影響零組件供應的判讀？",
+  "imageAlt": "印有 Analog Devices 品牌與零件標籤的紙製運輸包裝盒歷史照片。",
+  "imageCaption": "Solomon203 拍攝的 2016 年 ADI 運輸包裝盒歷史照片，來源為 Wikimedia Commons，採 CC BY-SA 4.0 授權。僅調整尺寸、壓縮與版面裁切，影像沿用相同授權；並非晶片封裝照片、2026 年出貨紀錄或 ZIMONAI 專案。",
+  "labels": {
+    "summary": "新聞摘要",
+    "checklist": "接下來值得觀察",
+    "limits": "仍待釐清的事項"
+  },
+  "answer": "ADI 於 2026 年 11 月 24 日公布單季營收 43.7 億美元，並預估 2027 財年資本支出為 16–19 億美元 [[source:1]][[source:2]]。管理層談到 AI 以外的成長，也指出製造環節仍有瓶頸 [[source:3]]。這項投資計畫把供應能力帶入採購焦點，但個別零件的交期仍須另看訂單資料。ZIMONAI 的判讀是，預算增加的實際價值，取決於新增產能是否落在所需零件受限的製程環節。",
+  "takeaways": [
+    "2027 財年的支出預估，與已可供貨的產能不同。",
+    "非 AI 成長占比，指的是全年營收增量的來源。",
+    "擴產預算須對回生產進度，才有助於安排訂單。"
+  ],
+  "sections": [
+    {
+      "title": "財報呈現更廣的需求來源",
+      "paragraphs": [
+        "ADI 本次公布的是截至 2026 年 10 月 31 日的第四季及全年財報。公司表示，全年成長超過三分之二來自非 AI 導向市場的機會 [[source:1]]。這是在說明營收增量的來源，不是宣稱總營收有相同比例來自這些市場。",
+        "Benzinga 的獨立報導指出，工業市場占 ADI 單季營收一半，年增 55% [[source:4]]。對觀察零組件供應的買家而言，這提醒我們同時留意不同應用的需求，避免只把 ADI 當成資料中心景氣指標；不過，一家公司的表現仍不等於整個零組件市場的調查結果。"
+      ]
+    },
+    {
+      "title": "擴產金額要連同製程一起看",
+      "paragraphs": [
+        "ADI 年報列出的 2026 財年不動產、廠房及設備淨增加額為 7.329 億美元，2027 財年資本支出預估則為 16–19 億美元。公司把增加投資連結到製造產能，以及 2027 財年以後的成長機會 [[source:2]]。這些都是財年口徑；支出預估並不代表新產線已經啟用。",
+        "在法說會中，執行長 Vincent Roche 將此前約六個月的主要瓶頸指向封裝與組裝。財務長 Richard Puccio 則談到自有晶圓廠、後段製程、委外封裝測試及晶圓代工等環節的供應限制 [[source:3]]。這是管理層的觀察，並非對全產業產能所做的獨立量測。",
+        "ZIMONAI 認為，採購應留意瓶頸所在的位置，而不只是投資總額。即使晶圓產能增加，仍須知道指定零件能否按時完成後續製程。判讀交貨安排時，需要的是與該零件及其生產流程相關的證據。"
+      ]
+    },
+    {
+      "title": "接下來看投資如何轉成交付",
+      "paragraphs": [
+        "Puccio 表示，部分新增產能最早可從 2028 財年第一季起分階段上線 [[source:3]]。這提供了規劃時間範圍，但不是每款零件的交付日期。從採購角度，ZIMONAI 建議追蹤設備安裝、製程就緒，以及所需零件何時可以供貨。",
+        "供應商若引用這則新聞支持交期承諾，仍應提供精確料號、訂購數量與確認交期。同樣地，這份公告本身不足以支持更換已核准零件，或預設報價必然上漲；替代料還涉及另一項工程與認證評估。",
+        "這次財報呈現較廣的需求來源，也帶出更高的製造投資計畫。後續生產更新與個別料號的供貨資訊，將更清楚呈現計畫如何落實；目前的支出預估，還沒有回答所有交付問題。"
+      ]
+    }
+  ],
+  "checklist": [
+    "新增投資將投入哪些製造環節？",
+    "後續公告何時呈現產能實際啟用？",
+    "所需料號與數量的確認交期是否改善？",
+    "較廣的需求成長能否延續至下一期？"
+  ],
+  "limitsText": "資料核對截至 2026 年 11 月 30 日；財報及管理層談話日期為 11 月 24 日。本文分開呈現已公布業績、公司預估與 ZIMONAI 編輯判讀。引用資料未提供每款零件的交貨時程、價格承諾或新產能認證進度。逐字稿是管理層談話紀錄，不列為獨立報導；另一項編輯來源為 Benzinga。本文不暗示 ZIMONAI 與 ADI 有供應關係或曾赴工廠查核。"
+},
       powerAdapterInrushCurrent: {
   "topic": "上電時的輸入電流",
   "published": "2026 年 11 月 29 日",
@@ -14657,6 +14835,58 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      adiFiscal2026CapacitySpending: {
+  "topic": "芯片需求与制造产能",
+  "published": "2026 年 11 月 30 日",
+  "readTime": "阅读约 4 分钟",
+  "title": "ADI 计划增加资本开支，增长不只来自 AI",
+  "description": "ADI 11 月 24 日发布财报，预计 2027 财年资本开支为 16–19 亿美元。制造环节的约束，为判断芯片供应提供了哪些线索？",
+  "imageAlt": "一只印有 Analog Devices 名称和元器件标签的纸质运输包装箱。",
+  "imageCaption": "Solomon203 于 2016 年拍摄的 ADI 运输包装箱历史照片，来自 Wikimedia Commons，以 CC BY-SA 4.0 授权使用。图片仅缩放、压缩并按版面裁切，继续适用同一许可；不是芯片封装图片、2026 年发货凭证或 ZIMONAI 项目记录。",
+  "labels": {
+    "summary": "新闻摘要",
+    "checklist": "后续观察重点",
+    "limits": "尚未明确的信息"
+  },
+  "answer": "ADI 在 2026 年 11 月 24 日披露季度营收 43.7 亿美元，预计 2027 财年资本开支为 16–19 亿美元 [[source:1]][[source:2]]。管理层表示，增长并非只靠 AI，制造环节仍面临供应约束 [[source:3]]。扩大投资将产能问题带入采购焦点，但预算尚未转化为每个料号的交付承诺。ZIMONAI 认为，买家真正需要观察的是资金投向哪些生产环节，以及这些环节能否改善所需元器件的供应。",
+  "takeaways": [
+    "资本开支是下一财年的计划，并非已经投用的产能。",
+    "非 AI 市场贡献的是营收增长，不能直接当作营收占比。",
+    "判断交付安排，需要把投资计划与实际生产进展衔接起来。"
+  ],
+  "sections": [
+    {
+      "title": "需求增长的来源更加多元",
+      "paragraphs": [
+        "这份财报覆盖截至 2026 年 10 月 31 日的第四季度和全年。ADI 表示，全年增长中超过三分之二来自非 AI 导向的市场机会 [[source:1]]。增长由谁贡献，与各市场占总营收多少，是两个不同的问题。",
+        "据 Benzinga 独立报道，工业市场占该公司季度营收的一半，同比增长 55% [[source:4]]。因此，关注 ADI 的元器件买家，需要同时跟踪多类应用的需求。把它只当作数据中心需求的风向标，会遗漏部分变化；而单家企业的业绩，也无法代表整个市场的供应情况。"
+      ]
+    },
+    {
+      "title": "投入多少，还要看投向哪里",
+      "paragraphs": [
+        "ADI 年报显示，2026 财年不动产、厂房及设备净增加额为 7.329 亿美元；2027 财年资本开支预计为 16–19 亿美元。公司将增加投资与制造产能及 2027 财年之后的增长机会联系起来 [[source:2]]。这里采用财年口径，投资预测与新产线正式投用并不是同一进度。",
+        "在业绩电话会上，首席执行官 Vincent Roche 表示，此前约六个月的主要瓶颈在封装和组装。首席财务官 Richard Puccio 则提及内部晶圆厂、后端制造、外包封装测试及晶圆代工环节的供应约束 [[source:3]]。这些表述反映管理层观察，不是独立机构对全行业所作的产能调查。",
+        "ZIMONAI 的判断是，采购需要分清缺口发生在哪个生产环节。增加晶圆产出，本身并不说明指定元器件可以及时完成后续加工。交付计划应以相关料号的生产路径和可验证进度为基础。"
+      ]
+    },
+    {
+      "title": "从预算走到可供货，还需哪些进展",
+      "paragraphs": [
+        "Puccio 预计，部分新产能最早从 2028 财年第一季度开始分阶段上线 [[source:3]]。这个时间范围有助于理解投资计划，却不是每个料号的交付日期。ZIMONAI 建议继续跟踪设备安装、工艺准备及所需元器件的实际可供货状态。",
+        "若供应商援引这则消息承诺交期，采购仍应取得具体料号、数量及确认后的交货安排。公告也不足以成为更换已批准元器件或认定价格必然上涨的理由；替代方案需要单独完成工程和认证评估。",
+        "本次披露将较为广泛的需求增长，与更大的制造投资计划放在了一起。未来的生产更新及具体料号的供应信息，才会逐步说明扩产对买家有多大帮助。后续观察应落在交付进展，而不是停留于预算数字。"
+      ]
+    }
+  ],
+  "checklist": [
+    "新增投资具体覆盖哪些生产环节？",
+    "新增产能何时实际投用？",
+    "目标料号和采购数量的确认交期是否改善？",
+    "不同应用的需求增长能否继续保持？"
+  ],
+  "limitsText": "资料核对至 2026 年 11 月 30 日，财报和管理层发言均为 11 月 24 日。业绩事实、公司预测和 ZIMONAI 编辑分析在文中分别标明。所引材料没有列出所有料号的交付时间、价格保证或新增产能的认证进度。电话会逐字稿只作为管理层原话记录，独立编辑报道来自 Benzinga。本文不表示 ZIMONAI 与 ADI 存在供应关系，也不表示曾进行现场核查。"
+},
       powerAdapterInrushCurrent: {
   "topic": "上电瞬间的输入电流",
   "published": "2026 年 11 月 29 日",
