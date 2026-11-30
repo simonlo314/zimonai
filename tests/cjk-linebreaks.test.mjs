@@ -1982,6 +1982,14 @@ test("Inrush guide preserves native start-up terminology",()=>{
 
 
 test("ADI capacity news preserves native financial and production terms",()=>{
+ for (const [locale, text, term] of [
+  ['zh-tw', '擴產對買家有多大幫助。', '買家'],
+  ['zh-cn', '才会逐步说明扩产对买家有多大帮助。', '买家']
+ ]) {
+  const result = protectCjkText(text, locale);
+  assert.equal(removeProtectionMarkup(result), text);
+  assert.ok(result.includes('>' + term + '</span>'), locale + ': buyer must not be split into adjacent ICU fragments');
+ }
  const terms={"zh-tw":["管理層","第一季","分階段","資本支出","成長動能","成長來源","單季營收","營收增量","營收占比","財年口徑","製造環節","製程環節","生產進度","生產流程","生產更新","製程就緒","設備安裝","運輸包裝盒","紙製","歷史照片","法說會","自有晶圓廠","後段製程","委外封裝測試","晶圓代工","投資總額","精確料號","確認交期","交期承諾","替代料","新增產能","供貨資訊","供應限制","採購焦點","封裝產能","成長機會","認證進度","不只","並非","封裝","組裝","半導體","不動產","淨增加額","執行長","財務長"],"zh-cn":["管理层","第一季度","分阶段","资本开支","季度营收","营收增长","营收占比","财年口径","制造环节","生产环节","生产路径","生产进展","生产更新","工艺准备","设备安装","运输包装箱","纸质","历史照片","业绩电话会","内部晶圆厂","后端制造","外包封装测试","晶圆代工","具体料号","确认交期","交付承诺","投产时间表","可供货状态","供应约束","封装产能","增长机会","认证进度","不只","并非","封装","组装","半导体","不动产","净增加额","首席执行官","首席财务官"]};
  for(const [locale,words]of Object.entries(terms))for(const term of [...words,...["Analog Devices","ADI","Solomon203","Vincent Roche","Richard Puccio","Benzinga","CC BY-SA 4.0"]]){const text=term+"。";const result=protectCjkText(text,locale);assert.ok(result.includes(">"+text+"</span>"),locale+term);assert.equal(removeProtectionMarkup(result),text);}
 });
