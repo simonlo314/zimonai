@@ -534,3 +534,12 @@ These are editorial product/category photographs. They do not depict ZimonAI off
 - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) allows commercial reuse and adaptations with attribution, licence link, changes notice and share-alike. Image and layout crops retain the same licence. Creator/source linked beside every image, licence identified in captions and linked in sources; article text is separate. No endorsement implied.
 - Actual image inspected: ADI-branded shipping carton and component label. Identifiable company illustration, not a semiconductor package, a 2026 shipment, earnings-event photo, new factory or ZIMONAI project. The earnings release provides no directly related event photo with a verified reuse grant; this independently licensed company photograph is used instead. Proportional resizing, JPEG compression and CSS crop only, with no generative changes.
 - Card 54% 32%, desktop 52% 30%, mobile 55% 38%; logo and labelled carton remain recognisable. Ordinary cards remain text-only; supported image-card crop inspected separately.
+
+
+## Adapter hold-up-time guide — 5 December 2026
+
+- Reused unchanged local real photograph `src/assets/editorial-california-maedbs-charger.jpg`, 1028 × 1200, by Fortal Fototeca. Original [Pexels photo 14468975](https://www.pexels.com/photo/close-up-photo-of-white-adaptor-14468975/) shows a white plug-in adapter, photographed 17 November 2022; original 3307 × 3858. Original local download remains 28 September 2026; no new download.
+- Source and [Pexels License](https://www.pexels.com/license/) rechecked 5 December 2026. Website reuse and layout crops permitted without implied endorsement. Existing proportional resize and JPEG compression retained; no generation, synthesis, extension or factual alteration.
+- Use: all three language versions of the hold-up-time guide. Product-category illustration only, not VER24, an interruption measurement, a ZIMONAI assignment, client or supplier. Native visible captions identify creator, source, licence and these boundaries.
+- Separately chosen card `53% 76%`, desktop `51% 74%`, mobile `54% 71%` focus; actual rendered review required. Existing regular knowledge cards remain text-only, with the available 16:10 image slot reviewed separately.
+- Existing Infineon GaN manufacturing lead retained for direct charger-supply relevance; review-through advanced to 5 December. No template, navigation or architecture change.

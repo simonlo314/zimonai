@@ -7,6 +7,66 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: interpret adapter hold-up time for a specified power interruption.
+  // Related questions: minimum versus typical; input voltage; load; timing and output limits; equipment recovery.
+  {
+  "id": "knowledge-power-adapter-hold-up-time",
+  "key": "powerAdapterHoldUpTime",
+  "contentType": "industry-knowledge",
+  "slug": "knowledge/power-adapter-hold-up-time",
+  "category": "product-transport-documents",
+  "products": [
+    "power-adapter",
+    "charger"
+  ],
+  "markets": [
+    "global"
+  ],
+  "keywords": {
+    "en": [
+      "power adapter hold-up time",
+      "power interruption specification",
+      "hold-up time full load"
+    ],
+    "zh-tw": [
+      "電源適配器保持時間",
+      "短暫斷電",
+      "滿載規格"
+    ],
+    "zh-cn": [
+      "电源适配器保持时间",
+      "短时断电",
+      "满载规格"
+    ]
+  },
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/assets/editorial-california-maedbs-charger.jpg",
+  "imageWidth": 1028,
+  "imageHeight": 1200,
+  "imageCrop": {
+    "card": "53% 76%",
+    "article": "51% 74%",
+    "mobile": "54% 71%"
+  },
+  "photo": {
+    "photographer": "Fortal Fototeca",
+    "page": "https://www.pexels.com/photo/close-up-photo-of-white-adaptor-14468975/",
+    "license": "https://www.pexels.com/license/"
+  },
+  "sources": [
+    {
+      "publisher": "XP Power",
+      "title": "VER24 datasheet — output specifications, page 2; revision 8 July 2025",
+      "url": "https://www.xppower.com/storage/portals/0/pdfs/SF_VER24.pdf"
+    },
+    {
+      "publisher": "TDK-Lambda / Chris Maidment",
+      "title": "How to increase a power supply’s hold-up time — technical white paper, pages 2–5",
+      "url": "https://www.emea.lambda.tdk.com/de/KB/How-to-increase-a-power-supplys-holdup-time.pdf"
+    }
+  ]
+},
   // Search intent: understand ADI fiscal 2026 results and the supply implications of its FY2027 capital spending plan.
   // Related questions: growth beyond AI; spending versus available capacity; manufacturing bottlenecks; part-level delivery; follow-up milestones.
   {
@@ -2196,7 +2256,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-11-30",
+  "featuredReviewedThrough": "2026-12-05",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5390,6 +5450,56 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      powerAdapterHoldUpTime: {
+  "topic": "Power interruption specifications",
+  "published": "5 December 2026",
+  "readTime": "5 min read",
+  "title": "Power-adapter hold-up time: what the milliseconds mean",
+  "description": "Read adapter hold-up time with its input voltage, load and output limits. A 10 ms datasheet example shows where a supply specification ends and equipment testing begins.",
+  "imageAlt": "A white plug-in power adapter standing against a warm yellow background.",
+  "imageCaption": "Real adapter photograph by Fortal Fototeca, 2022, via Pexels under the Pexels License. Category illustration, not the VER24 model, interruption-test evidence or a ZIMONAI assignment. Proportionally resized, compressed and cropped for layout.",
+  "answer": "Hold-up time describes how briefly a power supply can sustain its output after input power is lost. XP Power specifies a minimum of 10 ms for its VER24 series at full load and 100 VAC [[source:1]]; that operating point does not establish how a complete device behaves during an interruption. Overseas buyers need the stated conditions to compare offers and define application testing. ZIMONAI’s editorial view is that the useful purchase requirement connects a timed interruption to an agreed output limit and equipment behaviour, rather than treating a millisecond figure as a continuity guarantee.",
+  "takeaways": [
+    "Keep the minimum or typical column, input voltage and load beside the time.",
+    "A supply’s regulated output and a device’s continued operation are separate acceptance questions.",
+    "Request evidence for the intended interruption and recovery, including the tested configuration."
+  ],
+  "sections": [
+    {
+      "title": "Read the whole row, including the column heading",
+      "paragraphs": [
+        "The VER24 output table places 10 ms in the minimum column and specifies full load at 100 VAC. It lists start-up rise time separately [[source:1]]. Hold-up describes what happens when input power disappears; rise time concerns the output coming up. The two figures should not be interchanged in a quotation.",
+        "For purchasing, carry the model, document revision, units and conditions into the comparison sheet. A minimum and a typical value carry different meanings. A supplier quoting a longer typical time has not, on that number alone, offered a stronger minimum commitment.",
+        "If a quotation leaves out the load or input voltage, ask for the original specification and its applicable conditions. The missing information limits the comparison; it is not evidence that the product is faulty."
+      ]
+    },
+    {
+      "title": "Compare the load and the end of the measurement",
+      "paragraphs": [
+        "TDK-Lambda explains that stored capacitor energy sustains the output during a short input interruption. Its worked example shows longer hold-up at lighter load [[source:2]]. That explains why an unloaded demonstration is a poor substitute for evidence at the intended operating load. It does not provide a conversion formula for every adapter.",
+        "Ask what starts the timer and what ends it. For an output-voltage requirement, retain the measurement point and the permitted voltage boundary with the waveform. A trace showing voltage still present is less informative than one showing how long it remained inside the agreed range. These are ZIMONAI’s evidence-review recommendations, not a universal test procedure.",
+        "As a hypothetical comparison, two reports may both say “10 ms” while one records the output at the adapter and the other records voltage at the connected equipment. Before treating them as equivalent, reconcile the measurement point, load, input conditions and stopping criterion. No actual supplier comparison is implied."
+      ]
+    },
+    {
+      "title": "Connect the adapter specification to the equipment requirement",
+      "paragraphs": [
+        "An adapter datasheet is one part of a system decision. The purchasing brief should say what the equipment must do during the specified interruption: continue its task, preserve data or enter an agreed state. The responsible engineer can then define the electrical and functional acceptance criteria for that application.",
+        "ZIMONAI recommends retaining the adapter and equipment identities, operating mode, interruption duration, output trace and observed recovery in the acceptance record. A successful sample assessment applies to that configuration; replacing the adapter or changing the load creates a new question to review.",
+        "TDK-Lambda also discusses ways to extend hold-up, with size, cost and start-up trade-offs [[source:2]]. A buyer should ask for an engineered proposal if the application needs more time. Adding a capacitor or choosing a larger wattage on a quotation is not itself proof that the requirement has been met. The useful result is a documented match between the power supply and the device’s behaviour."
+      ]
+    }
+  ],
+  "checklist": [
+    "Are the exact model and datasheet revision recorded?",
+    "Is the time a minimum, a typical value or a measured sample result?",
+    "Do input voltage and load match the intended comparison?",
+    "Are the timing reference, measurement point and output limit defined?",
+    "Does the assessment cover the equipment’s operating mode and recovery?",
+    "Are later adapter or load changes subject to review?"
+  ],
+  "limitsText": "Sources checked 5 December 2026. The VER24 example reads the manufacturer’s 8 July 2025 datasheet; it is not a ZIMONAI measurement or a universal charger requirement. The TDK-Lambda paper supplies engineering context, not evidence about the internal design of VER24. Procurement records and the hypothetical comparison are editorial guidance. No product safety approval, immunity compliance, production consistency or uninterrupted equipment operation is established. Electrical testing requires qualified personnel and an appropriate procedure."
+},
       adiFiscal2026CapacitySpending: {
   "topic": "Chip demand and manufacturing capacity",
   "published": "30 November 2026",
@@ -10132,6 +10242,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      powerAdapterHoldUpTime: {
+  "topic": "短暫斷電與輸出規格",
+  "published": "2026 年 12 月 5 日",
+  "readTime": "約 5 分鐘",
+  "title": "電源適配器保持時間：毫秒數代表什麼？",
+  "description": "保持時間要連同輸入電壓、負載與輸出界線一起讀。以原廠 10 毫秒規格為例，釐清電源規格與整機短暫斷電表現的差別。",
+  "imageAlt": "白色插牆式電源適配器，背景為暖黃色。",
+  "imageCaption": "Fortal Fototeca 於 2022 年拍攝的真實電源適配器照片，來源為 Pexels，依 Pexels 授權使用。僅作產品類別示意，並非 VER24、斷電測試紀錄或 ZIMONAI 專案。已等比例縮放、壓縮並依版面裁切。",
+  "answer": "保持時間描述電源失去輸入後，輸出還能維持多久。XP Power 的 VER24 規格列出滿載、100 VAC 下至少 10 毫秒 [[source:1]]；這個條件下的電源規格，與整機遇到短暫斷電時能否持續運作，仍是不同層次的證據。海外買家比較報價時，保留輸入、負載與判定界線，才能讓後續測試對應實際用途。ZIMONAI 的編輯判讀是，採購要求應把中斷時間、輸出界線與設備行為連在一起，讓毫秒數成為可驗收的條件，而非籠統的持續供電承諾。",
+  "takeaways": [
+    "保持時間應連同最小值或典型值欄位、輸入電壓與負載閱讀。",
+    "電源輸出維持規格，與整機持續運作，需要分別確認。",
+    "驗收資料應保留受測配置、中斷條件及恢復供電後的表現。"
+  ],
+  "sections": [
+    {
+      "title": "先把整列規格讀完整",
+      "paragraphs": [
+        "VER24 規格表在保持時間的最小值欄位列出 10 毫秒，備註是滿載與 100 VAC；啟動上升時間則另列一項 [[source:1]]。前者關注失去輸入之後，後者關注輸出建立的過程，報價資料不宜把兩者混用。",
+        "整理比較表時，建議一併保留型號、文件版本、單位與備註。最小值與典型值的意義不同；另一份報價即使寫了較長的典型時間，也不足以單憑數字認定最低承諾較好。",
+        "若供應商只提供一個毫秒數，可請對方補上原始規格與適用條件。資料缺漏會限制比較，並不等於產品已有瑕疵。"
+      ]
+    },
+    {
+      "title": "負載與量測終點決定比較基礎",
+      "paragraphs": [
+        "TDK-Lambda 說明，電容儲存的能量可在輸入短暫中斷時支撐輸出；文件中的案例也顯示，負載較輕時，保持時間較長 [[source:2]]。因此，沒有帶負載的展示，與實際使用負載下的證據並不相同。這項說明並非所有電源適配器通用的換算公式。",
+        "ZIMONAI 建議先確認計時從哪個事件開始、到哪個條件結束。若驗收目標是輸出電壓，應把量測位置、允許的電壓界線與波形一起保存。看到輸出還有電壓，與確認電壓維持在約定範圍內，回答的是不同問題。",
+        "假設兩份報告都寫 10 毫秒，一份在電源適配器端量測，另一份在連接設備端量測，便應先核對量測位置、負載、輸入條件及終止判據，再決定是否能直接比較。這是閱讀報告的假設情境，不代表實際供應商測試。"
+      ]
+    },
+    {
+      "title": "把電源規格接到整機驗收",
+      "paragraphs": [
+        "採購需求還應交代設備在指定中斷期間必須做什麼，例如持續執行工作、保留資料，或進入約定狀態。由負責工程人員據此定義電氣與功能驗收條件，才能判斷電源規格是否適合該用途。",
+        "ZIMONAI 建議在驗收紀錄保留電源與設備型號、運作模式、中斷時間、輸出波形，以及恢復供電後的觀察結果。樣品通過只支持當次配置；更換電源適配器或調整負載後，應重新確認原有判斷是否仍適用。",
+        "TDK-Lambda 也討論延長保持時間的方法，以及尺寸、成本和啟動行為的取捨 [[source:2]]。若設備需要更長時間，採購端可要求經工程評估的方案。報價上增加電容或改用較大瓦數，仍須有對應驗收證據，才能把規格要求落實到設備行為。"
+      ]
+    }
+  ],
+  "checklist": [
+    "是否記錄精確型號與規格書版本？",
+    "數字屬於最小值、典型值，還是樣品實測值？",
+    "輸入電壓與負載是否具備可比較的條件？",
+    "是否定義計時起點、量測位置與輸出界線？",
+    "評估是否涵蓋設備運作模式及恢復供電？",
+    "更換電源或調整負載後，是否安排重新確認？"
+  ],
+  "limitsText": "資料查核日期為 2026 年 12 月 5 日。VER24 案例依原廠 2025 年 7 月 8 日版規格書解讀，並非 ZIMONAI 實測或所有充電器的通用要求。TDK-Lambda 文件提供工程背景，未證明 VER24 內部採用特定設計。驗收紀錄建議及比較情境屬編輯分析；產品安全、抗擾度合規、量產一致性與整機不中斷運作，均需要各自的證據。電氣測試應由合格人員依適當程序執行。"
+},
       adiFiscal2026CapacitySpending: {
   "topic": "晶片需求與製造產能",
   "published": "2026 年 11 月 30 日",
@@ -14835,6 +14995,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      powerAdapterHoldUpTime: {
+  "topic": "短时断电与输出规格",
+  "published": "2026 年 12 月 5 日",
+  "readTime": "约 5 分钟",
+  "title": "电源适配器保持时间：怎样读懂毫秒数？",
+  "description": "保持时间需要结合输入电压、负载和输出限值理解。通过原厂 10 毫秒规格，区分电源参数与设备在短时断电中的实际表现。",
+  "imageAlt": "暖黄色背景前的一只白色插墙式电源适配器。",
+  "imageCaption": "真实产品照片由 Fortal Fototeca 于 2022 年拍摄，经 Pexels 提供，按 Pexels 许可使用。图片仅说明产品类别，不是 VER24、断电测试记录或 ZIMONAI 项目。已按比例缩放、压缩并作版面裁切。",
+  "answer": "保持时间用于描述输入供电消失后，电源输出能够维持的时间。XP Power 为 VER24 系列标注的条件是满载、100 VAC，最小值为 10 毫秒 [[source:1]]。这项参数针对电源在指定条件下的表现，整机是否继续工作还需要应用层面的验证。对海外买家来说，完整保留测试条件，有助于避免把不同口径的报价直接排序。ZIMONAI 的编辑判断是，采购应先明确断电期间设备需要保持什么行为，再把中断时长和输出限值写进验收要求，数字才有实际用途。",
+  "takeaways": [
+    "最小值和典型值应分清，输入电压及负载条件也应保留。",
+    "电源输出符合规格，不等于整机在中断期间持续工作。",
+    "评估记录需要覆盖测试配置、断电过程和恢复供电后的表现。"
+  ],
+  "sections": [
+    {
+      "title": "毫秒数必须连同表头阅读",
+      "paragraphs": [
+        "VER24 的输出规格将 10 毫秒放在保持时间的最小值栏，条件注明满载和 100 VAC；启动上升时间是另一项参数 [[source:1]]。保持时间关注输入被切断之后的输出，上升时间描述启动阶段，两者不能代换。",
+        "采购比较时，建议保留型号、规格版本、单位和适用条件。典型值与最小值不是同一种承诺。某个型号给出的典型时间更长，并不足以说明其最低保证也更高。",
+        "遇到只写“保持时间 10 毫秒”的报价，先索取原始资料，再确认对应负载和输入电压。信息不全意味着比较基础尚未建立，并不直接说明产品存在缺陷。"
+      ]
+    },
+    {
+      "title": "比较前先明确测试条件",
+      "paragraphs": [
+        "TDK-Lambda 的技术文件说明，短时失去输入时，电容储能可用于维持输出。其案例显示，负载越轻，保持时间越长 [[source:2]]。空载展示和实际带载条件需要分别记录。案例中的关系也不应直接用于其他型号。",
+        "ZIMONAI 建议结合波形确认计时起点、计时终点和测量位置。若验收要求规定了输出范围，判据就应以电压是否保持在该范围内为准。测得电压并不等于符合输出要求。",
+        "举一个假设的文件比较场景：两份记录都写 10 毫秒，但一份在适配器输出端测量，另一份在设备输入端测量。买家应先统一测量位置、输入条件、负载和终止判据，再讨论结果差异。这不是对任何实际供应商的测试评价。"
+      ]
+    },
+    {
+      "title": "验收还要看设备如何恢复",
+      "paragraphs": [
+        "设备在中断期间可能需要继续运行、保存数据或进入约定状态。工程评估应先明确所需行为，再确定电气和功能判据，并将这些要求用于适配器选型。",
+        "按照 ZIMONAI 的采购建议，验收记录应关联电源和设备型号、工作模式、中断时长、输出波形以及恢复供电后的状态。一次样品测试支持的是当时配置，更换适配器或改变负载后，应重新确认原结论的适用性。",
+        "TDK-Lambda 讨论的延长方案涉及体积、成本和启动特性的取舍 [[source:2]]。需求超出现有规格时，应由供应商提出经过工程评估的方案，并提供相应验证。单独增加电容或提高标称功率，都不等于完成整机验收；采购最终需要的是电源与设备表现之间可追溯的对应关系。"
+      ]
+    }
+  ],
+  "checklist": [
+    "具体型号及规格文件版本是否明确？",
+    "时间属于最小值、典型值还是样品实测结果？",
+    "输入电压和负载是否适合直接比较？",
+    "计时起点、测量位置及输出限值是否已定义？",
+    "验证是否覆盖设备工作模式和恢复供电？",
+    "电源或负载改变后是否重新确认适用性？"
+  ],
+  "limitsText": "资料核查于 2026 年 12 月 5 日完成。VER24 示例来自原厂 2025 年 7 月 8 日版规格书，不是 ZIMONAI 实测，也不是充电器通用标准。TDK-Lambda 文件用于解释工程原理，并未确认 VER24 的内部设计。采购记录建议与假设比较属于编辑分析；安全认证、抗扰度合规、批量一致性及整机持续运行均需另行验证。电气测试应由合格人员按适当程序实施。"
+},
       adiFiscal2026CapacitySpending: {
   "topic": "芯片需求与制造产能",
   "published": "2026 年 11 月 30 日",
