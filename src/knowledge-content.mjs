@@ -7,6 +7,66 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: understand ST’s PICadvanced acquisition and its design-to-manufacturing significance.
+  // Related questions: what capability is being acquired; when closing is expected; whether capacity changes; what customers should observe next.
+  {
+  "id": "knowledge-st-picadvanced-silicon-photonics",
+  "key": "stPicadvancedSiliconPhotonics",
+  "contentType": "current-affairs",
+  "slug": "knowledge/st-picadvanced-silicon-photonics",
+  "category": "commercial-risk",
+  "products": [
+    "general"
+  ],
+  "markets": [
+    "global"
+  ],
+  "keywords": {
+    "en": [
+      "ST PICadvanced acquisition",
+      "silicon photonics design",
+      "photonics manufacturing"
+    ],
+    "zh-tw": [
+      "ST 收購 PICadvanced",
+      "矽光子設計",
+      "光電驗證"
+    ],
+    "zh-cn": [
+      "ST 收购 PICadvanced",
+      "硅光设计",
+      "光电验证"
+    ]
+  },
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "image": "/assets/editorial-st-building.jpg",
+  "imageWidth": 1600,
+  "imageHeight": 1200,
+  "imageCrop": {
+    "card": "63% 75%",
+    "article": "62% 76%",
+    "mobile": "65% 72%"
+  },
+  "photo": {
+    "photographer": "Alexey M.",
+    "page": "https://commons.wikimedia.org/wiki/File:STMicroelectronics-building.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": [
+    {
+      "publisher": "STMicroelectronics",
+      "title": "Agreement to acquire PICadvanced — 3 December 2026",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html"
+    },
+    {
+      "publisher": "Reuters / Nathan Vifflin, via StreetInsider",
+      "title": "STMicro to buy Portugal’s PICadvanced to bolster silicon photonics for AI — 3 December 2026",
+      "url": "https://new.streetinsider.com/Reuters/STMicro%C2%A0to%2Bbuy%2BPortugals%2BPICadvanced%2Bto%2Bbolster%2Bsilicon%2Bphotonics%2Bfor%2BAI/27430166.html"
+    },
+    {"publisher":"Creative Commons","title":"CC BY-SA 4.0 — licence for the archival photograph","url":"https://creativecommons.org/licenses/by-sa/4.0/"}
+  ]
+},
   // Search intent: interpret adapter hold-up time for a specified power interruption.
   // Related questions: minimum versus typical; input voltage; load; timing and output limits; equipment recovery.
   {
@@ -2256,7 +2316,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-05",
+  "featuredReviewedThrough": "2026-12-06",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5450,6 +5510,58 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      stPicadvancedSiliconPhotonics: {
+  "topic": "Photonics design and manufacturing",
+  "published": "6 December 2026",
+  "readTime": "4 min read",
+  "title": "ST agrees to buy PICadvanced, linking photonics design with production",
+  "description": "STMicroelectronics announced a deal for PICadvanced on 3 December 2026. Why design, optical testing and prototyping matter alongside silicon-photonics manufacturing.",
+  "imageAlt": "An aerial view of STMicroelectronics buildings near Geneva, photographed in 2015.",
+  "imageCaption": "Historical photograph by Alexey M., 12 September 2015, via Wikimedia Commons, CC BY-SA 4.0. Proportionally resized, compressed and cropped under the same licence. Shows ST buildings near Geneva, not PICadvanced, the Crolles fab or the 2026 transaction. No ZIMONAI site visit is implied.",
+  "labels": {
+    "summary": "News summary",
+    "checklist": "What to watch next",
+    "limits": "What remains uncertain"
+  },
+  "answer": "STMicroelectronics announced an agreement to acquire Portugal’s PICadvanced on 3 December 2026, adding photonics design, validation and prototyping expertise [[source:1]]. Closing is expected by year-end, subject to conditions; the price was not disclosed [[source:2]]. The deal brings the route from optical design to manufacturing into focus for component buyers. ZIMONAI sees its potential value in joining those engineering stages, while shorter development cycles and additional usable supply remain outcomes to demonstrate.",
+  "takeaways": [
+    "The announcement is an acquisition agreement; completion remains conditional.",
+    "Design and validation expertise complements manufacturing, without itself establishing more capacity.",
+    "The practical milestones are integration, qualified designs and customer availability."
+  ],
+  "sections": [
+    {
+      "title": "A capability acquisition, with closing still ahead",
+      "paragraphs": [
+        "ST positions the deal around optical connectivity for AI infrastructure and data centres. Silicon photonics integrates optical functions on a semiconductor platform [[source:1]]. PICadvanced’s work spans photonic and electronic integrated-circuit design, optical-laboratory validation and rapid prototyping. ST intends to combine those capabilities with its silicon-photonics, BiCMOS and packaging operations [[source:1]]. Reuters independently reported the agreement and the undisclosed purchase price [[source:2]].",
+        "The distinction between signing and closing matters. An announced combination describes the intended organisation of capabilities. It does not mean that customers can already order an integrated service or that a new production route has been qualified."
+      ]
+    },
+    {
+      "title": "Why the connection between design and production matters",
+      "paragraphs": [
+        "ST identifies its existing PIC100 and B55X platforms with 300 mm manufacturing at Crolles, France [[source:1]]. The acquisition would therefore add design and development work around an established manufacturing base; the release is not a new wafer-capacity announcement.",
+        "ZIMONAI’s interpretation is that the important commercial question is who can carry a customer design through its engineering handovers. A design team, a test laboratory and a manufacturer may each deliver useful work, yet the customer still needs agreement on which version was tested, which process will produce it and who resolves a mismatch. Bringing those activities closer could help, but that is a potential benefit of integration, not a measured result of this transaction.",
+        "For an equipment buyer, the relevant outcome would be a clearer route to an accepted component. More available engineering support and more deliverable units are different improvements. A procurement schedule should reflect the one actually offered and supported by the supplier."
+      ]
+    },
+    {
+      "title": "The next evidence should concern execution",
+      "paragraphs": [
+        "ZIMONAI would watch the closing announcement first, followed by details of how customers access the combined development work. Useful subsequent evidence would connect a design revision, agreed validation conditions and a manufacturing route. A general statement about AI demand would answer a different question.",
+        "For a live programme, buyers can ask whether the proposed integration changes responsibility for design support, testing or production, and which milestones are already committed. These are editorial implications of the deal, not newly announced ST contract terms.",
+        "The acquisition plan highlights the engineering work between a photonics concept and a manufactured component. Its industrial significance will become clearer when that combination produces documented customer milestones; the agreement alone leaves the pace and scale of that progress open."
+      ]
+    }
+  ],
+  "checklist": [
+    "Has ST confirmed completion of the acquisition?",
+    "How will customers access the combined design and validation work?",
+    "Which design and manufacturing milestones are documented?",
+    "Are quoted delivery dates tied to a qualified component and confirmed order?"
+  ],
+  "limitsText": "Sources checked 6 December 2026; the event date is 3 December. Closing timing is a company expectation, not a completed transaction. The cited announcements give no acquisition-specific capacity increment, measured development-time saving or component delivery commitment. ZIMONAI’s discussion of engineering handovers is editorial analysis. The article implies no relationship with ST or PICadvanced."
+},
       powerAdapterHoldUpTime: {
   "topic": "Power interruption specifications",
   "published": "5 December 2026",
@@ -10242,6 +10354,58 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      stPicadvancedSiliconPhotonics: {
+  "topic": "矽光子設計與製造",
+  "published": "2026 年 12 月 6 日",
+  "readTime": "約 4 分鐘",
+  "title": "ST 擬收購 PICadvanced，串接矽光子設計與量產",
+  "description": "STMicroelectronics 於 2026 年 12 月 3 日宣布收購 PICadvanced 的協議。從設計、光電驗證到原型開發，解讀這筆交易如何銜接既有製造能力。",
+  "imageAlt": "2015 年拍攝的 STMicroelectronics 日內瓦附近建築空拍照片。",
+  "imageCaption": "Alexey M. 於 2015 年 9 月 12 日拍攝，來源為 Wikimedia Commons，依 CC BY-SA 4.0 授權使用。已等比例縮放、壓縮及裁切，衍生圖片沿用相同授權。圖為 ST 日內瓦附近建築的歷史照片，並非 PICadvanced、Crolles 晶圓廠或此次交易現場，也非 ZIMONAI 到訪紀錄。",
+  "labels": {
+    "summary": "新聞摘要",
+    "checklist": "接下來值得觀察",
+    "limits": "仍待確認的事項"
+  },
+  "answer": "STMicroelectronics 於 2026 年 12 月 3 日宣布與葡萄牙 PICadvanced 達成收購協議，預計納入矽光子設計、驗證與原型開發能力 [[source:1]]。交易預期年底前完成，仍有交割條件，金額尚未公開 [[source:2]]。值得注意的是，這筆交易的產業價值，在於設計與製造之間的銜接。ZIMONAI 的編輯判讀是，買家應關注整合後能否減少工程交接落差；開發時間與供貨改善仍須由後續成果驗證。",
+  "takeaways": [
+    "目前公布的是收購協議，完成交割仍有條件。",
+    "設計與驗證能力可補足製造服務，但不直接代表產能增加。",
+    "後續重點是整合方式、設計驗證進度與客戶取得服務的時程。"
+  ],
+  "sections": [
+    {
+      "title": "收購設計能力，交易尚待交割",
+      "paragraphs": [
+        "ST 將此次布局連結至 AI 基礎設施與資料中心的光通訊需求。矽光子將光學功能整合到半導體平台 [[source:1]]。PICadvanced 的工作涵蓋光子與電子積體電路設計、光學實驗室驗證及快速原型開發。ST 計畫將這些能力與既有矽光子、BiCMOS 及封裝業務結合 [[source:1]]。Reuters 另行報導收購協議，並指出雙方未公布價格 [[source:2]]。",
+        "簽約與完成交割，對判斷服務何時可用具有不同意義。宣布整合方向，尚不等於客戶已能使用整合服務，也不代表新的生產流程已完成驗證。"
+      ]
+    },
+    {
+      "title": "設計走向製造，中間還有工程交接",
+      "paragraphs": [
+        "ST 公告提及，PIC100 與 B55X 平台採用法國 Crolles 的 300 毫米製造能力 [[source:1]]。因此，這筆收購的重點是補進既有製造體系周邊的設計與開發工作；公告並未宣布新增晶圓產能。",
+        "ZIMONAI 的判讀是，商業價值在於誰能協助客戶接好各階段的工程工作。設計團隊、實驗室與製造端即使各自完成任務，仍需對齊受測版本、量產流程，以及結果不符預期時的處理責任。把這些工作拉近，有機會降低交接落差，但這是整合可能帶來的效益，並非此次交易已達成的實測成果。",
+        "對設備採購而言，實際意義是元件通過驗收的路徑是否更清楚。工程支援增加與可交付數量增加，是兩種不同的改善；採購時程應對應供應商實際提供且能佐證的項目。"
+      ]
+    },
+    {
+      "title": "接下來看整合如何落實",
+      "paragraphs": [
+        "ZIMONAI 建議先追蹤完成交割的公告，再觀察客戶如何取得整合後的設計與驗證服務。具有判斷價值的後續資料，應能串起設計版本、約定驗證條件與製造流程；籠統的 AI 需求敘述，並未回答這些執行問題。",
+        "若已有進行中的採購案，可確認設計支援、測試與生產責任是否調整，以及哪些里程碑已有承諾。這是從新聞延伸的採購判讀，並非 ST 新公布的契約條款。",
+        "這筆交易讓矽光子從概念走向可製造元件之間的工程工作受到關注。後續若出現可追溯的客戶開發成果，才更能判斷整合的產業價值；目前協議所留下的問題，是實際進展的速度與規模。"
+      ]
+    }
+  ],
+  "checklist": [
+    "ST 是否已公告完成收購？",
+    "客戶如何取得整合後的設計與驗證服務？",
+    "哪些設計與製造里程碑已有具體紀錄？",
+    "報價交期是否對應已驗證元件與確認訂單？"
+  ],
+  "limitsText": "來源查核日期為 2026 年 12 月 6 日，事件發生於 12 月 3 日。年底交割是公司預期，並非已完成事項。所引公告未提供這筆收購帶來的新增產能數量、實測開發時間縮短幅度或元件交期承諾。工程交接與採購影響屬 ZIMONAI 編輯分析，不代表與 ST 或 PICadvanced 存在合作關係。"
+},
       powerAdapterHoldUpTime: {
   "topic": "短暫斷電與輸出規格",
   "published": "2026 年 12 月 5 日",
@@ -14995,6 +15159,58 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      stPicadvancedSiliconPhotonics: {
+  "topic": "硅光设计与制造",
+  "published": "2026 年 12 月 6 日",
+  "readTime": "约 4 分钟",
+  "title": "ST 拟收购 PICadvanced，衔接硅光设计与量产",
+  "description": "STMicroelectronics 于 2026 年 12 月 3 日公布收购 PICadvanced 的协议。解读设计、光电验证和原型开发如何与现有制造体系衔接，以及后续进展应看什么。",
+  "imageAlt": "STMicroelectronics 日内瓦附近建筑的航拍照片，摄于 2015 年。",
+  "imageCaption": "历史照片由 Alexey M. 于 2015 年 9 月 12 日拍摄，经 Wikimedia Commons 提供，采用 CC BY-SA 4.0 许可。已按比例缩放、压缩和裁切，图片改编沿用相同许可。画面是 ST 日内瓦附近建筑，并非 PICadvanced、Crolles 晶圆厂或本次交易现场，也不是 ZIMONAI 走访记录。",
+  "labels": {
+    "summary": "新闻摘要",
+    "checklist": "后续观察重点",
+    "limits": "尚未确定的信息"
+  },
+  "answer": "STMicroelectronics 于 2026 年 12 月 3 日宣布收购葡萄牙 PICadvanced 的协议，计划补充硅光设计、验证和原型开发能力 [[source:1]]。交易金额未披露，公司预计年底前完成交割，但仍须满足相关条件 [[source:2]]。值得关注的是，设计成果如何接入制造体系，正成为这笔交易的产业看点。ZIMONAI 的编辑判断是，采购方需要观察整合能否改善工程环节之间的衔接；开发周期缩短和供货增加，仍有待实际项目证明。",
+  "takeaways": [
+    "收购协议已经公布，交易完成仍取决于交割条件。",
+    "增加设计与验证能力，并不自动形成新增产能。",
+    "客户服务安排、设计验证和制造进度，比收购意向更能说明实际效果。"
+  ],
+  "sections": [
+    {
+      "title": "补充开发环节，交割尚未完成",
+      "paragraphs": [
+        "ST 将这项布局指向 AI 基础设施和数据中心的光互连需求。硅光技术把光学功能集成到半导体平台 [[source:1]]。PICadvanced 提供光子与电子集成电路设计、光学实验室验证以及快速原型开发。ST 希望将这些工作接入现有硅光、BiCMOS 和封装业务 [[source:1]]。Reuters 对交易进行了独立报道，并确认收购价格没有披露 [[source:2]]。",
+        "签署协议说明双方已有交易安排，服务何时可用则是下一层问题。客户能否使用整合服务、新的生产流程是否完成验证，仍需要相应的执行信息，不能从签约消息直接推定。"
+      ]
+    },
+    {
+      "title": "工程衔接影响制造落地",
+      "paragraphs": [
+        "公告将 PIC100 和 B55X 平台与法国 Crolles 的 300 毫米制造能力相联系 [[source:1]]。本次交易着重于补充设计开发环节，并未发布新的晶圆产能数字。",
+        "在 ZIMONAI 看来，整合的价值要落到具体项目如何推进。设计、实验室测试和制造可以分别完成，但各方仍需明确测试对应哪个版本、生产采用什么流程，以及出现差异时由谁处理。组织上的靠近可能减少沟通往返，实际节省多少时间仍须用项目结果说明。",
+        "设备买家关心的是所需元件能否沿明确路径完成验收。更多工程支持和更多可交付产品属于不同成果。采购计划应依据供应商具体承诺的服务和交付条件，分别确认两种改善。"
+      ]
+    },
+    {
+      "title": "下一步需要执行层面的信息",
+      "paragraphs": [
+        "ZIMONAI 会先看交易完成公告，再跟踪客户如何使用整合后的开发服务。可用于判断进展的资料，应能对应设计版本、验证条件和制造流程。仅有 AI 需求增长的描述，无法替代这些项目层面的信息。",
+        "对于已经启动的采购项目，可以确认设计支持、测试和生产的责任安排是否变化，以及供应商已承诺哪些节点。这是编辑部对新闻的采购解读，不是 ST 已发布的新合同规则。",
+        "这项收购计划把硅光概念到制造落地之间的工作放到了台前。后续客户项目若能提供可追溯的开发进展，才更容易看清整合的产业意义。现阶段值得追踪的，是执行速度、覆盖范围和服务真正投入使用的时间。"
+      ]
+    }
+  ],
+  "checklist": [
+    "公司是否确认收购已经完成？",
+    "整合后的设计与验证服务如何向客户开放？",
+    "设计和制造进度是否有可追溯的节点记录？",
+    "供应商给出的交期是否对应已验证元件及确认订单？"
+  ],
+  "limitsText": "资料核查于 2026 年 12 月 6 日完成，新闻事件日期为 12 月 3 日。年底前交割属于公司预期，交易尚不能视为完成。所引资料未量化本次收购新增的产能、开发周期节省或元件交付承诺。文中的工程衔接及采购建议为 ZIMONAI 编辑分析，不表示与 ST 或 PICadvanced 有合作关系。"
+},
       powerAdapterHoldUpTime: {
   "topic": "短时断电与输出规格",
   "published": "2026 年 12 月 5 日",
