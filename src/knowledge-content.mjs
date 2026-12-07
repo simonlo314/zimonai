@@ -7,6 +7,71 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: compare adapter line/load regulation without double-counting total voltage tolerance.
+  // Related questions: which variable changes; what total tolerance includes; where voltage is measured; how static and transient evidence differ.
+  {
+  "id": "knowledge-power-adapter-line-load-regulation",
+  "key": "powerAdapterLineLoadRegulation",
+  "contentType": "industry-knowledge",
+  "slug": "knowledge/power-adapter-line-load-regulation",
+  "category": "product-transport-documents",
+  "products": [
+    "power-adapter",
+    "charger"
+  ],
+  "markets": [
+    "global"
+  ],
+  "keywords": {
+    "en": [
+      "power adapter line regulation",
+      "load regulation voltage tolerance",
+      "adapter output voltage specification"
+    ],
+    "zh-tw": [
+      "電源適配器調整率",
+      "負載調整率",
+      "電壓容差"
+    ],
+    "zh-cn": [
+      "电源适配器调整率",
+      "负载调整率",
+      "电压容差"
+    ]
+  },
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "image": "/assets/editorial-california-maedbs-charger.jpg",
+  "imageWidth": 1028,
+  "imageHeight": 1200,
+  "imageCrop": {
+    "card": "53% 76%",
+    "article": "51% 74%",
+    "mobile": "54% 71%"
+  },
+  "photo": {
+    "photographer": "Fortal Fototeca",
+    "page": "https://www.pexels.com/photo/close-up-photo-of-white-adaptor-14468975/",
+    "license": "https://www.pexels.com/license/"
+  },
+  "sources": [
+    {
+      "publisher": "MEAN WELL",
+      "title": "GST25A datasheet — specification table and notes 2, 4–6, page 2; revision 3 April 2026",
+      "url": "https://www.meanwell.com/Upload/PDF/GST25A/GST25A-SPEC.PDF"
+    },
+    {
+      "publisher": "TDK-Lambda",
+      "title": "Power Supplies A to Z — Line Regulation, Load Regulation and Local Sensing",
+      "url": "https://www.emea.lambda.tdk.com/uk/support/glossary-terms/l"
+    },
+    {
+      "publisher": "NI",
+      "title": "Power Supply Line and Load Regulation and Cascading Considerations — updated 1 July 2024",
+      "url": "https://www.ni.com/en/shop/electronic-test-instrumentation/power-supplies-and-loads/what-are-programmable-power-supplies/line-load-regulation-cascading.html"
+    }
+  ]
+},
   // Search intent: understand ST’s PICadvanced acquisition and its design-to-manufacturing significance.
   // Related questions: what capability is being acquired; when closing is expected; whether capacity changes; what customers should observe next.
   {
@@ -2316,7 +2381,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-06",
+  "featuredReviewedThrough": "2026-12-07",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5510,6 +5575,56 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      powerAdapterLineLoadRegulation: {
+  "topic": "Output voltage specifications",
+  "published": "7 December 2026",
+  "readTime": "5 min read",
+  "title": "Power-adapter regulation: separate voltage change from total tolerance",
+  "description": "Read line regulation, load regulation and voltage tolerance together. A MEAN WELL adapter example shows why percentages need their conditions before buyers compare offers.",
+  "imageAlt": "A white plug-in power adapter against a warm yellow background.",
+  "imageCaption": "Real photograph by Fortal Fototeca, 2022, via Pexels under the Pexels License. Adapter-category illustration, not the GST25A model, a voltage test or a ZIMONAI assignment. Proportionally resized, compressed and cropped for layout.",
+  "answer": "Line and load regulation describe how a power supply’s output changes when its input voltage or load changes [[source:2]]. In MEAN WELL’s GST25A specification, voltage tolerance already includes both effects and the initial setting tolerance [[source:1]]; those figures describe stated conditions, not every equipment configuration. Overseas buyers need that distinction to compare offers without counting the same allowance twice. ZIMONAI’s editorial view is that the useful requirement is an agreed voltage range at a defined measurement point, supported by conditions and records that match the intended use.",
+  "takeaways": [
+    "Line regulation varies the input; load regulation varies the load. Keep the other conditions attached to each figure.",
+    "Read the definition of total tolerance before adding individual percentages.",
+    "Match the measurement point and operating conditions to the equipment’s acceptance range."
+  ],
+  "sections": [
+    {
+      "title": "Start with the variable behind the percentage",
+      "paragraphs": [
+        "A line-regulation result holds other factors constant while input voltage changes. A load-regulation result instead changes the specified load [[source:2]]. Two quotations headed “regulation” can therefore answer different questions, even if both show 1%.",
+        "ZIMONAI recommends asking the supplier to identify which variable changed, its endpoints and the conditions held constant. Record whether the figure is a published specification or a result from an identified sample. A bare percentage cannot show whether two offers cover the same operating range."
+      ]
+    },
+    {
+      "title": "Read total tolerance before adding the rows",
+      "paragraphs": [
+        "For GST25A12-P1J, the manufacturer lists 12 V output, ±3.0% voltage tolerance, ±1.0% line regulation and ±3.0% load regulation. Note 4 includes setting, line and load effects within voltage tolerance; notes 5 and 6 place line testing at rated load and load testing between 10% and 100% [[source:1]].",
+        "For that table, adding the three rows into ±7% would count included effects again. The ±3% figure corresponds arithmetically to 11.64–12.36 V around 12 V, within the specification’s applicable conditions. This is a reading of a published limit, not a measurement of a purchased unit.",
+        "The purchasing implication is to keep the supplier’s definition beside the number. Another datasheet may organise its allowances differently. If a quotation omits the relationship between total tolerance and individual effects, ask for clarification before converting the figures into an acceptance range."
+      ]
+    },
+    {
+      "title": "Specify where the voltage matters",
+      "paragraphs": [
+        "The GST25A document defines its output-voltage setting at the plug terminal and 50% load [[source:1]]. TDK-Lambda separately explains that sensing voltage locally at the supply terminals does not correct voltage drop along connecting leads [[source:2]]. The location written on a report is therefore part of the result.",
+        "For a proposed equipment purchase, ZIMONAI recommends documenting the connector, cable configuration, measurement point, input conditions and load range alongside the required voltage limits. If a supplier measures at its adapter while the buyer specifies voltage at the equipment input, resolve that difference before approving the evidence. Neither location is inherently wrong; they serve different requirements.",
+        "A steady reading also leaves a separate question about sudden changes. NI describes transient ringing as output oscillation during recovery from a change in current [[source:3]]. Ask the responsible engineer to define any required transient assessment separately. A static regulation percentage alone does not describe that waveform.",
+        "The practical acceptance record should connect the requirement, tested configuration and observed result. That gives a later reviewer something specific to compare when a cable, adapter version or equipment load changes, instead of relying on a general claim of stable power."
+      ]
+    }
+  ],
+  "checklist": [
+    "Does the quote distinguish line regulation, load regulation and total tolerance?",
+    "Are the model, document revision and percentage definition recorded?",
+    "Which effects are already included in the total tolerance?",
+    "Do the input and load endpoints cover the intended comparison?",
+    "Do the cable, connector and measurement point match the requirement?",
+    "Are static voltage limits and any transient requirements assessed separately?"
+  ],
+  "limitsText": "Sources checked 7 December 2026. The GST25A example uses the manufacturer’s 3 April 2026 datasheet; it is not an independent test, supplier endorsement or a universal adapter limit. The voltage calculation is arithmetic applied to the stated tolerance. Procurement recommendations are ZIMONAI editorial analysis. These records alone do not establish product safety approval, batch consistency or performance in every temperature and equipment configuration. Electrical measurements belong with qualified personnel and an appropriate procedure."
+},
       stPicadvancedSiliconPhotonics: {
   "topic": "Photonics design and manufacturing",
   "published": "6 December 2026",
@@ -10354,6 +10469,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      powerAdapterLineLoadRegulation: {
+  "topic": "輸出電壓規格",
+  "published": "2026 年 12 月 7 日",
+  "readTime": "約 5 分鐘",
+  "title": "電源適配器調整率：分清變動量與總容差",
+  "description": "輸入調整率、負載調整率與電壓容差各有用途。以明緯電源適配器規格為例，說明買家比較百分比前，如何確認包含範圍、負載條件與量測位置。",
+  "imageAlt": "暖黃色背景前的白色插牆式電源適配器。",
+  "imageCaption": "Fortal Fototeca 於 2022 年拍攝的真實照片，經 Pexels 提供，依 Pexels License 使用。圖片為電源適配器類別示意，並非 GST25A 型號、電壓測試或 ZIMONAI 委託案。僅按比例縮放、壓縮及配合版面裁切。",
+  "answer": "輸入調整率與負載調整率，分別描述電源在輸入電壓或負載改變時，輸出電壓的變動程度 [[source:2]]。明緯 GST25A 的規格把這兩項影響與初始設定容差納入電壓容差，但適用範圍仍受文件條件限制 [[source:1]]。海外買家看懂這層關係，才能避免重複計入容差，也較容易比較不同報價。ZIMONAI 的編輯判讀是，採購要求應落在明確量測位置的電壓範圍，並用符合使用條件的紀錄支持，而不是只挑百分比較小的數字。",
+  "takeaways": [
+    "輸入調整率看輸入電壓變化；負載調整率看負載變化，各自的固定條件也要保留。",
+    "總容差可能已包含個別影響，相加之前先讀規格註解。",
+    "量測位置、線材與使用條件，應和設備的驗收範圍對得上。"
+  ],
+  "sections": [
+    {
+      "title": "先問百分比描述哪一種變化",
+      "paragraphs": [
+        "輸入調整率是在其他條件固定時，觀察輸入電壓變化帶來的輸出變動；負載調整率則改變指定的負載 [[source:2]]。報價若只寫調整率 1%，即使數字相同，也可能談的是不同項目。",
+        "ZIMONAI 建議向供應商確認：改變的是哪一個變數、起點與終點為何，以及哪些條件保持固定。紀錄也應分清原廠公布的規格與特定樣品的實測結果。少了這些資訊，單一百分比很難支持同一條件下的比較。"
+      ]
+    },
+    {
+      "title": "總容差已包含的項目，別再加一次",
+      "paragraphs": [
+        "明緯列出的 GST25A12-P1J 為 12 V，電壓容差為 ±3.0%，輸入調整率為 ±1.0%，負載調整率為 ±3.0%。註解 4 說明電壓容差已包含設定、輸入與負載的影響；註解 5、6 則分別指定額定負載及 10% 至 100% 負載的測試條件 [[source:1]]。",
+        "因此，把這張表的三列直接加成 ±7%，會重複計入已涵蓋的影響。以 12 V 計算，±3% 對應 11.64 至 12.36 V，但仍須放回規格適用的條件來看。這是對文件限值的換算，並不是某一台到貨產品的量測結果。",
+        "對採購而言，關鍵是讓數字旁邊留著定義。其他廠商可能用不同方式呈現容差；報價若沒有交代總值與個別項目的關係，就應先補齊說明，再訂驗收範圍。"
+      ]
+    },
+    {
+      "title": "把電壓要求寫到正確的位置",
+      "paragraphs": [
+        "GST25A 文件將輸出電壓的設定位置定在插頭端子，負載為 50% [[source:1]]。TDK-Lambda 另說明，在電源輸出端就地偵測電壓，並不會補償連接導線上的壓降 [[source:2]]。因此，報告寫在哪裡量測，本身就是理解數據的必要條件。",
+        "ZIMONAI 建議，設備採購文件應把接頭、線材配置、量測位置、輸入條件與負載範圍，和允許的電壓上下限一起記錄。供應商若量在適配器端，而買家要求的是設備入口電壓，雙方應先釐清這個差異。兩種位置都有用途，適用的驗收要求卻未必相同。",
+        "穩定後的讀值，也沒有涵蓋突然變化的全部過程。NI 說明，電流突然改變後的恢復過程可能出現輸出電壓振鈴 [[source:3]]。若設備需要這類動態評估，應由負責工程人員另訂條件；靜態調整率的百分比，無法單獨描述整段波形。",
+        "有用的驗收紀錄，應能連起要求、受測配置與實際結果。日後更換線材、適配器版本或設備負載時，才有具體資料可供比較，而不只留下籠統的供電穩定結論。"
+      ]
+    }
+  ],
+  "checklist": [
+    "報價是否分清輸入調整率、負載調整率與總容差？",
+    "型號、文件版本與百分比的定義是否齊全？",
+    "總容差已包含哪些影響？",
+    "輸入電壓與負載的起訖條件，是否符合比較目的？",
+    "線材、接頭與量測位置是否符合驗收要求？",
+    "靜態電壓範圍與需要的動態表現，是否分別評估？"
+  ],
+  "limitsText": "資料核對日期為 2026 年 12 月 7 日。GST25A 範例取自原廠 2026 年 4 月 3 日版規格，並非獨立實測、供應商推薦或所有電源適配器的通用限值。電壓範圍為依容差進行的算術換算，採購建議屬 ZIMONAI 編輯分析。上述紀錄不足以單獨確認產品安全認證、批次一致性或所有溫度與設備配置的表現。電氣量測應交由具資格人員依適當程序執行。"
+},
       stPicadvancedSiliconPhotonics: {
   "topic": "矽光子設計與製造",
   "published": "2026 年 12 月 6 日",
@@ -15159,6 +15324,56 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      powerAdapterLineLoadRegulation: {
+  "topic": "输出电压规格",
+  "published": "2026 年 12 月 7 日",
+  "readTime": "约 5 分钟",
+  "title": "电源适配器调整率：分清变化量与总容差",
+  "description": "电网调整率、负载调整率与电压容差并非同一指标。通过明纬适配器规格，了解采购比较中应保留的定义、负载区间和测量位置。",
+  "imageAlt": "暖黄色背景前的一只白色插墙式电源适配器。",
+  "imageCaption": "真实照片由 Fortal Fototeca 于 2022 年拍摄，经 Pexels 提供，依据 Pexels License 使用。画面仅作适配器类别示意，不是 GST25A 产品、电压测试或 ZIMONAI 项目记录。图片仅作等比例缩放、压缩和版面裁切。",
+  "answer": "电网调整率和负载调整率，说明电源在输入电压或负载发生变化时，输出电压会有多大变化 [[source:2]]。明纬 GST25A 规格中的电压容差，已将这两项影响与初始设定容差纳入，但这一约定有相应的适用条件 [[source:1]]。对海外采购方而言，厘清包含关系有助于避免重复计算，也能让不同报价的比较更有依据。ZIMONAI 的编辑判断是，采购要求应明确电压在哪个位置、哪些条件下满足什么范围，再用对应记录支持，而不宜只按百分比大小排序。",
+  "takeaways": [
+    "电网调整率改变输入电压，负载调整率改变负载；比较时保留各自的固定条件。",
+    "总容差可能已包含分项影响，先看定义再决定如何计算。",
+    "测量位置、线缆配置与工作条件，需要对应设备的验收要求。"
+  ],
+  "sections": [
+    {
+      "title": "同一个百分比，可能回答不同问题",
+      "paragraphs": [
+        "电网调整率观察输入电压变化造成的输出变化，其他因素保持不变；负载调整率则针对规定的负载变化 [[source:2]]。报价里只有调整率 1% 时，采购方还不知道它描述的是哪种变化。",
+        "ZIMONAI 建议把问题落到具体条件：哪个变量发生变化、变化区间是什么、其余条件如何固定。同时注明数据来自公开规格，还是某个样品的测量。这样整理后，才容易判断两份报价是否具备可比性。"
+      ]
+    },
+    {
+      "title": "先弄清总容差包含什么",
+      "paragraphs": [
+        "在 GST25A12-P1J 的规格中，明纬列出 12 V 输出、±3.0% 电压容差、±1.0% 电网调整率和 ±3.0% 负载调整率。注释 4 将设定、电网及负载影响纳入电压容差；注释 5、6 分别规定额定负载和 10% 至 100% 负载的测试条件 [[source:1]]。",
+        "把这三行简单相加得到 ±7%，会重复计入已包含的影响。按 12 V 的 ±3% 换算，范围是 11.64 至 12.36 V，适用时仍需遵守规格条件。这个结果来自限值计算，并不代表已经测量过某台交付产品。",
+        "采购表里应同时保留容差的定义。其他文件未必采用同一种表达方式；若供应商只给出分项数字，却没有解释总容差如何构成，应先澄清，再确定验收上下限。"
+      ]
+    },
+    {
+      "title": "从适配器端，落实到设备要求",
+      "paragraphs": [
+        "GST25A 文件以插头端子、50% 负载作为输出电压设定条件 [[source:1]]。TDK-Lambda 对本地电压采样的解释则指出，在电源输出端采样不会补偿连接导线的压降 [[source:2]]。报告中的测量位置因此不能省略。",
+        "ZIMONAI 建议采购方把连接器、线缆配置、测量位置、输入条件和负载区间，与允许的电压范围一并写入要求。如果供应商在适配器端测量，买家却按设备入口电压验收，就需要先统一这项约定。测量位置不同并不等于方法错误，但结果不能直接互换。",
+        "稳定读数之外，还要区分突变过程。NI 说明，电流突然变化后的恢复阶段可能出现输出电压振铃 [[source:3]]。设备若有相关需求，应由负责工程人员单独制定动态评估条件；静态调整率无法完整表达这段波形。",
+        "验收资料应能对应采购要求、受测配置和实际结果。后续更改线缆、适配器版本或设备负载时，审核人员才有依据判断原有记录是否仍然适用，而不是反复讨论电源是否稳定这类笼统问题。"
+      ]
+    }
+  ],
+  "checklist": [
+    "报价是否区分电网调整率、负载调整率和总容差？",
+    "是否记录准确型号、文件版本及百分比定义？",
+    "总容差中已经包含哪些分项影响？",
+    "输入电压和负载变化区间是否符合比较需求？",
+    "线缆、连接器及测量位置是否对应验收条件？",
+    "静态电压限值与所需的动态表现是否分别评估？"
+  ],
+  "limitsText": "资料核查日期为 2026 年 12 月 7 日。GST25A 示例依据原厂 2026 年 4 月 3 日版规格，不构成独立测试、供应商推荐或所有适配器的统一限值。电压范围由容差进行算术换算，采购建议属于 ZIMONAI 编辑分析。单凭这些记录，尚不足以确认产品安全认证、批次一致性或所有温度与设备配置下的表现。电气测量应由具备资格的人员按照适当程序完成。"
+},
       stPicadvancedSiliconPhotonics: {
   "topic": "硅光设计与制造",
   "published": "2026 年 12 月 6 日",
