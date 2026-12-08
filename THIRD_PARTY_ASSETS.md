@@ -562,3 +562,11 @@ These are editorial product/category photographs. They do not depict ZimonAI off
 - This is an adapter-category illustration. All three captions expressly distinguish it from GST25A, voltage measurements and ZIMONAI assignments. No claim of supplier identity, product endorsement, certification or field work.
 - Separate existing focal selections retained for this photograph: card `53% 76%`, desktop `51% 74%`, mobile `54% 71%`. Rendered checks must preserve adapter body and pins. Regular hub/category/search cards retain their existing text-only layout; the schema card crop is inspected separately.
 - Infineon GaN remains the featured story for its direct charger-manufacturing relevance; review-through date advanced to 7 December. No template, navigation, service or other article changes.
+
+## TSMC Arizona fifth-fab news — archival Fab 21 aerial photograph
+
+- Local asset: `src/assets/editorial-tsmc-arizona-fab21.jpg` (1600 × 1200 JPEG).
+- Photographer: Hunter Trick (TrickHunter), “231105-1 TSMC Fab 21 construction,” taken November 5, 2023. [Original file and attribution](https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), including permission for commercial reuse and adapted crops under the same licence.
+- Downloaded December 8, 2026 from the Wikimedia Commons original (8064 × 6048; SHA-256 `87cdbe668c2250341a26e2f6e0067f5212450addc0f5ccf887d081ac554f4214`). Proportionally resized and JPEG-compressed. No added, removed or generated image content.
+- Used in the three knowledge-base versions of the December 4, 2026 fifth-fab groundbreaking report. The December ceremony images checked did not establish a photographer and compatible reuse basis for the intended crop. This alternative shows the same Phoenix manufacturing campus under construction in 2023, before the event. Each caption identifies the date, the older Fab 21 construction and the author, links the original file, and discloses processing.
+- Crop positions: card 44% 45%, article desktop 49% 44%, article mobile 39% 48%. The displayed crops remain under CC BY-SA 4.0. The image represents the documented facility and does not imply a ZIMONAI visit, customer or assignment.

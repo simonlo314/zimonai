@@ -7,6 +7,80 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: understand the fifth TSMC Arizona fab and its implications for chip supply.
+  // Related questions: what broke ground; what the South Campus adds; how much investment was confirmed; when wafer and packaging capacity can support the same product.
+  {
+    "id": "knowledge-tsmc-arizona-fifth-fab",
+    "key": "tsmcArizonaFifthFab",
+    "contentType": "current-affairs",
+    "slug": "knowledge/tsmc-arizona-fifth-fab",
+    "category": "factory-onsite",
+    "products": [
+      "general"
+    ],
+    "markets": [
+      "united-states"
+    ],
+    "keywords": {
+      "en": [
+        "TSMC Arizona fifth fab",
+        "TSMC South Campus Phoenix",
+        "Arizona advanced packaging"
+      ],
+      "zh-tw": [
+        "台積電亞利桑那州第五廠",
+        "台積電鳳凰城南廠區",
+        "美國先進封裝"
+      ],
+      "zh-cn": [
+        "台积电亚利桑那州第五座晶圆厂",
+        "台积电凤凰城南园区",
+        "美国先进封装"
+      ]
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "image": "/assets/editorial-tsmc-arizona-fab21.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 1200,
+    "imageCrop": {
+      "card": "44% 45%",
+      "article": "49% 44%",
+      "mobile": "39% 48%"
+    },
+    "photo": {
+      "photographer": "Hunter Trick (TrickHunter)",
+      "page": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "TSMC",
+        "title": "Fifth Arizona fab groundbreaking and South Campus dedication — December 4, 2026",
+        "url": "https://pr.tsmc.com/english/news/3358"
+      },
+      {
+        "publisher": "Central News Agency",
+        "title": "TSMC confirms its previously announced U.S. investment plan — December 5, 2026",
+        "url": "https://focustaiwan.tw/business/202612050002"
+      },
+      {
+        "publisher": "TSMC Investor Relations",
+        "title": "2025 annual report and the first Arizona fab’s production milestone",
+        "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html"
+      },
+      {
+        "publisher": "Associated Press",
+        "title": "On-site reporting on TSMC’s Phoenix groundbreaking — December 4, 2026",
+        "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY-SA 4.0 licence for the archival photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
   // Search intent: compare adapter line/load regulation without double-counting total voltage tolerance.
   // Related questions: which variable changes; what total tolerance includes; where voltage is measured; how static and transient evidence differ.
   {
@@ -2381,7 +2455,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-07",
+  "featuredReviewedThrough": "2026-12-08",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5575,6 +5649,55 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      tsmcArizonaFifthFab: {
+        "topic": "Chip manufacturing in Arizona",
+        "published": "8 December 2026",
+        "readTime": "4 min read",
+        "title": "TSMC breaks ground on its fifth Arizona fab",
+        "description": "TSMC broke ground on its fifth Phoenix fab on December 4. What the South Campus plan means for U.S. chipmaking and advanced packaging.",
+        "imageAlt": "Aerial photograph of TSMC Fab 21 under construction in Phoenix, Arizona, in November 2023.",
+        "imageCaption": "Archival aerial photo of TSMC Fab 21 in Phoenix, taken November 5, 2023 by Hunter Trick (TrickHunter), via Wikimedia Commons under CC BY-SA 4.0. Resized, compressed and cropped under the same licence. The image predates the fifth-fab ceremony and shows the earlier campus buildout.",
+        "labels": {
+          "summary": "News summary",
+          "checklist": "What to watch next",
+          "limits": "What remains uncertain"
+        },
+        "answer": "TSMC broke ground on its fifth Arizona fab in Phoenix on December 4, 2026 and dedicated its South Campus plan [[source:1]]. The company described a multiyear campus with advanced wafer manufacturing and on-site packaging, and later told Taiwan’s Central News Agency that its planned U.S. investment remained US$265 billion [[source:2]]. What matters for the supply chain is when those two operations can serve the same product. ZIMONAI sees separate milestones for wafer production and packaging qualification as more informative than a single date for the campus.",
+        "takeaways": [
+          "The December 4 ceremony marked construction of the fifth fab and the dedication of the South Campus plan.",
+          "TSMC lists several process generations for the combined campus. Its release sets no start date for fifth-fab volume production.",
+          "For chip supply, a wafer line and an approved packaging route are separate milestones."
+        ],
+        "sections": [
+          {
+            "title": "A fifth fab and a larger Phoenix campus",
+            "paragraphs": [
+              "In northern Phoenix, TSMC held a groundbreaking for its fifth advanced fab and formally dedicated its South Campus plan [[source:1]]. The company put the North and South campuses together at 2,000 acres. Its release names 4nm, 3nm, 2nm and A14 in the campus-wide technology plan and includes advanced packaging at the site [[source:1]].",
+              "The ceremony also produced two investment figures. President Donald Trump cited US$365 billion, while TSMC subsequently confirmed to Central News Agency and the Associated Press that its planned U.S. investment remained US$265 billion, the figure announced in July [[source:2]] [[source:4]]. This is a multiyear investment plan covering the U.S. programme. The company provided no separate fifth-fab budget in its December release [[source:1]]."
+            ]
+          },
+          {
+            "title": "Arizona’s first chips are already in production",
+            "paragraphs": [
+              "TSMC’s 2025 annual report records that its first Arizona fab began volume production of 4nm chips in the fourth quarter of 2024 [[source:3]]. That operating line is a useful reference point as the campus expands. The fifth-fab ceremony is an earlier construction milestone, and the release lists technologies for the combined campuses without assigning a full schedule to individual facilities [[source:1]].",
+              "Fabrication creates the dies on a wafer. Depending on the chip, advanced packaging connects dies to one another and to a substrate so they can work as a single component. Bringing those operations closer could add options for where a product is made and finished. To use that route, a particular chip still needs both a suitable process and a packaging configuration that has cleared its own qualification."
+            ]
+          },
+          {
+            "title": "When does a new route become available?",
+            "paragraphs": [
+              "ZIMONAI’s assessment is that the useful supply milestone comes when a named product can move through both operations on a confirmed schedule. Equipment installation and wafer ramp give evidence about the front end. The timing of packaging equipment, qualification and actual customer availability shows when the back end can support the same product.",
+              "The ceremony makes the Phoenix expansion easier to track by facility. The next indication of usable supply will be a milestone tied to a specific process or package, followed by confirmation that customers can place orders against it."
+            ]
+          }
+        ],
+        "checklist": [
+          "A facility-specific date for equipment installation or volume production.",
+          "Which packaging process is planned for Phoenix, and when that line reaches qualification.",
+          "A dated customer announcement identifying both the process and the packaging route."
+        ],
+        "limitsText": "Reporting checked December 8, 2026. The event took place December 4 in Phoenix. The company’s ceremony release gives a campus plan, with fifth-fab output, customer allocations and first delivery dates still undisclosed in the cited materials. Effects on lead times and sourcing flexibility are ZIMONAI editorial analysis."
+      },
       powerAdapterLineLoadRegulation: {
   "topic": "Output voltage specifications",
   "published": "7 December 2026",
@@ -10469,6 +10592,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      tsmcArizonaFifthFab: {
+        "topic": "美國晶圓製造",
+        "published": "2026 年 12 月 8 日",
+        "readTime": "約 4 分鐘",
+        "title": "台積電亞利桑那州第五廠動土",
+        "description": "台積電於 12 月 4 日在鳳凰城為第五座晶圓廠動土，同步公布南廠區進展。從晶圓製造與先進封裝看後續供貨。",
+        "imageAlt": "2023 年 11 月，台積電亞利桑那州鳳凰城 Fab 21 工地空拍。",
+        "imageCaption": "Hunter Trick（TrickHunter）於 2023 年 11 月 5 日空拍鳳凰城 Fab 21 工地。圖片來自 Wikimedia Commons，依 CC BY-SA 4.0 授權等比例縮小、壓縮及裁切。畫面是早期廠區，拍攝時間早於第五廠動土。",
+        "labels": {
+          "summary": "新聞摘要",
+          "checklist": "接下來觀察什麼",
+          "limits": "仍待公布的資訊"
+        },
+        "answer": "台積電於 2026 年 12 月 4 日在美國鳳凰城為亞利桑那州第五廠動土，同場公布南廠區規畫進展 [[source:1]]。公司規畫在園區內結合先進晶圓製造與封裝，會後也向中央社確認，美國投資計畫仍為 2,650 億美元 [[source:2]]。這次擴廠把在地封裝帶入供應鏈焦點，讓晶圓出廠後的生產路徑也成為看點。ZIMONAI 的編輯判讀是，要看同一款晶片何時能完成兩道製程的驗證，才能判斷新廠對供貨有多少影響。",
+        "takeaways": [
+          "第五廠在鳳凰城舉行動土典禮，南廠區規畫也在同一場活動中亮相。",
+          "會後台積電確認，美國投資計畫維持 2,650 億美元。",
+          "一款晶片何時能交貨，要看晶圓製造與封裝進度。"
+        ],
+        "sections": [
+          {
+            "title": "第五廠動土，北、南廠區一併規畫",
+            "paragraphs": [
+              "台積電在鳳凰城北側園區舉行活動，為第五座先進晶圓廠動土，也公布南廠區的整體規畫進展 [[source:1]] [[source:4]]。公司表示，北、南廠區合計約 2,000 英畝。公告列舉的製程包括 4 奈米、3 奈米、2 奈米及 A14，並把先進封裝納入美國廠區規畫。這是整個園區的藍圖 [[source:1]]。",
+              "現場談到的投資數字一度有出入。美國總統川普提到 3,650 億美元。中央社及美聯社隨後向台積電查證，公司確認對美投資計畫仍是 7 月公布的 2,650 億美元 [[source:2]] [[source:4]]。這個數字涵蓋多年投資，第五廠的單廠預算則未在當日公告列出 [[source:1]]。"
+            ]
+          },
+          {
+            "title": "第一廠已量產，封裝仍有自己的時程",
+            "paragraphs": [
+              "亞利桑那州已有可對照的量產紀錄。台積電年報記載，當地第一廠於 2024 年第四季開始量產 4 奈米製程 [[source:3]]。第五廠這次來到動土階段，公告尚未列出它的量產日期或各期廠房的完整製程分工 [[source:1]]。",
+              "晶圓製造完成後，晶粒還要封裝，才能成為系統可用的元件。部分先進晶片也需要在封裝時把多顆晶粒連接在一起。若適用的晶圓與封裝製程能在同一地區銜接，客戶未來可能多一條生產路徑。這項選擇何時可用，仍取決於封裝線進度及個別產品的驗證。"
+            ]
+          },
+          {
+            "title": "接下來要看哪些進度",
+            "paragraphs": [
+              "ZIMONAI 的判讀是，把晶圓廠和封裝線的進度放在一起看，才能知道哪款晶片有機會就近完成製造。對採購來說，設備進廠、晶圓開始量產、封裝通過客戶驗證，各自回答不同的問題。",
+              "這次典禮讓鳳凰城擴廠有了明確的工程節點。下一個能改變供貨判斷的消息，會是特定製程或封裝線完成哪項驗證，以及客戶能從何時開始取得合格產品。"
+            ]
+          }
+        ],
+        "checklist": [
+          "第五廠何時開始設備安裝，何時公布量產時程？",
+          "鳳凰城封裝線將支援哪些製程，何時完成資格驗證？",
+          "客戶何時確認同一款產品的晶圓與封裝來源？"
+        ],
+        "limitsText": "本篇於 2026 年 12 月 8 日核對資料，事件於美國當地時間 12 月 4 日發生。公開公告未列出第五廠的產量、客戶配額或首次交貨時間。文中的供應鏈與交期解讀屬 ZIMONAI 編輯分析。"
+      },
       powerAdapterLineLoadRegulation: {
   "topic": "輸出電壓規格",
   "published": "2026 年 12 月 7 日",
@@ -15324,6 +15496,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      tsmcArizonaFifthFab: {
+        "topic": "美国晶圆制造",
+        "published": "2026 年 12 月 8 日",
+        "readTime": "约 4 分钟",
+        "title": "台积电亚利桑那州第五座晶圆厂动工",
+        "description": "台积电 12 月 4 日为凤凰城第五座晶圆厂举行奠基仪式。梳理南园区规划以及晶圆制造和先进封装的供货进度。",
+        "imageAlt": "2023 年 11 月，台积电位于亚利桑那州凤凰城的 Fab 21 建设工地航拍。",
+        "imageCaption": "这张历史航拍由 Hunter Trick（TrickHunter）于 2023 年 11 月 5 日在凤凰城拍摄，画面为早期 Fab 21 工地。图片来自 Wikimedia Commons，按 CC BY-SA 4.0 许可等比缩放、压缩和裁剪。拍摄时间早于第五座工厂的奠基仪式。",
+        "labels": {
+          "summary": "新闻摘要",
+          "checklist": "接下来关注什么",
+          "limits": "尚待披露的事项"
+        },
+        "answer": "2026 年 12 月 4 日，台积电在美国凤凰城举行亚利桑那州第五座晶圆厂的奠基仪式，并介绍南园区规划 [[source:1]]。园区拟同时布局先进晶圆制造和先进封装。台积电会后向中央社确认，在美投资计划仍为 2,650 亿美元 [[source:2]]。值得关注的是，两道工序能否为同一款芯片在当地衔接。ZIMONAI 的编辑判断是，供应链应分别跟踪晶圆量产与封装验证进度，才能看出扩建何时可能带来可用产能。",
+        "takeaways": [
+          "凤凰城第五座晶圆厂举行奠基仪式，南园区规划同步亮相。",
+          "2,650 亿美元是台积电此前公布的在美投资规模，建设将分多年推进。",
+          "整颗芯片何时能交付，取决于晶圆制造和封装进度。"
+        ],
+        "sections": [
+          {
+            "title": "凤凰城扩建走到哪一步",
+            "paragraphs": [
+              "台积电在凤凰城为第五座先进晶圆厂奠基，并在同一场活动中介绍南园区的总体规划 [[source:1]]。按公司公布的方案，南北园区合计约 2,000 英亩，涵盖 4 纳米、3 纳米、2 纳米及 A14 等工艺，并规划在当地提供先进封装 [[source:1]]。这些安排面向整个园区。",
+              "投资口径在仪式当天出现分歧。美国总统特朗普提到 3,650 亿美元。台积电随后向中央社和美联社说明，计划规模维持 7 月公布的 2,650 亿美元 [[source:2]] [[source:4]]。这是多年在美投资的总规模，12 月的公告没有公布第五座晶圆厂的独立预算 [[source:1]]。"
+            ]
+          },
+          {
+            "title": "既有产线与新增工厂处于不同阶段",
+            "paragraphs": [
+              "根据台积电年报，亚利桑那州首座工厂已在 2024 年第四季度开始量产 4 纳米芯片 [[source:3]]。这项记录能说明当地已有量产基础。第五座晶圆厂此次确认的是奠基，台积电还没有在公告中给出这座工厂的量产时间和具体工艺分配 [[source:1]]。",
+              "晶圆产线生产裸片，封装则把裸片接入后续系统，有些芯片还要把多颗裸片集成到一个封装里。如果两道工序在同一区域都有合适的产线，客户可能多一种生产安排。实际采用哪条路线，要等相关产品在制造和封装环节都通过验证。"
+            ]
+          },
+          {
+            "title": "从项目进度看到产品供应",
+            "paragraphs": [
+              "ZIMONAI 关心的是工程进度何时能对应到具体产品。晶圆设备进场、工艺量产和封装验证分别反映不同阶段。客户若要据此安排采购，需要知道同一款芯片是否有对应的晶圆制造和封装计划。",
+              "这场奠基仪式增加了一个可以跟踪的建设节点。接下来，设备安装、封装线投产和客户公布的首批交付，比园区总体规模更能说明扩建将怎样影响供货。"
+            ]
+          }
+        ],
+        "checklist": [
+          "第五座晶圆厂是否公布了设备进场或量产日期？",
+          "当地先进封装线何时投产，已明确支持哪些工艺？",
+          "是否有客户同时确认特定芯片的制造和封装安排？"
+        ],
+        "limitsText": "资料核查日期为 2026 年 12 月 8 日，仪式于凤凰城当地时间 12 月 4 日举行。已引用的公开资料没有披露第五座晶圆厂的产出、客户配额或首批交付日期。关于供货选择和采购节奏的解读属于 ZIMONAI 编辑分析。"
+      },
       powerAdapterLineLoadRegulation: {
   "topic": "输出电压规格",
   "published": "2026 年 12 月 7 日",

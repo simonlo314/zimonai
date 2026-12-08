@@ -2011,3 +2011,18 @@ test("Adapter regulation keeps native tolerance and measurement terms intact",()
  const terms={"zh-tw": ["輸入調整率", "負載調整率", "調整率", "總容差", "電壓容差", "初始設定", "變動量", "輸入電壓", "輸出電壓", "量測位置", "百分比", "重複計入", "插頭端子", "就地偵測", "連接導線", "電壓振鈴", "靜態調整率", "動態評估", "受測配置", "算術換算", "設定容差", "額定負載", "起訖條件", "包含範圍", "驗收範圍", "穩定讀值", "明緯", "靜態", "變數", "起點", "終點", "容差", "壓降", "線材", "接頭", "計入", "上下限", "初始", "設定", "涵蓋", "動態", "變動", "分清"], "zh-cn": ["电网调整率", "负载调整率", "调整率", "总容差", "电压容差", "初始设定", "变化量", "输入电压", "输出电压", "测量位置", "百分比", "重复计算", "插头端子", "本地电压采样", "连接导线", "电压振铃", "静态调整率", "动态评估", "受测配置", "算术换算", "设定容差", "额定负载", "变化区间", "包含关系", "验收范围", "稳定读数", "明纬", "静态", "变量", "起点", "终点", "容差", "压降", "线缆", "连接器", "计入", "上下限", "初始", "设定", "涵盖", "动态", "变化", "分清"]};
  for(const [locale,words]of Object.entries(terms))for(const term of [...words,"GST25A12-P1J","GST25A","Pexels License","3 April 2026","1 July 2024","±3.0%","±1.0%","±3%","±7%"]){const text=term+"。";const html=protectCjkText(text,locale);assert.ok(html.includes(">"+text+"</span>"),locale+term);assert.equal(removeProtectionMarkup(html),text);}
 });
+
+test('Arizona fab reporting keeps site terms and investment amounts together', () => {
+  const terms = {
+    'zh-tw': ['台積電', '亞利桑那州', '第五廠', '第五廠動土', '南廠區', '鳳凰城', '先進封裝', '封裝進度', '4 奈米', '2,650 億美元'],
+    'zh-cn': ['台积电', '亚利桑那州', '第五座', '第五座晶圆厂动工', '南园区', '凤凰城', '先进封装', '封装进度', '4 纳米', '2,650 亿美元']
+  };
+  for (const [locale, words] of Object.entries(terms)) {
+    for (const word of [...words, 'Fab 21', 'Hunter Trick', 'CC BY-SA 4.0', 'December 4, 2026']) {
+      const text = word + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + word);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});
