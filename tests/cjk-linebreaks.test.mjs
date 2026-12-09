@@ -2026,3 +2026,20 @@ test('Arizona fab reporting keeps site terms and investment amounts together', (
     }
   }
 });
+
+test('Adapter MTBF keeps reliability methods, hours and native terms together', () => {
+  const shared = ['GST60A', 'Telcordia SR-332', 'MIL-HDBK-217F', 'IEC 61709', 'LG PA-1650-43', '25 °C'];
+  const localTerms = {
+    'zh-tw': ['平均故障間隔', '可靠度預估', '固定故障率', '信賴下限', '預估條件', '試驗紀錄', '使用紀錄', '退貨紀錄', '規格表', '可靠度', '功能範圍', '故障定義', '保固年限', '362 萬小時', '70.97 萬小時', '時數怎麼讀'],
+    'zh-cn': ['平均故障间隔', '可靠性预计', '恒定失效率', '置信下限', '小时数', '同一行', '失效次数', '失效判定', '累计试验时长', '出货件数', '保修条款', '交付批次', '362 万小时', '70.97 万小时', '小时数怎么看']
+  };
+
+  for (const [locale, terms] of Object.entries(localTerms)) {
+    for (const term of [...shared, ...terms]) {
+      const text = term + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});

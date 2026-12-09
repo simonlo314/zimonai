@@ -7,6 +7,80 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: compare the MTBF values given for external power adapters.
+  // Related questions: why one series has two estimates; which assumptions matter; how measured MTBF differs; how to evaluate field returns.
+  {
+    "id": "knowledge-power-adapter-mtbf",
+    "key": "powerAdapterMtbf",
+    "contentType": "industry-knowledge",
+    "slug": "knowledge/power-adapter-mtbf",
+    "category": "product-transport-documents",
+    "products": [
+      "power-adapter"
+    ],
+    "markets": [
+      "global"
+    ],
+    "keywords": {
+      "en": [
+        "power adapter MTBF",
+        "power supply MTBF versus service life",
+        "Telcordia SR-332 MIL-HDBK-217F comparison"
+      ],
+      "zh-tw": [
+        "電源適配器 MTBF",
+        "平均故障間隔",
+        "電源供應器使用壽命"
+      ],
+      "zh-cn": [
+        "电源适配器 MTBF",
+        "平均故障间隔时间",
+        "可靠性预计和使用寿命"
+      ]
+    },
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "image": "/assets/editorial-adapter-mtbf-lg.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 1165,
+    "imageCrop": {
+      "card": "44% 64%",
+      "article": "46% 58%",
+      "mobile": "42% 53%"
+    },
+    "photo": {
+      "photographer": "Dinkun Chen",
+      "page": "https://commons.wikimedia.org/wiki/File:LG_AC_ADAPTER_PA-1650-43.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "MEAN WELL",
+        "title": "GST60A datasheet — MTBF row on page 2, revision 3 April 2026",
+        "url": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF#page=2"
+      },
+      {
+        "publisher": "Defense Logistics Agency (ASSIST)",
+        "title": "MIL-HDBK-217 — Reliability Prediction of Electronic Equipment",
+        "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=53939"
+      },
+      {
+        "publisher": "IEC",
+        "title": "IEC 61709:2017 — failure-rate reference conditions and stress models",
+        "url": "https://webstore.iec.ch/en/publication/28554"
+      },
+      {
+        "publisher": "NIST/SEMATECH",
+        "title": "Engineering Statistics Handbook — estimating MTBF and confidence bounds",
+        "url": "https://www.itl.nist.gov/div898/handbook/apr/section4/apr451.htm"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY-SA 4.0 licence for the editorial photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
   // Search intent: understand the fifth TSMC Arizona fab and its implications for chip supply.
   // Related questions: what broke ground; what the South Campus adds; how much investment was confirmed; when wafer and packaging capacity can support the same product.
   {
@@ -2455,7 +2529,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-08",
+  "featuredReviewedThrough": "2026-12-09",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5649,6 +5723,52 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      powerAdapterMtbf: {
+        "topic": "Adapter reliability",
+        "published": "9 December 2026",
+        "readTime": "4 min read",
+        "title": "What MTBF means on a power adapter datasheet",
+        "description": "One adapter datasheet gives two MTBF values. See how prediction methods, test data and returns records answer different purchasing questions.",
+        "imageAlt": "White LG desktop power adapter with its label, attached cable and right-angle DC plug.",
+        "imageCaption": "LG PA-1650-43 adapter and DC plug, photographed by Dinkun Chen in August 2022. Editorial illustration via Wikimedia Commons under CC BY-SA 4.0. Resized, compressed and cropped under the same licence. The photographed model is separate from the MEAN WELL example.",
+        "answer": "On a power adapter datasheet, MTBF (mean time between failures) often comes from a reliability prediction. MEAN WELL’s GST60A sheet gives two values for the same series and names a different prediction method for each [[source:1]]. An individual adapter’s service life still requires separate evidence. A buyer comparing offers needs a common method and operating conditions. ZIMONAI’s editorial view is that the calculated number belongs in a design comparison, while a reliability decision for a purchase needs test or field data tied to the quoted revision.",
+        "takeaways": [
+          "Read the prediction method and its conditions alongside the hours.",
+          "A predicted MTBF, a test estimate and a warranty period answer different questions.",
+          "Keep the exact adapter model and hardware revision on any supporting records."
+        ],
+        "sections": [
+          {
+            "title": "Why one series has two MTBF figures",
+            "paragraphs": [
+              "Page 2 of the GST60A datasheet, dated 3 April 2026, lists 3,620,000 hours minimum under Telcordia SR-332 and 709,700 hours minimum under MIL-HDBK-217F, with 25°C printed beside the latter [[source:1]]. These entries sit in a shared row for the series. The table’s general note lists 230 V AC input, rated load, 25°C and 70% relative humidity. The two estimates come from different methods, and the datasheet does not show how individual assumptions contribute to the gap.",
+              "The U.S. Defense Logistics Agency lists MIL-HDBK-217 as a handbook for estimating the inherent reliability of mature electronic designs [[source:2]]. Its reference in the datasheet identifies a prediction method. It does not confer military qualification. Also, the word “minimum” in this row is part of the published specification. The page does not give it as a statistical confidence bound from a test."
+            ]
+          },
+          {
+            "title": "Put both quotations on the same basis",
+            "paragraphs": [
+              "IEC 61709 explains why reference conditions matter when comparing component failure rates. Stress models can translate a rate to another operating condition within the components’ specified functional limits [[source:3]]. That general principle helps explain why model version, ambient temperature, load and environment belong beside a reliability estimate. IEC 61709 is background here. MEAN WELL names other methods for the GST60A values.",
+              "For a sourcing decision, ask both suppliers to identify the exact quoted model and hardware revision and state the method, version and assumptions. A comparison becomes more meaningful when both estimates cover the same conditions and scope. If one supplier used a lighter load or a different environment, ask for figures on a common basis before scoring the quotes."
+            ]
+          },
+          {
+            "title": "Ask what backs the order you will place",
+            "paragraphs": [
+              "An MTBF estimate from testing has its own inputs. In the constant-rate model described by NIST, an estimate uses cumulative operating time across the units and the number of failures, with confidence bounds reported separately. A test with no observed failures can support a lower bound under the model [[source:4]]. To interpret a report, look for the tested revision, operating conditions, aggregate unit-hours, failure definition, failure count and confidence level.",
+              "ZIMONAI would treat field returns as a third source of evidence. Ask for units shipped, the observation period and how confirmed adapter faults were classified. A return ratio without time in service cannot be compared directly with a modelled failure rate. Where wear-out or replacement planning is the concern, request evidence for that use pattern and review the warranty terms separately."
+            ]
+          }
+        ],
+        "checklist": [
+          "Record the complete order code and hardware revision.",
+          "Identify the prediction method, revision, temperature, load and environment.",
+          "Ask whether the calculation covers the quoted version and its intended duty.",
+          "For a reported test, check unit-hours, the failure definition, counts and confidence level.",
+          "For returns, ask for shipment counts, the observation period and confirmed fault categories."
+        ],
+        "limitsText": "Sources checked 9 December 2026. The two figures come from a manufacturer’s series datasheet. They are not an independent reliability test, a service-life guarantee or evidence about a purchase lot. The comparison and records to request are ZIMONAI editorial analysis."
+      },
       tsmcArizonaFifthFab: {
         "topic": "Chip manufacturing in Arizona",
         "published": "8 December 2026",
@@ -10592,6 +10712,52 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      powerAdapterMtbf: {
+        "topic": "適配器可靠度",
+        "published": "2026 年 12 月 9 日",
+        "readTime": "約 4 分鐘",
+        "title": "電源適配器 MTBF 時數怎麼讀？",
+        "description": "同一系列有兩個 MTBF 時數，差異來自什麼？從明緯規格看懂預估條件、實測紀錄與退貨資料各自的用途。",
+        "imageAlt": "白色 LG 桌上型電源適配器，外殼有銘牌，一旁是連接線與直角直流插頭。",
+        "imageCaption": "Dinkun Chen 於 2022 年 8 月拍攝的 LG PA-1650-43 適配器與直流插頭。編輯用照片來自 Wikimedia Commons，依 CC BY-SA 4.0 授權等比縮放、壓縮及裁切。照片中的型號與內文明緯規格範例不同。",
+        "answer": "MTBF 是平均故障間隔。電源適配器規格表常用這個指標，表達特定條件下的可靠度預估。明緯 GST60A 的規格表列了兩個時數，各有不同的估算方法 [[source:1]]。單一適配器能用多久，得另外看符合實際使用條件的壽命資料。海外買家比價時，方法和使用條件要對齊，時數才有比較意義。ZIMONAI 的判讀是，預估值適合用來比較設計，採購量產產品則需要對應到報價版本的試驗或使用紀錄。",
+        "takeaways": [
+          "同一系列也可能有兩種 MTBF。時數要和估算方法一起看。",
+          "可靠度預估、試驗結果與保固，各有不同用途。",
+          "要評估量產供貨，先確認資料上的型號與硬體版本。"
+        ],
+        "sections": [
+          {
+            "title": "同一系列為何有兩個時數？",
+            "paragraphs": [
+              "明緯 2026 年 4 月 3 日版 GST60A 規格表，在第 2 頁列出兩項 MTBF 下限。Telcordia SR-332 是 362 萬小時，MIL-HDBK-217F 是 70.97 萬小時，後者旁邊標了 25 °C [[source:1]]。這是系列共用的欄位。表下的總註記列出 230 V AC 輸入、額定負載、25 °C 與相對濕度 70%。規格沒有拆出各項假設對兩個估算值差距的影響，也未列出個別樣品實測結果。",
+              "美國國防後勤局的資料將 MIL-HDBK-217 定位為電子設備可靠度的預估手冊 [[source:2]]。規格表引用它，說明的是估算依據。軍用資格要另有證據。表格列出預估下限，並未附上試驗的統計信賴下限。"
+            ]
+          },
+          {
+            "title": "報價要用同一套條件比較",
+            "paragraphs": [
+              "IEC 61709 的公開說明指出，零組件故障率有參考條件。若要換算到另一種工作狀況，須使用適用的應力模型，並留在零組件規定的功能範圍內 [[source:3]]。這解釋了為何溫度、負載與使用環境都要保留。明緯這張表則列的是前一節的兩種方法。",
+              "如果一份報價寫室溫，另一份以較高溫度或不同負載估算，直接把兩個時數排高低容易誤判。請供應商一起說明完整料號、硬體版本、估算方法及使用條件。比較時先固定條件，再看供應商能否依同一基準提供數據。"
+            ]
+          },
+          {
+            "title": "試驗與退貨資料",
+            "paragraphs": [
+              "有試驗報告時，先看樣品總共運轉多久、出現幾次故障，以及報告採用的信賴水準。美國國家標準暨技術研究院介紹的固定故障率模型會用累計運轉時數與故障次數估計 MTBF。零故障的試驗仍可在該模型下估出信賴下限，解讀時要一併看累計時數 [[source:4]]。",
+              "ZIMONAI 建議把量產退貨資料另放一欄。採購可以問清楚總出貨量、觀察期間，以及退貨中有多少被判定為適配器故障。保固年限回應的是售後條款。若決策牽涉連續運轉或汰換週期，還需要能對應實際使用情境的壽命資料。"
+            ]
+          }
+        ],
+        "checklist": [
+          "規格、報價與試驗紀錄是否指向相同的完整料號和硬體版本？",
+          "MTBF 採用哪個方法、版本、溫度、負載與環境？",
+          "不同報價的工作條件是否足以放在一起比較？",
+          "試驗紀錄有沒有列出累計時數、故障定義、故障次數及信賴水準？",
+          "退貨資料附了出貨量、觀察期間及確認的故障分類嗎？"
+        ],
+        "limitsText": "資料於 2026 年 12 月 9 日核對。文中時數出自製造商公開的系列規格，無法直接代表個別適配器的使用壽命、特定批次的故障率或產品認證。對報價與資料的判讀屬 ZIMONAI 編輯分析。"
+      },
       tsmcArizonaFifthFab: {
         "topic": "美國晶圓製造",
         "published": "2026 年 12 月 8 日",
@@ -15496,6 +15662,52 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      powerAdapterMtbf: {
+        "topic": "适配器可靠性",
+        "published": "2026 年 12 月 9 日",
+        "readTime": "约 4 分钟",
+        "title": "电源适配器的 MTBF 小时数怎么看？",
+        "description": "明纬在同一份规格书列出两项 MTBF。了解采购怎样核对预计方法，再用试验和退货记录判断交付产品。",
+        "imageAlt": "白色 LG 桌面电源适配器及其铭牌，旁边是连接线和直角直流插头。",
+        "imageCaption": "Dinkun Chen 于 2022 年 8 月拍摄的 LG PA-1650-43 电源适配器。照片来自 Wikimedia Commons，按 CC BY-SA 4.0 许可缩放、压缩和裁剪，用于说明桌面适配器的形态。图中产品与正文引用的明纬系列不同。",
+        "answer": "电源适配器规格书中的 MTBF 指平均故障间隔，常用于表示可靠性预计。明纬在 GST60A 规格书的同一行给出两项结果，分别标明所用方法 [[source:1]]。这些小时数依赖计算假设。估计单台设备能用多久，则需要与使用条件相符的寿命数据。采购方若要给供应商报价排序，首先得确认条件是否一致。ZIMONAI 的编辑判断是，预计值适合用于方案筛选，下单前则要核对同一硬件版本的试验或使用数据。",
+        "takeaways": [
+          "比较两项小时数前，先核对预计方法和使用条件。",
+          "规格书写的最低小时数，不等于单台设备的寿命承诺。",
+          "核对同一硬件版本后，再读试验结果和批量退货数据。"
+        ],
+        "sections": [
+          {
+            "title": "先看两个数字各自的出处",
+            "paragraphs": [
+              "翻到明纬 2026 年 4 月 3 日版 GST60A 规格书第 2 页，同一行给出两个最小值。Telcordia SR-332 对应 362 万小时，MIL-HDBK-217F 对应 70.97 万小时，后一个数值旁标注了 25 °C [[source:1]]。该行属于整个系列。表下注明 230 V AC 输入、额定负载、25 °C 和 70% 相对湿度。规格未逐一给出样品结果，也没有说明各项假设对两个数值的差距有多大影响。",
+              "美国国防后勤局将 MIL-HDBK-217 列为用于预计电子设备固有可靠性的手册 [[source:2]]。看到这个编号，能确认厂商列出的方法。军用资格需要其他文件，试验数据对应的统计置信下限在这一行也没有给出。"
+            ]
+          },
+          {
+            "title": "把报价里的预计条件放在一起",
+            "paragraphs": [
+              "IEC 61709 的公开说明以元器件的参考条件为起点，并介绍用应力模型将失效率换算到实际工作条件的做法。换算以元器件规定的功能范围为限 [[source:3]]。这里引用 IEC 说明比较条件的重要性，明纬表中的两项结果另有各自的方法。",
+              "比价表可以为 MTBF 单独留一栏，连同预计方法、版本、温度、负载和使用环境一起记录。先确认供应商给出的小时数指向所报料号及硬件版本。如果一方按持续运行估算，另一方采用不同负载或环境，直接排出名次就可能把条件差异当成产品差异。"
+            ]
+          },
+          {
+            "title": "用原始记录判断批量交付",
+            "paragraphs": [
+              "如果供应商给出试验结论，核对参与试验的样品、合计运行时间、失效判定和失效数量。美国国家标准与技术研究院的统计手册介绍了恒定失效率模型下的 MTBF 估计及置信区间。样品未出现失效时，仍可在模型假设下计算置信下限，前提是知道累计试验时长 [[source:4]]。",
+              "批量退货记录能补充了解实际使用情况。ZIMONAI 建议同时索取出货件数、观察期和确认属于适配器的故障分类。退货率的分母和预计失效率不一样，尤其在运行时长未知时，两项数据没有直接换算关系。采购若关注更换周期，应把使用寿命资料和保修条款分别核对。"
+            ]
+          }
+        ],
+        "checklist": [
+          "记录报价料号、硬件版本及规格书发布日期。",
+          "确认预计方法、版本、环境温度、负载和使用情形。",
+          "对齐条件，再比较多家供应商给出的预计结果。",
+          "核对试验的累计时长、失效定义、失效次数和置信水平。",
+          "查明退货记录的出货基数、观察期与故障归类。"
+        ],
+        "limitsText": "资料核对日期为 2026 年 12 月 9 日。文中时数按制造商公开的系列规格书引用，不能据此推定单台寿命、交付批次故障率或市场准入资格。对采购证据的取舍属于 ZIMONAI 编辑分析。"
+      },
       tsmcArizonaFifthFab: {
         "topic": "美国晶圆制造",
         "published": "2026 年 12 月 8 日",
