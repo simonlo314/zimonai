@@ -5,7 +5,7 @@
 - 主旨：`ZimonAI 網站週報｜YYYY.MM.DD–MM.DD`
 - 時區：Asia/Taipei
 - 統計區間：上週一 00:00 至上週日 23:59
-- 收件人：`simonlo@zimonai.com`、`simon124376158@gmail.com`
+- 唯一收件人：`simonlo@zimonai.com`。不另寄個人信箱，不加副本或密件副本。
 - 內文格式：適合 Gmail 與手機閱讀的 HTML Email；版面簡潔、精緻，不使用外部圖片或需要登入才能載入的素材。
 
 ## 寫作原則
