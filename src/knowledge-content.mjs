@@ -7,6 +7,88 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: understand where the EU battery black mass export ban applies.
+  // Related questions: start date; scope and waste code; OECD shipments; sources of recycling feedstock; evidence of refining throughput.
+  {
+    "id": "knowledge-eu-battery-black-mass-export-ban",
+    "key": "euBatteryBlackMassExportBan",
+    "contentType": "current-affairs",
+    "slug": "knowledge/eu-battery-black-mass-export-ban",
+    "category": "product-transport-documents",
+    "products": [
+      "power-bank"
+    ],
+    "markets": [
+      "european-union"
+    ],
+    "keywords": {
+      "en": [
+        "EU battery black mass export ban",
+        "black mass non-OECD exports",
+        "battery recycling waste shipment",
+        "EU hazardous waste list 19 14 02"
+      ],
+      "zh-tw": [
+        "歐盟電池黑粉出口禁令",
+        "非 OECD 國家",
+        "廢電池回收",
+        "歐盟廢棄物運送規則"
+      ],
+      "zh-cn": [
+        "欧盟电池黑粉出口禁令",
+        "非经合组织国家",
+        "废旧锂电池回收",
+        "欧盟废物运输法规"
+      ]
+    },
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "image": "/assets/editorial-eu-battery-black-mass.jpg",
+    "imageWidth": 674,
+    "imageHeight": 702,
+    "imageCrop": {
+      "card": "51% 91%",
+      "article": "52% 92%",
+      "mobile": "49% 84%"
+    },
+    "photo": {
+      "photographer": "Urszula Domańska et al.",
+      "page": "https://www.mdpi.com/1420-3049/29/13/3142",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "European Commission",
+        "title": "Black mass export restrictions take effect · 9 December 2026",
+        "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en"
+      },
+      {
+        "publisher": "Official Journal of the European Union",
+        "title": "Delegated Decision (EU) 2025/934 · battery waste codes",
+        "url": "https://eur-lex.europa.eu/eli/dec_del/2025/934/oj/eng/pdf"
+      },
+      {
+        "publisher": "Official Journal of the European Union",
+        "title": "Corrigendum 2025/90657 · application date",
+        "url": "https://eur-lex.europa.eu/eli/dec_del/2025/934/corrigendum/2025-08-19/oj/eng/pdf"
+      },
+      {
+        "publisher": "Official Journal of the European Union",
+        "title": "Waste Shipment Regulation (EU) 2024/1157 · Articles 39 and 44",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1157/oj/eng/pdf"
+      },
+      {
+        "publisher": "Fastmarkets",
+        "title": "Black mass trading ahead of the EU deadline · 11 December 2026",
+        "url": "https://www.fastmarkets.com/insights/eu-bans-exports-of-black-mass-outside-oecd-trading-activity-picks-up-ahead-of-deadline/"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY 4.0 · license for the sample photograph",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
   // Search intent: compare the MTBF values given for external power adapters.
   // Related questions: why one series has two estimates; which assumptions matter; how measured MTBF differs; how to evaluate field returns.
   {
@@ -2529,7 +2611,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-09",
+  "featuredReviewedThrough": "2026-12-12",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5723,6 +5805,55 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      euBatteryBlackMassExportBan: {
+        "topic": "Battery recycling trade",
+        "published": "12 December 2026",
+        "readTime": "4 min read",
+        "title": "EU bans battery black mass exports to non-OECD countries",
+        "description": "The EU’s export ban took effect on December 9. What it covers and how it could change the supply of feedstock for battery recyclers.",
+        "imageAlt": "A glass dish containing a dark, granular black mass sample from spent portable lithium-ion batteries.",
+        "imageCaption": "A black mass sample from spent portable lithium-ion batteries, photographed for Domańska and colleagues’ 2024 study (Figure 1). CC BY 4.0. The editorial image is compressed and cropped for display. It shows a research sample.",
+        "labels": {
+          "summary": "News summary",
+          "checklist": "What to watch next",
+          "limits": "What remains uncertain"
+        },
+        "answer": "On December 9, 2026, the European Union began prohibiting exports of battery black mass to non-OECD countries [[source:1]]. The rule covers a metal-bearing intermediate from battery recycling. Exports to OECD destinations can still proceed under prior written notification and consent, according to the European Commission [[source:1]]. The rule could redirect recyclers’ feedstock. What matters for buyers is how much of it becomes usable material. ZIMONAI’s editorial view is that the first sign of any supply gain will be actual deliveries from European refiners.",
+        "takeaways": [
+          "A new hazardous-waste classification brought battery black mass within the export ban on December 9.",
+          "OECD destinations can still receive covered shipments under the prior written notification and consent procedure.",
+          "For businesses buying recycled materials, the supply question moves downstream to actual refining throughput and deliveries."
+        ],
+        "sections": [
+          {
+            "title": "The ban applies to an intermediate from recycling",
+            "paragraphs": [
+              "Black mass is a residue rich in electrode material that can be processed to recover metals such as lithium, nickel and cobalt. The mixture varies with the batteries it came from. The Commission’s delegated decision updated the List of Waste in 2025, including the entry 19 14 02* for black mass from treating spent lithium-based batteries and their manufacturing waste. An official corrigendum sets December 9, 2026 as the date the decision applies [[source:2]] [[source:3]].",
+              "The change puts this hazardous waste under the Waste Shipment Regulation’s ban on exports for recovery to countries outside the OECD regime. The Commission says shipments to OECD destinations are still possible with prior written notification and consent [[source:1]] [[source:4]]. The December announcement concerns a recycling intermediate. It does not announce an export ban on finished batteries or power banks."
+            ]
+          },
+          {
+            "title": "Retaining feedstock changes who can buy it",
+            "paragraphs": [
+              "The Commission wants more of the metals in battery waste to remain available to European recyclers [[source:1]]. Fastmarkets reported that trading in high-cobalt black mass from Europe picked up in the days before the deadline, according to market sources [[source:5]]. That describes one part of the market before the rule applied. It cannot establish post-ban shipment volumes or a price trend for all black mass.",
+              "A recycler that can handle the material could gain access to feedstock, while buyers that previously relied on affected EU shipments may need other suppliers. Black mass still needs further processing before its metals can re-enter a battery supply chain. A change in access to the intermediate therefore leaves open how much usable recycled material will reach manufacturers and at what price."
+            ]
+          },
+          {
+            "title": "The next signal will come from refineries",
+            "paragraphs": [
+              "ZIMONAI would watch for processors to disclose which battery chemistries they can accept and how much material they are actually treating. Facilities can report a capacity figure at one stage while still waiting on a downstream refining line. The ability to turn the incoming waste into a material that customers accept matters for the supply chain.",
+              "The ban changed where covered waste can go on December 9. The next milestone will be dated evidence that processors receiving the material are producing and delivering saleable output."
+            ]
+          }
+        ],
+        "checklist": [
+          "Changes in actual shipments, broken down by destination and battery chemistry.",
+          "Operating intake and output figures from European recyclers.",
+          "Customer disclosures linking recovered material to dated deliveries."
+        ],
+        "limitsText": "Coverage checked December 12, 2026. The EU sources establish the effective date and scope. The cited materials do not give post-ban shipment volumes, delivery dates or a price effect for an individual buyer. The implications for refinery throughput and purchasing are ZIMONAI editorial analysis."
+      },
       powerAdapterMtbf: {
         "topic": "Adapter reliability",
         "published": "9 December 2026",
@@ -10712,6 +10843,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      euBatteryBlackMassExportBan: {
+        "topic": "電池回收與貿易",
+        "published": "2026 年 12 月 12 日",
+        "readTime": "約 4 分鐘",
+        "title": "歐盟電池黑粉出口禁令生效",
+        "description": "歐盟自 12 月 9 日起禁止電池黑粉出口至非 OECD 國家。回收業者會如何調整料源，歐洲精煉廠能接下多少？",
+        "imageAlt": "玻璃淺皿內裝有廢可攜式鋰離子電池的黑色顆粒樣本。",
+        "imageCaption": "Domańska 等人於 2024 年發表的圖 1，拍攝廢可攜式鋰離子電池的黑粉樣本。依 CC BY 4.0 授權使用，已壓縮及裁切。這張編輯用照片呈現研究樣本。",
+        "labels": {
+          "summary": "新聞摘要",
+          "checklist": "接下來值得觀察",
+          "limits": "尚待確認的事項"
+        },
+        "answer": "歐盟自 2026 年 12 月 9 日起，禁止將電池回收產生的黑粉出口至非 OECD 國家。歐盟執委會指出，輸往 OECD 國家仍可依事先書面通知與同意程序辦理 [[source:1]]。黑粉是含有鋰等金屬的回收中間料；這項出口限制改變了回收業者可出貨的市場，實際有多少料留在歐洲仍待觀察。ZIMONAI 認為，能否增加歐洲的再生供應，要看當地精煉廠接收多少料、能交出多少符合買家要求的材料。",
+        "takeaways": [
+          "12 月 9 日起，電池回收黑粉適用新的有害廢棄物分類，輸往非 OECD 國家回收的路線受到禁止。",
+          "輸往 OECD 國家的貨物仍須經事先書面通知與同意。",
+          "留在歐洲的回收料能轉成多少可用材料，要看精煉廠的實際處理量及交付。"
+        ],
+        "sections": [
+          {
+            "title": "禁令涵蓋電池回收中間料",
+            "paragraphs": [
+              "廢電池經過拆解與分選後，會留下富含電極材料的混合物，業界稱為黑粉。黑粉的成分隨來料而異。當中含有的鋰、鎳或鈷，還要進一步處理才能回收。歐盟在 2025 年更新廢棄物清單，其中 19 14 02* 是鋰系電池回收及製造廢料處理所產生黑粉的項目。官方勘誤將清單的適用日定為 2026 年 12 月 9 日 [[source:2]] [[source:3]]。",
+              "按照歐盟《廢棄物運送規則》，列為有害廢棄物後，這類回收料不得從歐盟出口到非 OECD 國家進行回收。歐盟執委會表示，輸往 OECD 國家仍可依規定申報並取得事先書面同意 [[source:1]] [[source:4]]。公告的出口限制以廢棄物為對象。成品電池與行動電源仍依各自適用的規定辦理。"
+            ]
+          },
+          {
+            "title": "料源會往哪裡去？",
+            "paragraphs": [
+              "歐盟希望把更多回收料留在當地，讓關鍵金屬有機會回到歐洲的製造體系 [[source:1]]。產業媒體 Fastmarkets 引述市場消息指出，禁令生效前幾天，來自歐洲的高鈷黑粉交易較活絡 [[source:5]]。這是生效前特定料種的市場觀察，禁令生效後的交易量和價格走勢仍需新資料。",
+              "原先仰賴歐盟黑粉的境外處理廠，可能要重新找料。歐洲回收業者有機會接到更多料源，前提是設備能處理實際收到的電池材料，並有下游精煉能力銜接。對採購端而言，關鍵變數是後續真正進入市場的再生材料數量。"
+            ]
+          },
+          {
+            "title": "後續看精煉廠能交多少",
+            "paragraphs": [
+              "ZIMONAI 判讀，產線公告可以先看規模，判斷供給則要看處理廠從收料到精煉、交貨的進度。前處理即使增量，精煉產線也可能還在試車。電池材料買家此時仍要等再生材料交付。",
+              "12 月 9 日先改變了黑粉能往哪裡運。接下來值得追蹤的是當地精煉廠公布的實際處理量，以及再生材料是否開始按期交付。"
+            ]
+          }
+        ],
+        "checklist": [
+          "主要出口目的地的實際出貨量，是否已反映路線調整？",
+          "歐洲精煉廠公告的收料與產出數字，是否有對應期間？",
+          "買家或處理廠何時公布具體材料與交貨紀錄？"
+        ],
+        "limitsText": "資料核對至 2026 年 12 月 12 日。歐盟文書確認措施的範圍和起算日；目前引用資料尚無禁令生效後的完整流量、特定客戶的交期或成本變化。精煉與採購影響為 ZIMONAI 編輯判讀。"
+      },
       powerAdapterMtbf: {
         "topic": "適配器可靠度",
         "published": "2026 年 12 月 9 日",
@@ -15662,6 +15842,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      euBatteryBlackMassExportBan: {
+        "topic": "电池回收与贸易",
+        "published": "2026 年 12 月 12 日",
+        "readTime": "约 4 分钟",
+        "title": "欧盟电池黑粉出口禁令生效",
+        "description": "12 月 9 日起，欧盟禁止向非经合组织国家出口电池黑粉。政策落地后，回收原料与精炼产能如何衔接？",
+        "imageAlt": "玻璃浅皿中的深色颗粒，来自废旧便携式锂离子电池。",
+        "imageCaption": "废旧便携式锂离子电池黑粉的实拍，出自 Domańska 等人 2024 年论文图 1。按 CC BY 4.0 许可使用，图片经压缩和裁切，用于展示研究样品。",
+        "labels": {
+          "summary": "新闻摘要",
+          "checklist": "接下来关注什么",
+          "limits": "仍待确认的信息"
+        },
+        "answer": "2026 年 12 月 9 日，欧盟开始禁止向非经合组织国家出口电池黑粉。这类黑粉来自废电池回收，是含有多种金属的中间物料。欧盟委员会称，经合组织目的地仍可在事先书面通知并获同意后接收相关货物 [[source:1]]。新规改变了回收商可进入的市场，具体有多少货源转向欧洲本地还需要数据验证。ZIMONAI 的判断是，回收商能否把留在当地的黑粉稳定转成符合客户要求的再生材料，才决定电池产业链能获得多少新增供应。",
+        "takeaways": [
+          "自 2026 年 12 月 9 日起，新的危险废物分类适用于相关黑粉。",
+          "面向非经合组织国家的出口被禁止，其他适用路线仍受通知同意程序约束。",
+          "回收原料留在本地以后，精炼厂的实际处理量和交付记录更值得关注。"
+        ],
+        "sections": [
+          {
+            "title": "禁令针对回收中间物料",
+            "paragraphs": [
+              "电池黑粉是废电池回收过程中的一种中间物料，通常含有电极材料。具体成分随原料变化，后续还要从中回收锂、镍、钴等金属。欧盟 2025 年发布的授权决定修改了废物名录，代码 19 14 02* 对应处理废旧锂基电池及其制造废料所得的黑粉。正式勘误将其适用日期改为 2026 年 12 月 9 日 [[source:2]] [[source:3]]。",
+              "分类落地后，欧盟《废物运输法规》禁止向非经合组织国家出口相关危险废物用于回收。按照欧盟委员会的说明，运往经合组织目的地须走事先书面通知并获同意的程序 [[source:1]] [[source:4]]。公告针对回收物料的跨境运输，成品电池和移动电源另有适用规则。"
+            ]
+          },
+          {
+            "title": "改道先影响回收原料",
+            "paragraphs": [
+              "欧盟希望把含关键原材料的回收料更多留在当地 [[source:1]]。Fastmarkets 引述市场消息称，禁令生效前数日，来自欧洲的高钴黑粉交易更活跃 [[source:5]]。这反映了某类原料在截止日前的交易情况，禁令实施后的实际流向还要继续观察。",
+              "过去从欧盟接收相关黑粉的境外处理企业，可能需要寻找替代来源。留在欧洲的物料也要匹配接收企业所能处理的电池化学体系。收料增多之后，还得有精炼产线和买家接续，才能形成可交付的再生材料。"
+            ]
+          },
+          {
+            "title": "从进料量看到交付量",
+            "paragraphs": [
+              "在 ZIMONAI 看来，采购端可以把项目公开的处理能力和实际交付分开记录。前段拆解及分选能增加可处理的原料，精炼和质量验收决定多少材料能进入下一轮生产。两段进度直接影响供应安排。",
+              "12 月 9 日生效的是运输限制。接下来，按料种披露的实际处理量、精炼产出以及客户交付日期，将帮助判断回收链能承接多少改道的货源。"
+            ]
+          }
+        ],
+        "checklist": [
+          "欧洲黑粉出口目的地与出货量后续有什么变化？",
+          "欧洲回收商能否披露分料种的实际处理量和精炼产出？",
+          "新产出的再生材料何时进入客户交付？"
+        ],
+        "limitsText": "资料核对截至 2026 年 12 月 12 日。欧盟文件确认生效日期和运输范围，现有来源未提供实施后的完整贸易量或单个客户的交期、价格变化。供应影响属于 ZIMONAI 编辑判断。"
+      },
       powerAdapterMtbf: {
         "topic": "适配器可靠性",
         "published": "2026 年 12 月 9 日",

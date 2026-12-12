@@ -2043,3 +2043,18 @@ test('Adapter MTBF keeps reliability methods, hours and native terms together', 
     }
   }
 });
+
+test('Battery black mass reporting keeps trade terms and the waste code together', () => {
+  const terms = {
+    'zh-tw': ['電池黑粉', '非 OECD 國家', '廢棄物運送規則', '有害廢棄物', '回收中間料', '精煉廠', '歐盟執委會', '回收業者'],
+    'zh-cn': ['电池黑粉', '非经合组织国家', '废物运输法规', '危险废物', '回收中间物料', '精炼产出', '欧盟委员会', '废电池回收']
+  };
+  for (const [locale, localizedTerms] of Object.entries(terms)) {
+    for (const term of [...localizedTerms, '19 14 02*', 'Urszula Domańska']) {
+      const text = term + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});
