@@ -289,7 +289,7 @@ const site = {
     servicesLead: 'T1 compares your submitted materials. T2 investigates material gaps. Direct contact, site evidence and ongoing review are scoped separately.',
     t1Fit: 'Do these materials line up?', t2Fit: 'What explains a material gap?',
     menuT1: 'Compare company, documents and product claims', menuT2: 'Investigate material gaps and relationships',
-    aboutLead: 'Buyer-paid supplier verification, coordinated between Taiwan and Shenzhen. Our fee pays for the agreed review, not a favourable conclusion.',
+    aboutLead: 'Our teams in Taiwan and Shenzhen check suppliers on behalf of buyers. The buyer pays for the agreed scope of work. The findings do not affect our fee.',
     servicePageLead: 'T1 checks the consistency of one proposed purchase. T2 follows important unresolved questions through relevant records. Advanced work is agreed case by case.',
     requestLead: 'Tell us which supplier, product and buying decision need review. Share sensitive documents only through an agreed secure channel.',
     reportGap: 'Historical format reference, not a new supplier assessment or delivery under the current T1/T2 scope. Actual work follows the agreed assignment.'
@@ -300,7 +300,7 @@ const site = {
     servicesLead: 'T1 核對現有交易資料；T2 追查重要疑點。訪談、現場取證與持續查核另行確認範圍。',
     t1Fit: '手上的資料對得上嗎？', t2Fit: '重要疑點怎麼解釋？',
     menuT1: '核對公司、文件與產品說法', menuT2: '追查重要疑點與主體關係',
-    aboutLead: '由買家付費的供應商查核，由台灣與深圳協作。服務費支付的是約定的查核工作，不是有利結論。',
+    aboutLead: '台灣與深圳團隊共同為買家查核供應商。服務費由買家依約定的查核範圍支付，不因結果而改變。',
     servicePageLead: 'T1 核對一筆採購的現有資料；T2 追查尚未解決的重要問題。進階工作依案件確認。',
     requestLead: '告訴我們供應商、產品與你要做的採購決定。敏感文件請透過確認後的安全管道提供。',
     reportGap: '這是既有報告的格式範例，不代表新版 T1／T2 的實際交付。服務內容以雙方確認的範圍為準。'
@@ -311,7 +311,7 @@ const site = {
     servicesLead: 'T1 核对现有交易资料；T2 追查重要疑点。访谈、现场取证与持续核查另行确认范围。',
     t1Fit: '手上的资料一致吗？', t2Fit: '重要疑点如何解释？',
     menuT1: '核对企业、文件与产品说法', menuT2: '追查重要疑点与主体关系',
-    aboutLead: '由买家付费的供应商核查，由台湾与深圳协作。服务费对应约定的核查工作，不是有利结论。',
+    aboutLead: '台湾与深圳团队共同为买家核查供应商。费用由买家按约定的核查范围支付，不随核查结果变化。',
     servicePageLead: 'T1 核对一笔采购的现有资料；T2 追查仍未解决的重要问题。进阶工作按项目确认。',
     requestLead: '告诉我们供应商、产品和你要做的采购决定。敏感文件请通过确认后的安全渠道提供。',
     reportGap: '这是现有报告的格式示例，不代表新版 T1／T2 的实际交付。服务内容以双方确认的范围为准。'
@@ -448,7 +448,7 @@ const publicSite = {
     request: {
       product: 'Product and exact model',
       question: 'What decision are you making, and what does not line up?',
-      productPlaceholder: '65W USB-C charger, exact model X65; target market if known',
+      productPlaceholder: '65W USB-C charger, X65',
       questionPlaceholder: 'For example: before paying a deposit, I need to understand why Company A is on the quote and Company B is on the certificate. Mention the decision stage and the documents you already have.',
       after: 'Keep the reference number. We will agree on a secure channel before you send sensitive quotations, contracts or payment instructions.',
       directText: 'Include the supplier, product and exact model, target market if known, decision stage and the question to resolve. First contact does not need sensitive documents; we will agree on a safe way to receive them.'
@@ -529,8 +529,8 @@ const publicSite = {
     },
     request: {
       product: '產品與完整型號', question: '你要做什麼決定？哪裡對不上？',
-      productPlaceholder: '65W USB-C 充電器，完整型號 X65；如已知可附目標市場',
-      questionPlaceholder: '例如：付款訂金前，想釐清報價是 A 公司、證書持有人是 B 公司。請描述目前階段與已有文件。',
+      productPlaceholder: '65W USB-C 充電器，X65',
+      questionPlaceholder: '例如：付訂金前，想釐清報價是 A 公司、證書持有人是 B 公司。請描述目前階段與已有文件。',
       after: '請保留需求編號。敏感報價、合約或付款指示，待確認安全收件方式後再提供。',
       directText: '先提供供應商、產品完整型號、已知目標市場、採購階段及要釐清的問題。首次聯絡不必附敏感文件；我們會確認安全收件方式。'
     }
@@ -610,7 +610,7 @@ const publicSite = {
     },
     request: {
       product: '产品与完整型号', question: '你要做什么决定？哪里对不上？',
-      productPlaceholder: '65W USB-C 充电器，完整型号 X65；如已知可附目标市场',
+      productPlaceholder: '65W USB-C 充电器，X65',
       questionPlaceholder: '例如：支付定金前，想弄清报价是 A 企业、证书持有人是 B 企业。请说明目前阶段与已有文件。',
       after: '请保留需求编号。敏感报价、合同或付款指示，待确认安全接收方式后再提供。',
       directText: '先提供供应商、产品完整型号、已知目标市场、采购阶段和要弄清的问题。首次联系不必附敏感文件；我们会确认安全接收方式。'

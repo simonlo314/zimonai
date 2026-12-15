@@ -5696,7 +5696,7 @@ export const knowledgeArticleSpecs = [
       'zh-cn': ['UN 38.3', '移动电源测试概要', '锂电池运输', '测试报告', '电池配置', '危险品运输']
     },
     datePublished: '2026-08-20',
-    dateModified: '2026-09-04',
+    dateModified: '2026-12-15',
     image: '/assets/editorial-power-bank.jpg',
     imageWidth: 1600,
     imageHeight: 1066,
@@ -5718,13 +5718,13 @@ export const knowledgeArticleSpecs = [
       },
       {
         publisher: 'United Nations Economic Commission for Europe',
-        title: 'Lithium cell and battery test summary — subsection 38.3.5',
-        url: 'https://unece.org/DAM/trans/danger/publi/manual/Rev.6/ST-SG-AC10-11-Rev6-Amend1e.pdf'
+        title: 'Manual of Tests and Criteria, Rev.7, Amendment 1 — change to 38.3.5(j)',
+        url: 'https://unece.org/sites/default/files/2021-09/ST-SG-AC10-11-Rev7-Amend1e_WEB.pdf#page=40'
       },
       {
-        publisher: 'United Nations Sub-Committee of Experts',
-        title: 'Additional test summary questions — UN/SCETDG/55/INF.21',
-        url: 'https://unece.org/DAM/trans/doc/2019/dgac10c3/UN-SCETDG-55-INF21e.pdf'
+        publisher: 'International Air Transport Association',
+        title: 'Battery Guidance Document (2026) — test summary, pp. 8–9',
+        url: 'https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf#page=8'
       }
     ]
   },
@@ -5878,7 +5878,7 @@ export const knowledgeContent = {
       published: 'Published',
       updated: 'Last updated',
       readTime: 'Reading time',
-      quickAnswer: 'Executive summary',
+      quickAnswer: 'What to check',
       buyerChecklist: 'Buyer checklist',
       limits: 'What this does not prove',
       sources: 'Sources and evidence',
@@ -5946,7 +5946,7 @@ export const knowledgeContent = {
         "description": "A C7 connector fits a matching C8 inlet. Use two manufacturer part numbers to see why the wall plug and the cord set’s approval still need separate checks.",
         "imageAlt": "Four appliance connectors held together, with a two-hole C7 at the back and a three-hole C5 at right.",
         "imageCaption": "Hayden Schiff photographed these IEC 60320 connectors on 14 September 2025. The C7 is the figure-eight connector at the back. Published via Wikimedia Commons under CC BY 4.0. Resized, compressed and cropped for display. The photo illustrates connector shapes.",
-        "answer": "The IEC 60320 C7 designation identifies the appliance end of a detachable mains cord. SCHURTER lists C7 cords that mate with its C8 inlet and offers versions with different wall plugs [[source:1]][[source:3]][[source:4]][[source:5]]. Buyers ordering the same adapter for two markets still need to specify the complete cord set for each destination. ZIMONAI’s editorial view is to give each approved cord its own order line so the factory and receiving team can check the same part.",
+        "answer": "The IEC 60320 C7 designation identifies the appliance end of a detachable mains cord. SCHURTER lists C7 cords that mate with its C8 inlet and offers versions with different wall plugs [[source:1]][[source:3]][[source:4]][[source:5]]. Buyers ordering the same adapter for two markets still need to specify the complete cord set for each destination. Give each approved cord a separate order line, with the destination, part number and photos of both ends. The factory and receiving team can then check the same item.",
         "takeaways": [
           "C7 identifies the cord connector. C8 identifies the matching inlet.",
           "SCHURTER’s EU and US examples share a C7 connector and carry different wall plugs.",
@@ -5992,7 +5992,7 @@ export const knowledgeContent = {
         "description": "One adapter datasheet gives two MTBF values. See how prediction methods, test data and returns records answer different purchasing questions.",
         "imageAlt": "White LG desktop power adapter with its label, attached cable and right-angle DC plug.",
         "imageCaption": "LG PA-1650-43 adapter and DC plug, photographed by Dinkun Chen in August 2022. Editorial illustration via Wikimedia Commons under CC BY-SA 4.0. Resized, compressed and cropped under the same licence. The photographed model is separate from the MEAN WELL example.",
-        "answer": "On a power adapter datasheet, MTBF (mean time between failures) often comes from a reliability prediction. MEAN WELL’s GST60A sheet gives two values for the same series and names a different prediction method for each [[source:1]]. An individual adapter’s service life still requires separate evidence. A buyer comparing offers needs a common method and operating conditions. ZIMONAI’s editorial view is that the calculated number belongs in a design comparison, while a reliability decision for a purchase needs test or field data tied to the quoted revision.",
+        "answer": "On a power adapter datasheet, MTBF (mean time between failures) often comes from a reliability prediction. MEAN WELL’s GST60A sheet gives two values for the same series and names a different prediction method for each [[source:1]]. An individual adapter’s service life still requires separate evidence. A buyer comparing offers needs a common method and operating conditions. Use the estimate to compare designs. Before relying on it for a purchase, ask for reliability tests or field records for the exact hardware revision on the quote.",
         "takeaways": [
           "Read the prediction method and its conditions alongside the hours.",
           "A predicted MTBF, a test estimate and a warranty period answer different questions.",
@@ -6087,7 +6087,7 @@ export const knowledgeContent = {
   "description": "Read line regulation, load regulation and voltage tolerance together. A MEAN WELL adapter example shows why percentages need their conditions before buyers compare offers.",
   "imageAlt": "A white plug-in power adapter against a warm yellow background.",
   "imageCaption": "Real photograph by Fortal Fototeca, 2022, via Pexels under the Pexels License. Adapter-category illustration, not the GST25A model, a voltage test or a ZIMONAI assignment. Proportionally resized, compressed and cropped for layout.",
-  "answer": "Line and load regulation describe how a power supply’s output changes when its input voltage or load changes [[source:2]]. In MEAN WELL’s GST25A specification, voltage tolerance already includes both effects and the initial setting tolerance [[source:1]]; those figures describe stated conditions, not every equipment configuration. Overseas buyers need that distinction to compare offers without counting the same allowance twice. ZIMONAI’s editorial view is that the useful requirement is an agreed voltage range at a defined measurement point, supported by conditions and records that match the intended use.",
+  "answer": "Line and load regulation describe how a power supply’s output changes when its input voltage or load changes [[source:2]]. In MEAN WELL’s GST25A specification, voltage tolerance already includes both effects and the initial setting tolerance [[source:1]]; those figures describe stated conditions, not every equipment configuration. Overseas buyers need that distinction to compare offers without counting the same allowance twice. Specify the measurement point and the voltage range your equipment requires there. Ask for readings taken under the same conditions before comparing percentages.",
   "takeaways": [
     "Line regulation varies the input; load regulation varies the load. Keep the other conditions attached to each figure.",
     "Read the definition of total tolerance before adding individual percentages.",
@@ -6189,7 +6189,7 @@ export const knowledgeContent = {
   "description": "Read adapter hold-up time with its input voltage, load and output limits. A 10 ms datasheet example shows where a supply specification ends and equipment testing begins.",
   "imageAlt": "A white plug-in power adapter standing against a warm yellow background.",
   "imageCaption": "Real adapter photograph by Fortal Fototeca, 2022, via Pexels under the Pexels License. Category illustration, not the VER24 model, interruption-test evidence or a ZIMONAI assignment. Proportionally resized, compressed and cropped for layout.",
-  "answer": "Hold-up time describes how briefly a power supply can sustain its output after input power is lost. XP Power specifies a minimum of 10 ms for its VER24 series at full load and 100 VAC [[source:1]]; that operating point does not establish how a complete device behaves during an interruption. Overseas buyers need the stated conditions to compare offers and define application testing. ZIMONAI’s editorial view is that the useful purchase requirement connects a timed interruption to an agreed output limit and equipment behaviour, rather than treating a millisecond figure as a continuity guarantee.",
+  "answer": "Hold-up time describes how briefly a power supply can sustain its output after input power is lost. XP Power specifies a minimum of 10 ms for its VER24 series at full load and 100 VAC [[source:1]]; that operating point does not establish how a complete device behaves during an interruption. Overseas buyers need the stated conditions to compare offers and define application testing. Start with what the equipment must do during the interruption. Write the duration, minimum output and expected behaviour into the acceptance criteria so a lab can check all three together.",
   "takeaways": [
     "Keep the minimum or typical column, input voltage and load beside the time.",
     "A supply’s regulated output and a device’s continued operation are separate acceptance questions.",
@@ -6291,7 +6291,7 @@ export const knowledgeContent = {
   "description": "Compare adapter inrush specifications with their input voltage, temperature and restart conditions. Learn why a cold-start peak needs context before procurement approval.",
   "imageAlt": "A white plug-in power adapter on a yellow background, with its metal pins visible.",
   "imageCaption": "Product-category photograph by Fortal Fototeca, via Pexels. This is not the VER24 adapter discussed below, a current measurement or a ZIMONAI inspection. The existing photograph is resized and compressed, with layout crops only.",
-  "answer": "An inrush-current specification describes the brief input-current demand when a power adapter is energised, distinct from its normal operating current [[source:2]]. A published cold-start value applies to stated conditions; XP Power’s VER24 table, for example, identifies both voltage and temperature [[source:1]]. Overseas buyers need that context when comparing models or planning how equipment will restart. ZIMONAI’s editorial view is to agree on the required start-up scenario before ranking peak amperes, then ask for evidence that connects the offered model to that scenario.",
+  "answer": "An inrush-current specification describes the brief input-current demand when a power adapter is energised, distinct from its normal operating current [[source:2]]. A published cold-start value applies to stated conditions; XP Power’s VER24 table, for example, identifies both voltage and temperature [[source:1]]. Overseas buyers need that context when comparing models or planning how equipment will restart. Agree on the start-up conditions first. Ask for a test record that identifies the quoted model and shows the peak current under those same conditions.",
   "takeaways": [
     "Keep a start-up peak separate from normal input current and output current.",
     "Read the test voltage, temperature and cold-start qualification beside the number.",
@@ -6392,7 +6392,7 @@ export const knowledgeContent = {
   "description": "Read a power-adapter derating curve with its input voltage and cooling conditions. A worked example shows how buyers can define usable output before ordering.",
   "imageAlt": "A white plug-in power adapter on a yellow background, with its metal pins visible.",
   "imageCaption": "Editorial category illustration by Fortal Fototeca, via Pexels. This photograph does not show the GST120A example or a thermal test, supplier inspection or ZIMONAI facility. Only resizing, compression and layout cropping are used.",
-  "answer": "A thermal derating curve links a power adapter’s permitted output to its operating conditions. Its temperature range must be read alongside input voltage and cooling assumptions; the highest listed temperature is not a promise of full power [[source:1]][[source:2]]. For overseas buyers, those conditions determine whether the quoted rating matches the intended installation. ZIMONAI’s editorial view is to agree on the required operating point before comparing wattages, then tie supporting records to the exact model and configuration.",
+  "answer": "A thermal derating curve links a power adapter’s permitted output to its operating conditions. Its temperature range must be read alongside input voltage and cooling assumptions; the highest listed temperature is not a promise of full power [[source:1]][[source:2]]. For overseas buyers, those conditions determine whether the quoted rating matches the intended installation. Specify the power your equipment needs at its operating temperature. Check the curve and test record for the quoted model and configuration before accepting a substitute.",
   "takeaways": [
     "Read the load percentage against the specified temperature, input and cooling conditions.",
     "Keep ambient temperature, enclosure temperature and protection behaviour distinct.",
@@ -6495,7 +6495,7 @@ export const knowledgeContent = {
   "description": "Read charger ripple reports by checking the measurement quantity, bandwidth, probe connection, test point and operating mode before comparing supplier results.",
   "imageAlt": "A digital oscilloscope with a signal trace and spectrum on its screen, control knobs and front input connectors.",
   "imageCaption": "Instrument illustration: Modern Digital Oscilloscope, photographed by Wilson Monse on 28 April 2023. The displayed signal and spectrum are not a charger ripple test. Resized, compressed and cropped for layout; this image remains under CC BY-SA 4.0. It is not a ZIMONAI facility or inspection record.",
-  "answer": "An output-ripple report describes the small voltage variations measured at a power supply’s output under stated conditions. Probe connections, bandwidth and measurement location influence the result [[source:1]][[source:2]]. For overseas buyers comparing chargers, a lower figure is meaningful only alongside the same measurement definition and operating conditions. ZIMONAI’s editorial view is to agree on the test method before ranking samples: a trace tied to a model, output mode and acceptance criterion is more useful than an isolated millivolt claim.",
+  "answer": "An output-ripple report describes the small voltage variations measured at a power supply’s output under stated conditions. Probe connections, bandwidth and measurement location influence the result [[source:1]][[source:2]]. For overseas buyers comparing chargers, a lower figure is meaningful only alongside the same measurement definition and operating conditions. Agree on a measurement method before comparing samples. Ask for the waveform, model, output mode and acceptance limit together so both sides can reproduce the comparison.",
   "takeaways": [
     "Compare like quantities: peak-to-peak ripple and RMS noise describe different measurements.",
     "Keep bandwidth, filtering, probe arrangement and measurement location visible in the report.",
@@ -6602,7 +6602,7 @@ export const knowledgeContent = {
     "checklist": "Buyer checklist",
     "limits": "Scope and evidence limits"
   },
-  "answer": "A charger hipot report records an insulation stress test under specified electrical conditions [[source:1]]. A pass applies to the tested configuration and procedure; it does not establish the charger’s complete safety or the coverage of a shipment. Overseas buyers need the conditions behind the result to compare it with the order’s requirements. ZIMONAI’s editorial view is that a pass becomes useful purchasing evidence when the test method, acceptance criteria and tested units can be traced together, rather than when the reported voltage simply looks high.",
+  "answer": "A charger hipot report records an insulation stress test under specified electrical conditions [[source:1]]. A pass applies to the tested configuration and procedure; it does not establish the charger’s complete safety or the coverage of a shipment. Overseas buyers need the conditions behind the result to compare it with the order’s requirements. Ask for the method, acceptance criteria and tested unit identifiers on the same record. A high voltage alone does not tell buyers whether the units they ordered passed the agreed test.",
   "takeaways": [
     "Identify the test function before interpreting a pass or a current reading.",
     "Compare the full method, including AC or DC, test points, timing and limits.",
@@ -6704,7 +6704,7 @@ export const knowledgeContent = {
   "description": "Read a charger housing’s V-0 claim against its plastic grade, colour and minimum thickness, then connect the material record to the parts supplied.",
   "imageAlt": "A white power adapter with a plastic housing and two round plug pins, photographed against a yellow background.",
   "imageCaption": "Housing illustration by Fortal Fototeca / Pexels, photographed 17 November 2022. Existing local image, proportionally resized and cropped for layout under the Pexels License. The pictured adapter’s plastic grade and flame rating have not been verified; this is not a ZIMONAI test or assignment.",
-  "answer": "A UL Yellow Card records evaluated properties of a plastic material, including flame classification at stated thicknesses and colours [[source:1]]. A V-0 entry describes material behaviour under a defined test, while acceptance in a finished charger requires its own evaluation [[source:2]][[source:6]]. For overseas buyers, the practical task is to connect that record to the ordered housing and the material actually used. ZIMONAI’s editorial view is that a useful V-0 claim needs both a matching material specification and a traceable route into the supplied parts.",
+  "answer": "A UL Yellow Card records evaluated properties of a plastic material, including flame classification at stated thicknesses and colours [[source:1]]. A V-0 entry describes material behaviour under a defined test, while acceptance in a finished charger requires its own evaluation [[source:2]][[source:6]]. Ask the supplier for the batch record showing which resin was used. Buyers can then compare its grade, thickness and colour with the specific V-0 entry, rather than relying on a card for a similar material.",
   "takeaways": [
     "Read the material manufacturer and full grade together with colour, thickness and flame class.",
     "An ALL-colour entry does not automatically cover colouring performed later by a moulder.",
@@ -6809,7 +6809,7 @@ export const knowledgeContent = {
     "checklist": "Buyer checklist",
     "limits": "Scope and evidence limits"
   },
-  "answer": "An IP test report describes enclosure protection under specified dust or water tests, within the IEC 60529 classification [[source:1]][[source:3]]. Its result is tied to the tested product configuration, including covers and connectors [[source:2]]. Overseas power-bank buyers therefore need to match that configuration to how the ordered device will be supplied and used. ZIMONAI’s editorial view is that the decisive procurement question is whether the report, instructions and sales claim describe the same operating state; a rating shown without those details leaves the intended use unresolved.",
+  "answer": "An IP test report describes enclosure protection under specified dust or water tests, within the IEC 60529 classification [[source:1]][[source:3]]. Its result is tied to the tested product configuration, including covers and connectors [[source:2]]. Overseas power-bank buyers therefore need to match that configuration to how the ordered device will be supplied and used. Compare the setup in the test report with the instructions and sales description. If the test required closed port covers, ask what evidence supports a claim about use with a cable plugged in.",
   "takeaways": [
     "Read the complete IP code and the actual test conditions.",
     "Match the enclosure, port covers and accessories to the tested configuration.",
@@ -6910,7 +6910,7 @@ export const knowledgeContent = {
     "checklist": "Buyer checklist",
     "limits": "Scope and evidence limits"
   },
-  "answer": "A Cpk report compares a measured process characteristic with its specification limits while accounting for variation and an off-centre average. Its interpretation rests on a stable process and a suitable statistical model; the usual calculation assumes normally distributed data [[source:1]][[source:3]]. For overseas charger buyers, a useful report must therefore connect the number to the ordered model, measurement conditions and production period. ZIMONAI’s editorial view is that the most valuable evidence is a reproducible link from raw observations to the purchase specification, rather than a high index presented as approval of an entire shipment.",
+  "answer": "A Cpk report compares a measured process characteristic with its specification limits while accounting for variation and an off-centre average. Its interpretation rests on a stable process and a suitable statistical model; the usual calculation assumes normally distributed data [[source:1]][[source:3]]. For overseas charger buyers, a useful report must therefore connect the number to the ordered model, measurement conditions and production period. Ask for the observations behind the index and check them against the limits in your order. A high Cpk for one characteristic is not a release decision for the whole lot.",
   "takeaways": [
     "Cpk relates to a defined characteristic and specification, not the whole charger.",
     "Check time-ordered stability evidence before interpreting a capability index.",
@@ -7011,7 +7011,7 @@ export const knowledgeContent = {
     "checklist": "Buyer checklist",
     "limits": "Scope and evidence limits"
   },
-  "answer": "A charger burn-in record documents operation under specified conditions as part of manufacturing screening. Its value lies in linking the tested units, conditions and failures; test hours alone do not establish service life [[source:1]][[source:3]]. For overseas buyers, those links determine whether the report supports acceptance of the ordered batch. ZIMONAI’s editorial view is that a traceable account of failures and retests is more useful than a long hour count accompanied only by a pass stamp.",
+  "answer": "A charger burn-in record documents operation under specified conditions as part of manufacturing screening. Its value lies in linking the tested units, conditions and failures; test hours alone do not establish service life [[source:1]][[source:3]]. For overseas buyers, those links determine whether the report supports acceptance of the ordered batch. Ask which units failed the first run, what changed and how each retest ended. A pass stamp and an hour count alone leave those questions unanswered.",
   "takeaways": [
     "Read the test method and unit coverage before comparing durations.",
     "Keep original failures visible when reviewing rework and retest results.",
@@ -7108,7 +7108,7 @@ export const knowledgeContent = {
   "description": "Why a 10,000 mAh power bank can list a lower USB output capacity. Use a Xiaomi specification example to compare Wh and define purchasing acceptance conditions.",
   "imageAlt": "A rose-coloured Xiaomi Mi Power Bank Pro resting diagonally on a light wood surface.",
   "imageCaption": "Xiaomi Mi Power Bank Pro, photographed by OnionBulb on 20 August 2024. Product illustration, not the PLM13ZM example or a ZIMONAI test. Resized and cropped; the image remains under CC BY-SA 4.0.",
-  "answer": "Power-bank specifications distinguish stored cell capacity from capacity delivered at the USB output. Xiaomi’s PLM13ZM manual lists 10,000 mAh at 3.7 V for the cells and 5,500 mAh at 5.1 V/2.6 A for rated output. These are different rating bases, not a measured 55% efficiency. For overseas buyers, comparing watt-hours makes quotations clearer, but output claims still need matching test conditions. ZIMONAI’s editorial view is that a useful capacity requirement names where energy is measured and when the test ends, alongside the promised quantity. [[source:1]][[source:2]]",
+  "answer": "Power-bank specifications distinguish stored cell capacity from capacity delivered at the USB output. Xiaomi’s PLM13ZM manual lists 10,000 mAh at 3.7 V for the cells and 5,500 mAh at 5.1 V/2.6 A for rated output. These are different rating bases, not a measured 55% efficiency. For overseas buyers, comparing watt-hours makes quotations clearer, but output claims still need matching test conditions. Specify the promised capacity, where it is measured, the load and the cut-off point. This gives both sides the same basis for checking the delivered product. [[source:1]][[source:2]]",
   "takeaways": [
     "An mAh figure needs its voltage and measurement location before it can support a fair comparison.",
     "The PLM13ZM example translates to 37 Wh for cells and 28.05 Wh for the stated output rating; these are published specifications, not our measurements.",
@@ -7204,7 +7204,7 @@ export const knowledgeContent = {
   "description": "Read a USB-C charger’s per-port power table and specify a load test that checks output before, during and after a second device connects.",
   "imageAlt": "Black ADTEC charger with two USB-C ports and one USB-A port on its front edge.",
   "imageCaption": "Editorial photograph of the ADTEC APD-V140AC2-BK and its three ports. RuinDig / Yuki Uchida, Wikimedia Commons, CC BY 4.0. Downloaded 9 November 2026 and resized and compressed. The photo identifies the hardware, while the ratings come from the manufacturer’s manual.",
-  "answer": "A power-sharing table tells a buyer how much a multiport USB-C charger offers on each port when particular ports are in use. A headline wattage leaves those combinations open, and the table itself records the supplier’s specification. It takes a test of the quoted unit to see how power changes when another device connects or disconnects. ZIMONAI’s editorial view is to put the required port combination and the allowed interruption in the order, so steady output and the transition can each be verified.",
+  "answer": "A power-sharing table tells a buyer how much a multiport USB-C charger offers on each port when particular ports are in use. A headline wattage leaves those combinations open, and the table itself records the supplier’s specification. It takes a test of the quoted unit to see how power changes when another device connects or disconnects. Put the required port combination, minimum sustained output per port and permitted interruption in the order. Check steady operation and the transition separately.",
   "takeaways": [
     "Compare single-port output with the limits for the exact combination in use.",
     "Record both the negotiated USB PD contract and the sustained measured load.",
@@ -7298,7 +7298,7 @@ export const knowledgeContent = {
   "description": "Use the BSMI mark to find a Taiwan RPC certificate, check the exact adapter model, and establish who can import it under that certificate.",
   "imageAlt": "A white USB wall adapter with two flat plug blades and a USB port.",
   "imageCaption": "Editorial photograph of a USB wall adapter by Gregory Varnum, via Wikimedia Commons. CC BY-SA 4.0. Downloaded 7 November 2026 and recompressed. The view illustrates the hardware and carries no certification finding.",
-  "answer": "On a power adapter registered under Taiwan’s Registration of Product Certification scheme, the R-prefixed mark gives buyers a starting point in the BSMI registry [[source:1]][[source:2]]. The mark, the certificate number and the model are separate identifiers. The certificate records the registered scope, while the proposed shipment may involve a different variant or importer. ZIMONAI’s editorial view is to match the label, the exact registered model and the party importing it before accepting a supplier’s evidence.",
+  "answer": "On a power adapter registered under Taiwan’s Registration of Product Certification scheme, the R-prefixed mark gives buyers a starting point in the BSMI registry [[source:1]][[source:2]]. The mark, the certificate number and the model are separate identifiers. The certificate records the registered scope, while the proposed shipment may involve a different variant or importer. Check the nameplate against the registered model and identify the importer named for this order. If the records name different parties, ask for the document linking them.",
   "takeaways": [
     "Use the R code to locate records. The BSMI certificate form has separate fields for the registration identifier, certificate number and model [[source:1]][[source:2]].",
     "Check the certificate status and expiry, then match the exact model to the main or series type in the record [[source:2]].",
@@ -7393,7 +7393,7 @@ export const knowledgeContent = {
   "description": "Read a supplier’s SMETA report through the audited worksite, assessment scope and verified corrective actions. Keep social-audit findings separate from charger quality.",
   "imageAlt": "A clipboard with lined paper marked To Do, photographed against a yellow background.",
   "imageCaption": "Editorial document-review illustration: MART PRODUCTION / Pexels. Downloaded 5 November 2026 as a resized rendition; JPEG-compressed, with layout crops. This is a generic task list, not a SMETA report, an audited factory or a ZIMONAI assignment. No endorsement is implied.",
-  "answer": "SMETA is Sedex’s on-site social audit methodology for assessing conditions at a worksite; membership and an audit are not certifications [[source:1]][[source:2]]. Its findings concern the assessed site and scope, rather than the safety or consistency of a charger shipment. For overseas buyers, a useful report therefore needs a clear connection to the factory making the order. ZIMONAI’s editorial view is to review that connection alongside the corrective-action record: a promised fix and an auditor-verified closure mark different stages of progress.",
+  "answer": "SMETA is Sedex’s on-site social audit methodology for assessing conditions at a worksite; membership and an audit are not certifications [[source:1]][[source:2]]. Its findings concern the assessed site and scope, rather than the safety or consistency of a charger shipment. For overseas buyers, a useful report therefore needs a clear connection to the factory making the order. Read the corrective-action record for that specific site. A proposed fix tells you what the supplier plans to do. Check which actions the auditor has actually verified and closed.",
   "takeaways": [
     "Sedex does not issue a SMETA pass or fail; a membership screenshot is a different record from an audit report [[source:1]].",
     "Read the site, date and scope together. Labour and health and safety are core pillars; the four-pillar assessment adds environment and business ethics [[source:2]].",
@@ -7489,7 +7489,7 @@ export const knowledgeContent = {
   "description": "Compare a DDP charger quote through its named delivery point, import-clearance arrangement and documents. Keep unloading and product acceptance explicit.",
   "imageAlt": "A red truck beside stacked freight containers at Mawan Port in Shenzhen, photographed in 2020.",
   "imageCaption": "Archival logistics illustration: Dinkun Chen, “MAWAN PORT, SHENZHEN (4),” photographed 12 December 2020. Reused from the local image downloaded 14 October 2026; source and licence rechecked 3 November. Cropped, proportionally resized and JPEG-compressed; photograph and layout crops retain CC BY-SA 4.0. This is not an identified DDP consignment, charger shipment, customs inspection or ZIMONAI assignment. No endorsement is implied.",
-  "answer": "DDP under Incoterms® 2020 assigns the seller delivery to an agreed destination and responsibility for import clearance and applicable duties and taxes [[source:1]]. The term allocates obligations; it does not establish that a particular seller can fulfil them [[source:2]]. For overseas charger buyers, the named delivery point and workable import arrangement are therefore part of comparing quotes. ZIMONAI’s editorial view is to separate the agreed responsibility from evidence of its performance, while specifying unloading, payment and product acceptance in the relevant agreements.",
+  "answer": "DDP under Incoterms® 2020 assigns the seller delivery to an agreed destination and responsibility for import clearance and applicable duties and taxes [[source:1]]. The term allocates obligations; it does not establish that a particular seller can fulfil them [[source:2]]. For overseas charger buyers, the named delivery point and workable import arrangement are therefore part of comparing quotes. Separate the responsibilities in the contract from the documents showing who fulfilled them. Agree on unloading, payment and acceptance terms before comparing two delivered prices.",
   "takeaways": [
     "Name the destination point and rule version; DDP delivery is ready for unloading, rather than an unloading service [[source:1]][[source:4]].",
     "DDP places import-clearance responsibility on the seller; destination-country feasibility still needs checking [[source:1]][[source:2]].",
@@ -7585,7 +7585,7 @@ export const knowledgeContent = {
   "description": "An identical Qi charger may qualify for registration without re-testing, but each branded variant still needs its own Qi-ID. Connect the record to the order.",
   "imageAlt": "A round Samsung wireless charging pad displayed at IFA 2018 in Berlin, with its Fast Charge wording visible.",
   "imageCaption": "Archival product illustration: Matti Blume, “Samsung Wireless Charger Pad, IFA 2018, Berlin (P1070294),” photographed 2 September 2018. Downloaded 1 November 2026; cropped, proportionally resized and JPEG-compressed. The photograph and layout crops retain CC BY-SA 4.0. The pictured item’s certification was not checked; this is not a private-label sample, current shipment or ZIMONAI assignment.",
-  "answer": "WPC’s Qi registration identifies a certified wireless-charging product and its brand. Its re-branding route lets technically identical variants with the same shape avoid re-testing, while requiring a separate registration and Qi-ID for each variant [[source:1]][[source:2]]. For overseas buyers, the base product’s record therefore leaves the proposed private-label version to be matched. ZIMONAI’s editorial view is to connect the branded registration, agreed design and purchase order before approving packaging; a database match supports product identity, rather than acceptance of an entire shipment.",
+  "answer": "WPC’s Qi registration identifies a certified wireless-charging product and its brand. Its re-branding route lets technically identical variants with the same shape avoid re-testing, while requiring a separate registration and Qi-ID for each variant [[source:1]][[source:2]]. For overseas buyers, the base product’s record therefore leaves the proposed private-label version to be matched. Before approving packaging, match the registered brand and model to the approved design and purchase order. A database match identifies the product; lot acceptance still requires separate evidence.",
   "takeaways": [
     "A permitted re-branding variant still needs its own registration and Qi-ID; the original record is a starting point [[source:1]].",
     "WPC identifies housing-shape, power-connector and charger-surface-material changes as reasons for re-testing [[source:1]].",
@@ -7686,7 +7686,7 @@ export const knowledgeContent = {
     "checklist": "Before approving the cable specification",
     "limits": "Scope of this guide"
   },
-  "answer": "USB-C cable markings describe power capability and, where required, data rate as separate attributes [[source:1]]. A 240W marking alone leaves data performance unresolved: USB-IF also provides for USB 2.0 cables with that power rating [[source:2]]. Buyers bundling a cable with a charger therefore need both requirements in the order. ZIMONAI’s editorial view is to approve a defined cable configuration and intended device combination, rather than let a high wattage stand in for the complete specification.",
+  "answer": "USB-C cable markings describe power capability and, where required, data rate as separate attributes [[source:1]]. A 240W marking alone leaves data performance unresolved: USB-IF also provides for USB 2.0 cables with that power rating [[source:2]]. Buyers bundling a cable with a charger therefore need both requirements in the order. Specify the cable model, length, devices to be connected and the required power and data performance. A wattage alone tells the receiving team little about what to verify.",
   "takeaways": [
     "The USB-IF programme requires 60W or 240W power markings on USB-C-to-USB-C cables; this is a certification-programme rule, not a verdict on every cable sold [[source:1]].",
     "USB 2.0 Type-C cables can carry a 60W or 240W rating while supporting data at up to 480Mbps [[source:2]].",
@@ -7793,7 +7793,7 @@ export const knowledgeContent = {
           "checklist": "Before approving the packaging",
           "limits": "Scope of this guide"
         },
-        "answer": "GS1’s GTIN identifies a trade item, and Verified by GS1 connects the number with its assigning company and available product data [[source:1]]. That company may be a brand owner rather than the factory, while a barcode prefix does not establish origin [[source:2]][[source:3]]. For buyers sourcing chargers from China, the next step is to connect the record to the quoted model and production party. ZIMONAI’s editorial view is to treat the lookup as one link in an identity chain, then document the missing relationships before approving packaging.",
+        "answer": "GS1’s GTIN identifies a trade item, and Verified by GS1 connects the number with its assigning company and available product data [[source:1]]. That company may be a brand owner rather than the factory, while a barcode prefix does not establish origin [[source:2]][[source:3]]. For buyers sourcing chargers from China, the next step is to connect the record to the quoted model and production party. Match the GTIN to the model and the companies named on the order. Before approving packaging, ask for production records if the supplier also claims to be the factory.",
         "takeaways": [
           "Read the full GTIN and available product details, rather than interpreting the first digits as a factory location [[source:1]][[source:3]].",
           "A brand owner can arrange manufacture elsewhere; an importer or retailer can also hold that role [[source:2]].",
@@ -7889,7 +7889,7 @@ export const knowledgeContent = {
         imageAlt: 'A red container truck leaving a depot at Mawan Port in Shenzhen, with stacked shipping containers behind it.',
         imageCaption: 'Archival logistics photograph by Dinkun Chen / Wikimedia Commons, taken 12 December 2020; downloaded 14 October 2026. Existing crop, proportional resizing, JPEG compression and layout crops; retained under CC BY-SA 4.0, rechecked 26 October. Context only, not an EU customs examination, a BTI-covered shipment or a ZIMONAI assignment.',
         labels: { summary: 'Reader overview', checklist: 'Buyer checklist', limits: 'Scope of this review' },
-        answer: 'An EU Binding Tariff Information (BTI) decision establishes the customs classification of specified goods and binds customs authorities and its holder [[source:1]]. Its value rests on the holder and the goods matching the decision; a public entry omits confidential details [[source:2]]. Overseas buyers therefore need more than a supplier’s tariff code or a similar-looking charger record. ZIMONAI’s editorial view is to connect the decision, the product specification and the declaration file before using it to support shipment planning.',
+        answer: 'An EU Binding Tariff Information (BTI) decision establishes the customs classification of specified goods and binds customs authorities and its holder [[source:1]]. Its value rests on the holder and the goods matching the decision; a public entry omits confidential details [[source:2]]. Overseas buyers therefore need more than a supplier’s tariff code or a similar-looking charger record. Match the BTI decision to the product specification and this importer’s declaration file. Similar housings alone do not establish the same classification or satisfy other import requirements.',
         takeaways: [
           'A BTI is a customs decision tied to its holder; a supplier’s suggested code is a different kind of information.',
           'Use the full goods description and supporting specification, not the charger’s name or enclosure alone.',
@@ -7961,7 +7961,7 @@ export const knowledgeContent = {
         description: 'Read a semiconductor PCN against affected part numbers, the charger BOM and the shipment transition. Notice, qualification and buyer approval answer different questions.',
         imageAlt: 'A real electronic power-supply board with capacitors, a transformer and heatsinks on a table.',
         imageCaption: 'Electronics illustration by Abolfazl Pahlavan / Pexels, photographed January 2025. Existing local photograph; source and Pexels licence reviewed 23 October 2026. Proportional resizing and layout cropping only. Not an affected component, a PCN comparison, a charger test or a ZIMONAI assignment. Original download date was not recorded.',
-        answer: 'A product/process change notification (PCN) identifies an upstream change and the parts it affects; TI lists qualification information and planned shipment dates among its notice fields [[source:1]]. That record describes component-level evidence, not approval of the finished charger. Overseas buyers need the affected part linked to the charger BOM and the order’s transition plan. ZIMONAI’s editorial view is to connect three records—notification, product-level review and shipment traceability—rather than treat receipt of the PCN as permission to ship.',
+        answer: 'A product/process change notification (PCN) identifies an upstream change and the parts it affects; TI lists qualification information and planned shipment dates among its notice fields [[source:1]]. That record describes component-level evidence, not approval of the finished charger. Overseas buyers need the affected part linked to the charger BOM and the order’s transition plan. Trace the component notice to the product review and the first affected batch. Receiving a PCN confirms that notice was given, not that a changed product was cleared to ship.',
         takeaways: [
           'Match the complete affected part number to the approved charger BOM; a shared brand or package is too broad.',
           'Read notification, response, sample and first-shipment dates separately under the applicable supplier policy.',
@@ -8054,7 +8054,7 @@ export const knowledgeContent = {
         description: 'A familiar email thread does not authenticate new bank details. Separate the supplier request, independent confirmation and internal approval before paying an order.',
         imageAlt: 'A black pen resting on a printed document, used only as a paperwork illustration.',
         imageCaption: 'Document-context photograph by Pixabay / Pexels, source published December 2016. Existing local image, proportionally resized and cropped for layout; source and Pexels licence reviewed 21 October 2026. This is not a supplier invoice, banking certificate, verified signature or ZIMONAI assignment.',
-        answer: 'A supplier’s bank-detail change is a new payment instruction, even when it arrives inside familiar correspondence. FBI guidance explains how criminals can enter genuine email threads and recommends confirming changes through independently obtained contact details [[source:1]]. For overseas buyers, the instruction must connect to the seller, the order and the authorised payee; a callback alone does not establish account ownership. ZIMONAI’s editorial view is to keep the request, independent confirmation and internal approval as three distinct records before releasing payment.',
+        answer: 'A supplier’s bank-detail change is a new payment instruction, even when it arrives inside familiar correspondence. FBI guidance explains how criminals can enter genuine email threads and recommends confirming changes through independently obtained contact details [[source:1]]. For overseas buyers, the instruction must connect to the seller, the order and the authorised payee; a callback alone does not establish account ownership. Keep the change request, independent confirmation and internal approval separately. Before releasing payment, check which evidence supports each step.',
         takeaways: [
           'A genuine-looking message or stamped attachment is a request to examine, not proof that a new payee is authorised.',
           'Confirm through a contact channel established independently of the change request, then record exactly what was confirmed.',
@@ -8150,7 +8150,7 @@ export const knowledgeContent = {
           "checklist": "Buyer checklist",
           "limits": "Evidence boundaries"
         },
-        "answer": "A calibration certificate records an identified instrument’s response under stated conditions, with results and measurement uncertainty [[source:1]]. That supports measurement evidence, not approval of the charger tested with it; traceability also needs a documented calibration chain [[source:2]]. Overseas buyers should connect the instrument, measurement range and period of use to the inspection record. ZIMONAI’s editorial view is that the useful evidence is this connection—not a recent date or a familiar laboratory name on a certificate.",
+        "answer": "A calibration certificate records an identified instrument’s response under stated conditions, with results and measurement uncertainty [[source:1]]. That supports measurement evidence, not approval of the charger tested with it; traceability also needs a documented calibration chain [[source:2]]. Buyers can start with the instrument serial number on the inspection record. Compare the range used and the inspection date with the calibration records. A recent certificate can still belong to a different instrument.",
         "takeaways": [
           "Match the physical instrument and its serial number, then the quantity, range and calibration points used in the inspection.",
           "Calibration, adjustment and verification are different operations; a result needs specified requirements before a pass/fail statement has meaning [[source:1]][[source:5]].",
@@ -8241,7 +8241,7 @@ export const knowledgeContent = {
         imageAlt: 'A digital multimeter in front of a microscope and soldering tools on an electronics workbench.',
         imageCaption: 'Electronics-workbench illustration by IT services EU / Pexels, reused under the Pexels License. Downloaded 8 October 2026; licence rechecked 17 October. Resizing, JPEG compression and layout crops only. This is not an AQL inspection, a charger safety test or a ZIMONAI facility, client or supplier.',
         labels: { summary: 'Reader overview', checklist: 'Buyer report checklist', limits: 'Scope and evidence limits' },
-        answer: 'Acceptance sampling uses a sample to decide whether to accept a defined lot, rather than certify every unit or measure its exact defect rate [[source:1]]. An AQL result therefore matters to overseas buyers only alongside the agreed plan, inspected features and shipment identity. ZIMONAI’s editorial view is to treat “accepted” as a traceable decision record: a missing link between the sample and the goods can matter more than the headline AQL number.',
+        answer: 'Acceptance sampling uses a sample to decide whether to accept a defined lot, rather than certify every unit or measure its exact defect rate [[source:1]]. An AQL result therefore matters to overseas buyers only alongside the agreed plan, inspected features and shipment identity. Trace the sample back to the lot on the packing list and review the criteria behind the acceptance decision. A printed AQL value cannot make up for a missing batch identifier.',
         takeaways: [
           'AQL is a sampling-system parameter, not a promised defect percentage for each shipment [[source:2]].',
           'The sample size, counting basis and acceptance criteria are essential to interpreting a result [[source:3]][[source:5]].',
@@ -8331,7 +8331,7 @@ export const knowledgeContent = {
         imageAlt: 'A red container truck at a Shenzhen Mawan Port depot entrance, surrounded by stacked shipping containers.',
         imageCaption: 'Archival Mawan Port photograph by Dinkun Chen, taken 12 December 2020; downloaded 14 October 2026. Cropped, resized, JPEG-compressed and layout-cropped under CC BY-SA 4.0, without generative editing. Logistics context only—not an AEO assessment, evidence of any pictured enterprise’s status or a ZIMONAI client or supplier site.',
         labels: { summary: 'Reader overview', checklist: 'Buyer evidence checklist', limits: 'Scope and research limits' },
-        answer: 'China’s AEO system recognises enterprises for customs purposes, with both advanced-certified and certified grades covered under rules effective 1 April 2026 [[source:1]]. The certificate concerns a specific enterprise, not approval of a charger model. Overseas buyers need to connect the current grade and entity to the actual exporter, while assessing product and factory evidence separately. ZIMONAI’s editorial view is that AEO adds useful customs context to a purchase file only when its holder, status and transaction role are traceable.',
+        answer: 'China’s AEO system recognises enterprises for customs purposes, with both advanced-certified and certified grades covered under rules effective 1 April 2026 [[source:1]]. The certificate concerns a specific enterprise, not approval of a charger model. Overseas buyers need to connect the current grade and entity to the actual exporter, while assessing product and factory evidence separately. Identify the certificate holder, verify its current status and note the role it plays in this shipment. Only then can buyers tell what the customs record adds to this order.',
         takeaways: [
           'The 2026 rules recognise two AEO grades; ordinary customs management is not a certification result [[source:1]][[source:2]].',
           'Separately registered or filed branches receive their own grades; a group name does not transfer status [[source:3]].',
@@ -8413,7 +8413,7 @@ export const knowledgeContent = {
         imageAlt: 'A black power bank charging a smartphone through an orange cable on a wooden table.',
         imageCaption: 'Editorial photograph by Eleonora Vokueva, Pexels License; downloaded 12 October 2026, proportionally resized and compressed, with layout cropping only. This is not an approved air-cargo package, a tested battery or a ZIMONAI client product. The phone display is not evidence of the power bank’s state of charge.',
         labels: { summary: 'Reader overview', checklist: 'Buyer handoff checklist', limits: 'Scope and evidence limits' },
-        answer: 'UN 3480 identifies lithium-ion batteries shipped as cargo; IATA treats power banks as batteries even when they have a casing and charging electronics [[source:1]]. A 100 Wh rating helps select the packing route, rather than granting general permission to fly. Buyers still need evidence for the actual battery, package and carrier acceptance. ZIMONAI’s editorial view is to join the product file to the shipment file before comparing freight quotes: a UN 38.3 summary and a booked route answer different questions.',
+        answer: 'UN 3480 identifies lithium-ion batteries shipped as cargo; IATA treats power banks as batteries even when they have a casing and charging electronics [[source:1]]. A 100 Wh rating helps select the packing route, rather than granting general permission to fly. Buyers still need evidence for the actual battery, package and carrier acceptance. Match the model and packing list to the shipment records before comparing freight quotes. A UN 38.3 summary describes the tested battery type; it does not confirm a booking for this route.',
         takeaways: [
           'A lithium-ion power bank is classified as a battery, not automatically as a battery contained in equipment [[source:1]].',
           'The 100 Wh threshold does not remove the applicable air-cargo packaging and hazard-communication requirements [[source:2]].',
@@ -8495,7 +8495,7 @@ export const knowledgeContent = {
         imageAlt: 'A digital multimeter on an electronics workbench, with a microscope and soldering tools behind it.',
         imageCaption: 'Editorial illustration photographed by IT services EU, downloaded from Pexels on 8 October 2026. Resized and compressed without generative editing. This workbench is not identified as a CNAS-accredited laboratory, a ZIMONAI facility or evidence of a charger test.',
         labels: { summary: 'Reader overview', checklist: 'Buyer review checklist', limits: 'Evidence boundaries' },
-        answer: 'Laboratory accreditation recognises competence for defined activities, rather than approving a charger. A CNAS-marked report may include clearly identified out-of-scope results; its authenticity is a separate question for the issuing laboratory [[source:1]][[source:2]]. Buyers need to match the laboratory, site and test methods to the applicable scope before relying on the report. ZIMONAI’s editorial view is to review accreditation coverage and sample-to-product identity as two separate links: a sound laboratory record does not establish that the quoted adapter is the tested configuration.',
+        answer: 'Laboratory accreditation recognises competence for defined activities, rather than approving a charger. A CNAS-marked report may include clearly identified out-of-scope results; its authenticity is a separate question for the issuing laboratory [[source:1]][[source:2]]. Buyers need to match the laboratory, site and test methods to the applicable scope before relying on the report. Check two links separately: was this test within the lab’s accredited scope, and did the sample match the adapter on the quote? A valid accreditation record answers only the first question.',
         takeaways: [
           'ISO/IEC 17025 concerns laboratory competence; an accreditation scope defines which methods and activities are covered [[source:7]].',
           'A logo on the cover does not turn every result in a mixed report into an accredited result [[source:2]].',
@@ -8537,7 +8537,7 @@ export const knowledgeContent = {
         imageAlt: 'A hand holding a dark multi-port USB power adapter, photographed close-up.',
         imageCaption: 'Real product-category photograph by Pedro Paiva, retrieved from Pexels on 4 October 2026 and resized without generative edits. The pictured adapter is not identified as a BIS-registered product, an India-market model, a ZIMONAI client device or evidence for any registration discussed here.',
         labels: { summary: 'Reader overview', checklist: 'What buyers should match', limits: 'Scope and evidence limits' },
-        answer: 'BIS’s Compulsory Registration Scheme (CRS) record links a registered manufacturer and factory to the product category, Indian Standard, brand, model scope, status and validity. The licence is granted to manufacturers for declared units and models; adding a model requires relevant test reports. Overseas buyers should treat an R-number as a starting point: the quotation, full nameplate model, production address and current scope must align, while seller authority and shipment or batch conformity need separate evidence. ZIMONAI’s editorial view is to use the public record as a factory-and-model matching tool, not proof that every seller or shipment is covered.',
+        answer: 'Look up the BIS R-number on the adapter, then compare the registered factory address and full model with the quotation and nameplate. India’s Compulsory Registration Scheme (CRS) links the manufacturer and production site to a brand, product category, Indian Standard and list of models. A new model needs supporting test reports. Buyers should check the current scope and validity: a real number for another factory or model does not cover this offer. Seller authorisation and the contents of a shipment still need separate evidence.',
         takeaways: [
           'CRS records identify more than a brand: the public search exposes the manufacturer, manufacturing address, product name, Indian Standard, status, validity and licence scope.',
           'A model must appear in the applicable licence scope, including any explicitly listed series models; a similar family name or matching wattage is not a substitute.',
@@ -8595,7 +8595,7 @@ export const knowledgeContent = {
         description: 'How overseas buyers can use California’s MAEDbS to check a regulated battery-charger model, understand Approved and Archived entries, and separate Title 20 efficiency status from electrical-safety evidence.',
         imageAlt: 'Unmarked white wall adapter photographed on a yellow background as an editorial illustration for California model-record checks.',
         imageCaption: 'Editorial stock photograph by Fortal Fototeca under the Pexels License. The pictured adapter is not identified as a California-approved model or as evidence of a ZIMONAI supplier, test or shipment.',
-        answer: 'California’s Modernized Appliance Efficiency Database System (MAEDbS) is the public directory for model certifications under Title 20. CEC says an Approved entry means the listed regulated model meets applicable efficiency rules, with no separate certificate needed to show that status. The entry still depends on product scope and does not establish electrical-safety approval or shipment identity. Buyers sourcing chargers into California should match the exact quoted model and function to the record; ZIMONAI’s editorial view is that classification and model matching matter more than a supplier screenshot.',
+        answer: 'California’s Modernized Appliance Efficiency Database System (MAEDbS) is the public directory for model certifications under Title 20. CEC says an Approved entry means the listed regulated model meets applicable efficiency rules, with no separate certificate needed to show that status. The entry still depends on product scope and does not establish electrical-safety approval or shipment identity. Buyers sourcing chargers into California should match the exact quoted model and function to the record. Check the product category and full model against the current record. An undated screenshot alone cannot settle whether this listing applies.',
         takeaways: [
           'CEC makes public MAEDbS searches available by model, brand, company or appliance type; the Approved status is the relevant current Title 20 listing.',
           'A database entry is model-level efficiency evidence. CEC says complete test reports are not submitted to the public record and a separate certificate is not needed to show an Approved model’s Title 20 status.',
@@ -8748,7 +8748,7 @@ export const knowledgeContent = {
           checklist: 'What an importer should match',
           limits: 'Scope and evidence limits'
         },
-        answer: 'Canada’s Energy Efficiency Regulations let a qualifying external power supply use the U.S. DOE protocol’s Roman-numeral mark instead of the usual Canadian efficiency verification mark. The exception requires a certification body to verify the performance information submitted to Natural Resources Canada and the label to show the same model number. Import reporting still applies; this is not electrical-safety approval or blanket market access. Buyers need to connect the label, technical variant and Canadian importer’s record. ZIMONAI’s editorial view: Level VI is a lead to investigate, not a clearance conclusion; the evidence must match the model.',
+        answer: 'Canada’s Energy Efficiency Regulations let a qualifying external power supply use the U.S. DOE protocol’s Roman-numeral mark instead of the usual Canadian efficiency verification mark. The exception requires a certification body to verify the performance information submitted to Natural Resources Canada and the label to show the same model number. Import reporting still applies; this is not electrical-safety approval or blanket market access. Buyers need to connect the label, technical variant and Canadian importer’s record. Use the Level VI mark to start a model-specific check. The mark alone does not clear this shipment for Canada.',
         takeaways: [
           'The Roman-numeral option replaces only the Canadian energy-efficiency verification mark for a qualifying external power supply; it is not a blanket Canadian approval.',
           'The certification body must verify the energy-performance information provided to NRCan, and the product label must show the same model number used in that verification.',
@@ -8866,7 +8866,7 @@ export const knowledgeContent = {
         description: 'A Korean KC mark can sit across separate electrical-safety and Radio Waves Act systems. Match the quoted adapter model and responsible entities in Safety Korea and RRA.',
         imageAlt: 'A white two-pin power adapter and cable resting on a textured blue surface.',
         imageCaption: 'Real editorial photograph of a generic power adapter by Markus Winkler under the Pexels License. The pictured adapter is not presented as KC-marked, Korean-market approved, a ZIMONAI client device, a supplier sample or evidence from Safety Korea or RRA.',
-        answer: 'South Korea’s KC symbol is a shared national mark, not one certificate for every legal route. For a DC power adapter, official evidence can sit in Safety Korea for electrical-product safety and in the National Radio Research Agency database for Radio Waves Act conformity registration. Buyers should match the quoted model—including any derivative—to the record holder, manufacturer, status and date in each applicable system. ZIMONAI’s editorial view is that this two-record check exposes model or entity gaps a KC-logo photograph cannot show, while neither database proves batch quality, USB Power Delivery performance or access to another market.',
+        answer: 'South Korea’s KC symbol is a shared national mark, not one certificate for every legal route. For a DC power adapter, official evidence can sit in Safety Korea for electrical-product safety and in the National Radio Research Agency database for Radio Waves Act conformity registration. Buyers should match the quoted model—including any derivative—to the record holder, manufacturer, status and date in each applicable system. Compare both records for differences in model or responsible party that a KC logo cannot show. Neither record verifies this batch, USB Power Delivery performance or approval elsewhere.',
         takeaways: [
           'KATS describes KC as one integrated mark, while the underlying certification bodies and statutory systems continue to operate; the logo alone does not identify the applicable record.',
           'Safety Korea and RRA answer different questions. The first exposes electrical-product safety records; the second publishes conformity-assessment records under the Radio Waves Act.',
@@ -8970,7 +8970,7 @@ export const knowledgeContent = {
         description: 'A crossed-out wheeled-bin mark identifies separate collection; EU WEEE compliance also depends on the producer registered in each sales country, reporting and end-of-life financing.',
         imageAlt: 'Flat-lay photograph of a white EU-plug charger, USB-C cable, power bank and other charging accessories on a pale marble surface.',
         imageCaption: 'Editorial photograph of generic charging accessories by ready made under the Pexels License. It illustrates the product category only; the products are not presented as WEEE-registered, compliant, ZIMONAI client devices, supplier samples or evidence from a national register.',
-        answer: 'The crossed-out wheeled-bin symbol tells users that electrical equipment must be collected separately; it is not a registration number or proof that end-of-life obligations are complete. Under the EU WEEE framework, the relevant producer or authorised representative is registered in each Member State where the charger is sold, reports the equipment placed on that market and finances or organises waste management. A buyer therefore needs a country-by-country record linking the legal entity, brand and equipment category to the actual sales route. ZIMONAI’s editorial view is that label artwork belongs at the end of this evidence chain, not at the beginning.',
+        answer: 'The crossed-out wheeled-bin symbol tells users that electrical equipment must be collected separately; it is not a registration number or proof that end-of-life obligations are complete. Under the EU WEEE framework, the relevant producer or authorised representative is registered in each Member State where the charger is sold, reports the equipment placed on that market and finances or organises waste management. A buyer therefore needs a country-by-country record linking the legal entity, brand and equipment category to the actual sales route. Check who registered the product and for which market before signing off on the label artwork.',
         takeaways: [
           'The WEEE mark and producer registration do different jobs: the mark communicates separate collection, while national registers identify the responsible producer or authorised representative.',
           'Registration follows the Member State where equipment is placed on the market. One registration, scheme membership or supplier declaration should not be treated as an EU-wide substitute.',
@@ -9088,7 +9088,7 @@ export const knowledgeContent = {
         description: 'Great Britain accepts CE or UKCA for covered chargers under current rules, while Northern Ireland remains on the CE route; the declaration, importer and technical file must follow the chosen market.',
         imageAlt: 'Close-up photograph of a white and red British BS 1363 three-pin mains plug on a pale background.',
         imageCaption: 'Editorial photograph of a British BS 1363 plug by Asim18, licensed under CC BY-SA 4.0 and cropped for layout. It illustrates the destination plug format only; it is not a charger, conformity mark, ZIMONAI client product, supplier sample or compliance record.',
-        answer: 'A charger sold in Great Britain—England, Scotland and Wales—may currently use CE or UKCA when it meets the applicable Great Britain requirements. CE uses an EU Declaration of Conformity; UKCA uses a UK Declaration of Conformity. Northern Ireland follows CE, adding UKNI only where a UK body performs an applicable mandatory third-party assessment. Buyers should therefore map each destination to its declaration, technical evidence and importer before artwork approval. ZIMONAI’s editorial view is that a shared enclosure and plug do not create a shared legal file.',
+        answer: 'A charger sold in Great Britain—England, Scotland and Wales—may currently use CE or UKCA when it meets the applicable Great Britain requirements. CE uses an EU Declaration of Conformity; UKCA uses a UK Declaration of Conformity. Northern Ireland follows CE, adding UKNI only where a UK body performs an applicable mandatory third-party assessment. Buyers should therefore map each destination to its declaration, technical evidence and importer before artwork approval. Check the market named on each declaration. A shared plug and enclosure do not show that the same declaration covers both markets.',
         takeaways: [
           'For electrical equipment placed on the Great Britain market, current UK rules recognise either UKCA or CE; the government says this flexibility applies to both electrical-safety and electromagnetic-compatibility regimes.',
           'The marking route controls the declaration: UKCA uses a UK Declaration of Conformity, while CE uses an EU Declaration of Conformity, and both still require technical documentation and product identification.',
@@ -9205,7 +9205,7 @@ export const knowledgeContent = {
         description: 'For Australia-bound chargers, connect the RCM to the responsible supplier, EESS equipment entry, supporting certificate and applicable ACMA compliance records.',
         imageAlt: 'An older plug-in power adapter with an Australian Type I mains plug and barrel connector on a dark surface.',
         imageCaption: 'Editorial photograph of an older Australian plug-pack with uninsulated active and neutral pins. It is used to illustrate the product category and is not presented as a current compliant model, an RCM record, a ZIMONAI client device, supplier sample or test result.',
-        answer: 'Australia’s RCM is the visible end of a compliance process, not a separate approval issued to a Chinese factory. For a mains charger, buyers should connect the brand and model to an Australian or New Zealand Responsible Supplier, the applicable EESS registration and certificate, and the ACMA declaration and test records required for the product. EESS expressly identifies a mobile-phone charger as Level 3 “power supply or charger” equipment, making registration and a valid Certificate of Conformity central checks for that category. ZIMONAI’s editorial view is that the mark is a routing clue: its value comes from the accountable entity and model-specific records behind it.',
+        answer: 'Australia’s RCM is the visible end of a compliance process, not a separate approval issued to a Chinese factory. For a mains charger, buyers should connect the brand and model to an Australian or New Zealand Responsible Supplier, the applicable EESS registration and certificate, and the ACMA declaration and test records required for the product. EESS expressly identifies a mobile-phone charger as Level 3 “power supply or charger” equipment, making registration and a valid Certificate of Conformity central checks for that category. Ask who the responsible supplier is in Australia or New Zealand and whether the listed model matches the full model on the quote.',
         takeaways: [
           'EESS authorisation to use the RCM sits with the Registered Responsible Supplier; an overseas manufacturer cannot register itself as that EESS Responsible Supplier.',
           'EESS requires Level 2 and Level 3 equipment to be registered, and its official guidance gives the mobile-phone charger as a Level 3 “power supply or charger” example.',
@@ -9321,7 +9321,7 @@ export const knowledgeContent = {
         description: 'For U.S.-bound external power supplies, the Level VI mark, DOE certification record, basic-model scope, test data and importer responsibility need to describe the same product.',
         imageAlt: 'A person holding a white plug-in power adapter above a desk with several chargers, used as an editorial illustration for U.S. DOE Level VI evidence checks.',
         imageCaption: 'Editorial photograph of generic power adapters. The products are not presented as DOE-certified, Level VI-compliant, ZIMONAI client devices, supplier samples or test evidence.',
-        answer: 'The Level VI numeral identifies an energy-efficiency tier for a U.S.-regulated external power supply. The useful compliance trail links the product scope, applicable 10 CFR 430.32(w) limits, DOE test data, the correct CCMS basic model or design family, and the named manufacturer or importer. DOE’s public database republishes manufacturer-submitted information rather than granting product approval. For buyers, the decisive check is whether the quoted model, every output mode and the responsible U.S. importer match one current filing. ZIMONAI’s editorial view is that Level VI becomes meaningful procurement evidence only when those links are documented.',
+        answer: 'The Level VI numeral identifies an energy-efficiency tier for a U.S.-regulated external power supply. The useful compliance trail links the product scope, applicable 10 CFR 430.32(w) limits, DOE test data, the correct CCMS basic model or design family, and the named manufacturer or importer. DOE’s public database republishes manufacturer-submitted information rather than granting product approval. For buyers, the decisive check is whether the quoted model, every output mode and the responsible U.S. importer match one current filing. Match the label to the exact model and supporting records before relying on Level VI in a purchasing decision.',
         takeaways: [
           'DOE currently directs covered external power supplies to 10 CFR 430.32(w), which sets active-mode and no-load requirements and requires the applicable international efficiency mark.',
           'Certification is organized around a basic model or design family, so the retail model number and all relevant output voltages must be traceable to the filed scope rather than inferred from a shared enclosure.',
@@ -9438,7 +9438,7 @@ export const knowledgeContent = {
         description: 'Japan treats covered AC/DC adapters as specified electrical appliances. Buyers should connect the diamond PSE mark to the responsible business, certificate, inspection records and exact product type.',
         imageAlt: 'A compact plug-in AC adapter photographed on a dark surface, used as an editorial illustration for Japan PSE document checks.',
         imageCaption: 'Editorial photograph of a generic plug-in adapter. The visible product is not presented as PSE-marked, Japan-approved, a ZIMONAI client device, supplier sample or compliance evidence.',
-        answer: 'Japan classifies covered AC/DC power-supply units as Specified Electrical Appliances and Materials. Before the diamond PSE mark appears, the notifying supplier must meet technical requirements, complete registered-body assessment, conduct self-inspection and keep records. For imports, that role normally belongs to the Japanese importer; certain overseas direct sellers have used a domestic-representative route since 25 December 2025. Buyers should match the exact adapter and type to the responsible business, certificate, records and final label. ZIMONAI’s editorial view is that the mark becomes procurement evidence only when the chain resolves to one product and business.',
+        answer: 'Japan classifies covered AC/DC power-supply units as Specified Electrical Appliances and Materials. Before the diamond PSE mark appears, the notifying supplier must meet technical requirements, complete registered-body assessment, conduct self-inspection and keep records. For imports, that role normally belongs to the Japanese importer; certain overseas direct sellers have used a domestic-representative route since 25 December 2025. Buyers should match the exact adapter and type to the responsible business, certificate, records and final label. Check that the mark and records identify the same product and responsible business before relying on the PSE claim.',
         takeaways: [
           'METI lists AC/DC power-supply units as examples of the 116 Specified Electrical Appliances and Materials, which require registered-body conformity assessment in addition to self-inspection.',
           'For ordinary imports, the Japanese importer is the notifying supplier responsible for the statutory process; a Chinese factory’s test file does not by itself identify the business legally placing the adapter on Japan’s market.',
@@ -9673,7 +9673,7 @@ export const knowledgeContent = {
         description: 'Battery passports begin on 18 February 2027, but not for every rechargeable battery. Power-bank buyers first need the right battery category, then the separate QR-code file.',
         imageAlt: 'A smartphone connected by cable to a portable power bank, used as an editorial illustration for EU battery-passport checks.',
         imageCaption: 'Editorial photograph of a phone connected to a power bank. It is not a ZIMONAI product, supplier, client device, compliance file, battery passport or test record.',
-        answer: 'From 18 February 2027, the EU battery passport applies to EV and LMT batteries and industrial batteries above 2 kWh. A typical consumer power bank normally fits the portable-battery definition—sealed, 5 kg or less and not designed specifically for industrial use—so it is outside that passport scope. It still needs the all-battery QR code introduced on the same date, which links to a different information set. ZIMONAI’s editorial view: buyers should record the exact model, weight, watt-hours, intended use and category rationale before asking for a “passport”; otherwise a polished digital page may answer the wrong legal question.',
+        answer: 'From 18 February 2027, the EU battery passport applies to EV and LMT batteries and industrial batteries above 2 kWh. A typical consumer power bank normally fits the portable-battery definition—sealed, 5 kg or less and not designed specifically for industrial use—so it is outside that passport scope. It still needs the all-battery QR code introduced on the same date, which links to a different information set. Record the model, weight, watt-hours and intended use first. Buyers can then check why the supplier placed the battery in that category and ask for the right digital record, rather than assuming every QR code opens a passport.',
         takeaways: [
           'Article 77 limits the 18 February 2027 battery-passport duty to EV batteries, LMT batteries and industrial batteries with a capacity above 2 kWh.',
           'A normal consumer power bank usually falls within the portable-battery definition based on its physical characteristics and intended use; the exact product still needs to be classified rather than assumed from its marketing name.',
@@ -9788,7 +9788,7 @@ export const knowledgeContent = {
         description: 'The EU common-charger rules already cover listed wired-charging devices, including laptops. Charger-side ecodesign requirements follow in 2028, so buyers need two distinct evidence sets.',
         imageAlt: 'USB-C connector and cable beside an adapter on a marble surface, used as an editorial illustration for EU common-charger checks.',
         imageCaption: 'Editorial photograph of a USB-C cable and adapter. It is not a ZIMONAI supplier, client, charger test, factory, certification file or proof of EU conformity.',
-        answer: 'EU common-charger rules set USB-C, USB Power Delivery, separate-sale and consumer-information duties for listed wired-charging devices; laptops joined on 28 April 2026. This does not make “USB-C” a complete charger-compliance claim: device-side RED evidence, package contents and charging data remain separate from the external power supply’s safety, EMC, energy and future 2028 ecodesign file. Buyers should match exact device, charger and cable models to power ranges, USB PD, packaging symbols and the EU Declaration of Conformity. ZIMONAI’s editorial view is that the sourcing risk is collapsing device rules, charger rules and future requirements into one unsupported claim.',
+        answer: 'A supplier says its USB-C bundle meets EU rules. Ask which item each document covers: the device, the charger or the cable. The common-charger rules cover the USB-C port, USB Power Delivery, separate purchase options and consumer information for listed wired-charging devices, including laptops from 28 April 2026. Buyers should match model numbers, power ranges, USB PD and packaging symbols to the EU declaration and device-side RED file. Check the external supply’s safety, EMC and energy records separately, and distinguish current obligations from the 2028 ecodesign requirements.',
         takeaways: [
           'Since 28 April 2026, the current common-charger requirements cover laptops as well as the twelve portable-device categories already covered since 28 December 2024, where those products support wired charging.',
           'Covered devices use a USB Type-C receptacle; when wired charging exceeds 5 V, 3 A or 15 W, USB Power Delivery is required and an additional protocol must not block full USB PD functionality.',
@@ -9846,7 +9846,7 @@ export const knowledgeContent = {
         description: 'CCC can support a listed charger or power adapter for China. Buyers still need to match the certificate, model, manufacturer and factory—and check each export market separately.',
         imageAlt: 'White two-pin power adapter on a marble surface, used as an editorial illustration for China CCC certificate checks.',
         imageCaption: 'Editorial photograph of a power adapter. It is not a ZIMONAI supplier, client, factory, certificate, test sample or market-approval record.',
-        answer: 'A valid China Compulsory Certification (CCC) certificate can support the listed charger or power adapter for the Chinese market when its holder, manufacturer, production factory, model, ratings and current status match the product. It is not a universal export approval: CE, UKCA, UL or other destination-market requirements must be assessed separately. For overseas buyers, ZIMONAI’s editorial view is therefore two-part—CCC can be strong evidence about one defined China-market certification scope, while the quotation still needs an exact model relationship, current production consistency and a separate market-access file for every sales destination.',
+        answer: 'A valid China Compulsory Certification (CCC) certificate can support the listed charger or power adapter for the Chinese market when its holder, manufacturer, production factory, model, ratings and current status match the product. It is not a universal export approval: CE, UKCA, UL or other destination-market requirements must be assessed separately. For overseas buyers, check that the full model and current production version match the Chinese record. Keep a separate file for each destination so the scope of the CCC certificate is not confused with approval to sell elsewhere.',
         takeaways: [
           'CNCA’s August 2026 catalogue still lists power supplies under product codes 0807 and 0907, with electronic products and safety accessories governed by CNCA-C09-01:2023.',
           'The certificate check should cover the applicant, manufacturer, production factory, product name, complete model or series, certification basis, issuing body, dates and live status.',
@@ -10160,7 +10160,7 @@ export const knowledgeContent = {
         description: 'A declaration can support a named model, bill of materials and Candidate List reference date. It is not an ECHA approval and cannot cover an unidentified product or later material change.',
         imageAlt: 'Electronic components on a small circuit board, used as an editorial illustration for REACH and SVHC evidence checks.',
         imageCaption: 'Editorial photograph of electronic components. It is not a ZIMONAI supplier, client, charger, factory, audit sample, laboratory result or compliance record.',
-        answer: 'A supplier REACH/SVHC declaration can map a named charger to a bill-of-materials revision, Candidate List reference date and constituent-article assessment, including the 0.1% w/w threshold used for Article 33 information duties. Overseas buyers should connect that dated basis to the exact model, components and responsible EU actor, because a generic “REACH compliant” letter is not ECHA approval and does not cover later substitutions, SCIP duties or every other REACH rule. ZIMONAI’s editorial view is that the declaration works best as the entry point to a traceable material-evidence chain, not as the final compliance verdict.',
+        answer: 'A supplier REACH/SVHC declaration can map a named charger to a bill-of-materials revision, Candidate List reference date and constituent-article assessment, including the 0.1% w/w threshold used for Article 33 information duties. Overseas buyers should connect that dated basis to the exact model, components and responsible EU actor, because a generic “REACH compliant” letter is not ECHA approval and does not cover later substitutions, SCIP duties or every other REACH rule. Trace the declaration to the parts used in the current build. If a material changed, ask which supplier record supports the new version before relying on the old declaration.',
         takeaways: [
           'Check the declaration’s product identity, legal issuer, bill-of-materials revision and Candidate List reference date before reading its conclusion.',
           'For a complex charger, the 0.1% w/w threshold applies to each constituent object that remains an article—not only to the finished charger’s total mass.',
@@ -10217,7 +10217,7 @@ export const knowledgeContent = {
         description: 'A valid certificate supports the named organisation’s quality management system within stated sites and scope. It does not certify the charger or prove who made the quoted model.',
         imageAlt: 'A clipboard and lined checklist on an orange background, used as an editorial illustration for ISO 9001 factory-evidence checks.',
         imageCaption: 'Editorial photograph of a checklist. It is not a ZimonAI supplier, client, factory, audit, ISO certificate or production record.',
-        answer: 'An ISO 9001 certificate describes the quality management system of the named organisation within its listed sites, activities and validity period, rather than certifying the charger itself. Overseas buyers should verify the issuer and current record, then link the legal entity, Unified Social Credit Code, operating address and scope to the quoted model and recent production records; the certificate does not establish factory ownership or where this order will be made. ZIMONAI’s editorial view is that its value lies in showing a management system operating around the product being purchased; the logo alone says little about the next shipment.',
+        answer: 'An ISO 9001 certificate describes the quality management system of the named organisation within its listed sites, activities and validity period, rather than certifying the charger itself. Overseas buyers should verify the issuer and current record, then link the legal entity, Unified Social Credit Code, operating address and scope to the quoted model and recent production records; the certificate does not establish factory ownership or where this order will be made. Ask for production records that tie the quoted model to the certified site. The certificate describes the management system; it cannot identify who made a particular shipment.',
         takeaways: [
           'Identify the certification body and verify the certificate’s current status; ISO itself develops the standard but does not issue ISO 9001 certificates.',
           'Match the organisation name, Unified Social Credit Code, registered address, covered operating address and manufacturing scope—not only the ISO logo or company name.',
@@ -10274,7 +10274,7 @@ export const knowledgeContent = {
         description: 'A test report can support specific samples and materials. It does not replace the exact product’s technical documentation, EU declaration or production controls.',
         imageAlt: 'Macro view of components and soldered parts on a circuit board, used as an editorial illustration for RoHS evidence checks.',
         imageCaption: 'Editorial photograph of a circuit board. It is not a ZimonAI supplier, client, factory, charger, test sample or compliance record.',
-        answer: 'A RoHS test report records the named samples, methods and results against substance limits applied at homogeneous-material level. Overseas buyers should map those samples to the quoted charger’s current bill of materials and separately check exemptions, technical documentation, the EU Declaration of Conformity and change controls; untested materials and later substitutions do not inherit a pass. ZIMONAI’s editorial view is that a laboratory report becomes useful evidence only inside a model-specific, change-controlled file; on its own, it is a dated snapshot rather than proof of electrical safety, REACH compliance or shipment quality.',
+        answer: 'A RoHS test report records the named samples, methods and results against substance limits applied at homogeneous-material level. Overseas buyers should map those samples to the quoted charger’s current bill of materials and separately check exemptions, technical documentation, the EU Declaration of Conformity and change controls; untested materials and later substitutions do not inherit a pass. Ask what changed between the tested sample and the current production run. A dated RoHS report can support a materials review, but it does not establish electrical safety, REACH compliance or the quality of this shipment.',
         takeaways: [
           'Read the report at sample level: product or material identity, model, component, colour, test method, substances, result and reporting limit must all be visible.',
           'Connect the tested samples to the quoted charger’s current bill of materials and every relevant homogeneous material; do not extend one passing result to untested variants.',
@@ -10331,7 +10331,7 @@ export const knowledgeContent = {
         description: 'Safety Gate records notified dangerous products and corrective measures. A search with no match is not a safety approval for the charger, supplier or shipment.',
         imageAlt: 'Power adapters and a USB-C cable on a marble surface, used as an editorial illustration for EU Safety Gate checks.',
         imageCaption: 'Editorial photograph of adapters and a cable. It is not ZimonAI supplier, client, inspection, recall or product-safety evidence.',
-        answer: 'EU Safety Gate publishes market-surveillance alerts about dangerous products and corrective measures, so a matching record is specific post-market risk evidence rather than pre-sale approval. Overseas buyers should compare the exact model, codes, images, batch details, stated risk and action with the quoted charger; an empty search means only that no public match appeared under the identifiers, filters and date used. ZIMONAI’s editorial view is that the database is asymmetric: a credible match warrants investigation, while no match offers little reassurance and does not replace model, supplier or shipment evidence.',
+        answer: 'EU Safety Gate publishes market-surveillance alerts about dangerous products and corrective measures, so a matching record is specific post-market risk evidence rather than pre-sale approval. Overseas buyers should compare the exact model, codes, images, batch details, stated risk and action with the quoted charger; an empty search means only that no public match appeared under the identifiers, filters and date used. Flag any plausible match for review before release. If no alert appears, check the model, supplier and shipment records anyway: an empty search is not a safety assessment.',
         takeaways: [
           'Treat a Safety Gate match as official post-market risk evidence that requires immediate model and batch comparison—not as a verdict on every product from the supplier.',
           'Search more than one identifier and compare the alert reference, product description, brand, model or type, images, risk and corrective measure with the quoted charger.',
@@ -10387,7 +10387,7 @@ export const knowledgeContent = {
         description: 'A CB certificate can support national certification, but buyers still need to verify the exact charger record, issuing body, model scope and destination-country requirements.',
         imageAlt: 'White power adapter against a yellow background, used as an editorial illustration for IECEE CB certificate checks.',
         imageCaption: 'Editorial photograph of a power adapter. It is not ZimonAI supplier, client, laboratory, certificate or market-approval evidence.',
-        answer: 'An IECEE CB Test Certificate records a sample-based assessment of the stated product and standard and can support an NCB in granting national recognition. Overseas buyers should match the certificate status, exact model, ratings, manufacturer or brand relationship, standard edition, national differences and issuing NCB; the scheme has no ongoing factory surveillance and provides no automatic approval in every market. ZIMONAI’s editorial view is to use the CB record as portable technical evidence that can shorten the next national approval step, not as a passport for every country or proof that the shipment matches the assessed sample.',
+        answer: 'Start with the full model on the quotation, including its suffix. Do the model and electrical ratings match the IECEE CB Test Certificate? The certificate records how selected samples were assessed against a specified standard. Buyers can use it to support a national application, but should verify the issuing NCB, current status, standard edition and the link between the manufacturer and brand. Ask the destination country’s certification body which national differences still apply. CB does not include ongoing factory surveillance or establish that this shipment matches the sample.',
         takeaways: [
           'Search the certificate reference in the official IECEE database; do not rely on the supplier’s PDF or logo alone.',
           'Match the model or type reference, ratings, brand, manufacturer, standard edition and any national differences to the quoted charger.',
@@ -10443,7 +10443,7 @@ export const knowledgeContent = {
         description: 'USB PD wording describes a claimed technology. Certification requires an exact product record, completed USB-IF testing and a defensible model relationship.',
         imageAlt: 'USB-C cable beside power adapters, used as an editorial illustration for USB-IF charger-record checks.',
         imageCaption: 'Editorial photograph of adapters and a USB-C cable. It is not ZimonAI supplier, client, test-lab or certification evidence.',
-        answer: 'A USB-IF certification claim should lead to an exact Integrators List record whose company, model, Test ID, product category and certification date match the quoted charger. Overseas buyers should distinguish that product-level record from terms such as “USB PD,” “USB-C” and “GaN,” then document any OEM or similar model relationship; those labels, a chip claim or a shared enclosure do not establish certification, safety or market access. ZIMONAI’s editorial view is that the central risk is identity drift, where one certified variant is used to support a different wattage, port layout or model.',
+        answer: 'A USB-IF certification claim should lead to an exact Integrators List record whose company, model, Test ID, product category and certification date match the quoted charger. Overseas buyers should distinguish that product-level record from terms such as “USB PD,” “USB-C” and “GaN,” then document any OEM or similar model relationship; those labels, a chip claim or a shared enclosure do not establish certification, safety or market access. Check the wattage, port layout and exact model against the listing. If one of them differs, ask for the record for that variant before approving the claim.',
         takeaways: [
           'Ask whether the supplier is making a specification claim or a USB-IF certification claim; they require different evidence.',
           'Search the exact product and company in USB-IF Product Search, then preserve the TID, model, category and certification date.',
@@ -10499,7 +10499,7 @@ export const knowledgeContent = {
         description: 'An EU economic-operator address helps trace the product. It does not, by itself, connect a Chinese seller, the exact model and the required compliance documents.',
         imageAlt: 'Chargers arranged on a table, used as an editorial illustration for EU product traceability.',
         imageCaption: 'Editorial photograph of chargers on a table. It is not a ZimonAI supplier, client, inspection or compliance record.',
-        answer: 'An EU economic-operator name and address identify a traceable contact in a product’s EU market route, but their meaning depends on whether the party is the manufacturer, importer or authorised representative. Overseas buyers should preserve the contact, identify the Chinese manufacturer, document the relationships among seller and operators, and match the compliance documents to the model, ratings, plug and brand; an address alone does not establish CE conformity or shipment consistency. ZIMONAI’s editorial view is that the contact is most useful as a document-retrieval and accountability anchor, not as a badge of product approval.',
+        answer: 'An EU economic-operator name and address identify a traceable contact in a product’s EU market route, but their meaning depends on whether the party is the manufacturer, importer or authorised representative. Overseas buyers should preserve the contact, identify the Chinese manufacturer, document the relationships among seller and operators, and match the compliance documents to the model, ratings, plug and brand; an address alone does not establish CE conformity or shipment consistency. Use the contact to find out who can supply the documents for this model and who is accountable. The address itself does not show EU approval.',
         takeaways: [
           'Record the EU contact exactly as it appears on the product, packaging or accompanying document, then identify its legal role.',
           'Ask separately for the manufacturer, the EU importer or authorised representative, and the documents for the exact quoted model.',
@@ -10552,7 +10552,7 @@ export const knowledgeContent = {
         description: 'How to connect a supplier’s English trading name to its Chinese legal name, Unified Social Credit Code, contract and bank beneficiary before payment.',
         imageAlt: 'Close-up of a contract and pen used as an editorial illustration for supplier identity checks.',
         imageCaption: 'A contract name is useful only when it can be tied to the registered entity and the intended payee.',
-        answer: 'A Chinese legal name and 18-character Unified Social Credit Code identify a mainland-registered entity independently of the English trading name used by a supplier. Buyers should find that entity in the National Enterprise Credit Information Publicity System, then compare the registry identity with the contract, invoice, bank beneficiary, business licence and certification holder; any mismatch needs written support before payment. ZIMONAI’s editorial view: this cross-check shows which entity receives money and owes the obligation, while registration alone does not establish factory ownership, capacity, solvency or future performance.',
+        answer: 'A Chinese legal name and 18-character Unified Social Credit Code identify a mainland-registered entity independently of the English trading name used by a supplier. Buyers should find that entity in the National Enterprise Credit Information Publicity System, then compare the registry identity with the contract, invoice, bank beneficiary, business licence and certification holder; any mismatch needs written support before payment. If the names differ, request a written explanation of who is paid and who owes the contractual obligations. Registration alone cannot establish factory ownership, capacity, solvency or future performance.',
         takeaways: [
           'Preserve the Chinese legal name exactly as shown on the business licence.',
           'Use the 18-character Unified Social Credit Code to reduce same-name and translation errors.',
@@ -10606,7 +10606,7 @@ export const knowledgeContent = {
         description: 'FCC certification and Supplier’s Declaration of Conformity are different routes. Learn when an FCC ID search is useful and what a grant cannot prove.',
         imageAlt: 'Macro photograph of an electronic circuit board used as an editorial illustration for FCC equipment authorization.',
         imageCaption: 'The product’s radio-frequency function determines the authorization question; a logo alone does not.',
-        answer: 'FCC compliance begins with the charger’s functions and authorization route: Certification creates a searchable grant and FCC ID, while Supplier’s Declaration of Conformity follows a different evidence path. Overseas buyers should identify the applicable procedure before searching, then compare any FCC ID with the grantee, equipment class, function, model evidence and public exhibits; even a valid grant does not establish electrical safety, factory identity or shipment conformity. ZIMONAI’s editorial view is that product architecture must come before database results, or the same search can create both false alarms and false confidence.',
+        answer: 'FCC compliance begins with the charger’s functions and authorization route: Certification creates a searchable grant and FCC ID, while Supplier’s Declaration of Conformity follows a different evidence path. Overseas buyers should identify the applicable procedure before searching, then compare any FCC ID with the grantee, equipment class, function, model evidence and public exhibits; even a valid grant does not establish electrical safety, factory identity or shipment conformity. Identify the product’s radio functions before searching. Otherwise a missing FCC ID can raise a false alarm, while a match for a different device may offer false reassurance.',
         takeaways: [
           'Do not turn “no FCC ID found” into a failure until the applicable procedure is identified.',
           'For a submitted FCC ID, search the FCC system and compare grantee, product code, model evidence and operating description.',
@@ -10660,7 +10660,7 @@ export const knowledgeContent = {
         description: 'How buyers can use UL Product iQ to test a supplier’s UL claim without mistaking a real file for blanket coverage.',
         imageAlt: 'Hand holding a multi-port power adapter used as an editorial illustration for UL file verification.',
         imageCaption: 'One housing can contain several electrical variants; certification scope must be checked against the quoted model.',
-        answer: 'A UL file number or unique identifier gives buyers an independent search key in UL Product iQ for the certification holder, product category, model or series, electrical ratings and mark or geography. Overseas buyers should connect the exact offered variant to that record and document any relationship among the seller, brand owner, factory and file holder, because a real file does not establish factory ownership, capacity or conformity of every shipment. ZIMONAI’s editorial view is that the decisive question is not whether the UL file exists, but whether this supplier and this electrical configuration sit within its documented scope.',
+        answer: 'A UL file number or unique identifier gives buyers an independent search key in UL Product iQ for the certification holder, product category, model or series, electrical ratings and mark or geography. Overseas buyers should connect the exact offered variant to that record and document any relationship among the seller, brand owner, factory and file holder, because a real file does not establish factory ownership, capacity or conformity of every shipment. If the file is genuine but the full model or electrical ratings differ, ask the supplier to identify the entry that actually covers the product on your quotation.',
         takeaways: [
           'Search the official UL database, not only a certificate PDF supplied by the seller.',
           'Compare the exact model, electrical rating and product category—not just the company name.',
@@ -10714,7 +10714,7 @@ export const knowledgeContent = {
         description: 'What to request when a power-adapter supplier says a product is CE certified: declaration, exact model, applicable rules and supporting technical evidence.',
         imageAlt: 'White European two-pin power adapter on a blue surface used as an editorial illustration for CE document checks.',
         imageCaption: 'The CE mark starts a document review; it does not identify a central authority that approved the product.',
-        answer: 'CE marking is the manufacturer’s declaration that it identified applicable EU rules, completed conformity assessment, prepared technical documentation and signed an EU Declaration of Conformity; no central EU authority issues a universal certificate. Overseas buyers should match the manufacturer, model and ratings to that declaration, its legislation, standards, date and signatory, then check supporting reports and any notified-body role against the route; a logo or voluntary certificate is not a substitute. ZIMONAI’s editorial view is to judge each document by its legal role and product link, not by how official its title or artwork appears.',
+        answer: 'CE marking is the manufacturer’s declaration that it identified applicable EU rules, completed conformity assessment, prepared technical documentation and signed an EU Declaration of Conformity; no central EU authority issues a universal certificate. Overseas buyers should match the manufacturer, model and ratings to that declaration, its legislation, standards, date and signatory, then check supporting reports and any notified-body role against the route; a logo or voluntary certificate is not a substitute. Ask who signed the declaration and which model it names. A test report with an official-looking title serves a different purpose.',
         takeaways: [
           'Ask for the EU Declaration of Conformity for the exact model and manufacturer.',
           'Check listed legislation, standards, date, signatory and product identification.',
@@ -10769,7 +10769,7 @@ export const knowledgeContent = {
         description: 'The key fields in a UN 38.3 lithium battery test summary and how to connect them to the exact power-bank model before shipment.',
         imageAlt: 'White power bank and cables used as an editorial illustration for UN 38.3 transport-document checks.',
         imageCaption: 'Transport evidence must follow the battery type and model inside the commercial product.',
-        answer: 'A UN 38.3 test summary records transport testing for a lithium cell or battery type, identifying the parties, report, battery description, ratings, models, results and signatory. Overseas buyers should match those fields to the power bank’s internal battery, bill of materials, label and shipment file; the summary must be available but need not accompany every carton, and a pass does not establish capacity, cycle life, electrical safety or shipment quality. ZIMONAI’s editorial view is that battery identity matters more than the PDF’s appearance, because a genuine summary for another configuration does not resolve the product being shipped.',
+        answer: 'A UN 38.3 test summary identifies the lithium cell or battery type tested for transport. Overseas buyers should compare the model number and watt-hour rating with the battery specified for the order, not just the power bank’s retail name. If the supplier changed the battery, ask which summary covers this shipment. A passing result does not verify advertised capacity, cycle life, electrical safety or the quality of the units shipped.',
         takeaways: [
           'A test summary is not the same as a generic “UN 38.3 certificate” image.',
           'Model number and watt-hour rating are essential for connecting the summary to the power bank.',
@@ -10779,7 +10779,7 @@ export const knowledgeContent = {
           {
             title: 'What the official summary is expected to contain',
             paragraphs: [
-              'Subsection 38.3.5 lists the information that must be provided in the test summary. It includes the cell, battery or product manufacturer; contact information; test laboratory; unique report number; report date; battery description; tests and results; the manual revision used; and a validating signature.',
+              'Under section 38.3.5 of the UN Manual of Tests and Criteria (Rev. 8), check the manufacturer and laboratory contact details, unique report number, date, battery description, tests and results. Check the edition and amendments used, the name and title of the responsible person and, where relevant, the references for assembled batteries.',
               'The description must include battery type, mass, watt-hour rating or lithium content, physical description and model numbers. These are the fields that let a buyer test whether the document belongs to the product being purchased.'
             ]
           },
@@ -10795,14 +10795,14 @@ export const knowledgeContent = {
               'Unique report number and report date',
               'Battery type, mass and watt-hour rating',
               'Physical description and model numbers',
-              'Tests performed, results, manual revision and signature'
+              'Tests, results, manual edition and amendments, name and title of the responsible person'
             ]
           },
           {
             title: 'Availability does not mean it travels with every carton',
             paragraphs: [
-              'UN guidance explains that the summary is to be made available; it is not intended or required to accompany every shipment. A buyer, freight forwarder or other party with a legitimate need can request it.',
-              'Keep the summary with the product specification and shipping file. If the supplier cannot connect it to the actual battery, the document gap should be resolved before relying on it for logistics planning.'
+              'For air freight, IATA’s 2026 guidance explains that manufacturers and subsequent distributors must make the test summary available. A link to the document, for example, can serve that purpose. This does not mean packing a paper copy in every carton.',
+              'Keep the summary with the order specifications and transport documents. If the battery model is unclear, ask the supplier to identify it in writing. Confirm any additional documentation requirements with the carrier for that route.'
             ]
           }
         ],
@@ -10824,7 +10824,7 @@ export const knowledgeContent = {
         description: 'Match Anatel homologation evidence to the exact phone-charger model, ratings and factory. Ato 5155 defines the scope; the mark alone does not prove shipment identity.',
         imageAlt: 'White USB phone charger and cable photographed on a grey surface, used as a generic editorial illustration.',
         imageCaption: 'Generic charger photograph for illustration only; it is not shown as Anatel-homologated or as evidence of Brazilian market approval.',
-        answer: 'Anatel Ato No. 5155 has applied mandatorily since 14 October 2024 to defined portable AC/DC phone chargers, inductive chargers and dedicated USB power-only interfaces; ports built into a television or computer fall outside this rule. Buyers need to match the homologation number and certificate to the offered model, ratings, manufacturer and documented family coverage: a similar case or genuine certificate for another variant does not identify the quoted unit. This affects Brazil launch plans and OEM change control; ZIMONAI’s editorial view is that the product-identity chain matters more than a mark or document title.',
+        answer: 'Anatel Ato No. 5155 has applied mandatorily since 14 October 2024 to defined portable AC/DC phone chargers, inductive chargers and dedicated USB power-only interfaces; ports built into a television or computer fall outside this rule. Buyers need to match the homologation number and certificate to the offered model, ratings, manufacturer and documented family coverage: a similar case or genuine certificate for another variant does not identify the quoted unit. This affects Brazil launch plans and OEM change control. Match the complete model number across the record, label and order before relying on the Anatel mark.',
         takeaways: [
           'Ato 5155 covers defined phone-charger types, including portable mains and vehicle chargers, inductive chargers and dedicated USB power-only interfaces.',
           'Compare the homologation record and certificate with the exact commercial model, electrical ratings, manufacturer and production configuration.',
@@ -10962,7 +10962,7 @@ export const knowledgeContent = {
       published: '發布日期',
       updated: '更新日期',
       readTime: '閱讀時間',
-      quickAnswer: '懶人包',
+      quickAnswer: '查核重點',
       buyerChecklist: '買家核對清單',
       limits: '這些證據不能證明什麼',
       sources: '資料來源與查核依據',
@@ -11030,7 +11030,7 @@ export const knowledgeContent = {
         "description": "C7 接頭搭配 C8 電源入口。同一種設備端接頭可配不同插頭，採購要把市場版本、整組料號與認證文件對在一起。",
         "imageAlt": "手持四種電源線接頭，後方是兩孔的八字形 C7，右側是三孔的 C5。",
         "imageCaption": "Hayden Schiff 於 2025 年 9 月 14 日拍攝的 IEC 60320 接頭。後方八字形接頭為 C7。照片來自 Wikimedia Commons，採 CC BY 4.0 授權，經等比例縮小、壓縮與版面裁切，僅供辨識外型。",
-        "answer": "可拆式交流電源線上的 C7，指插進電源適配器的接頭。SCHURTER 的型錄列出能搭配 C8 電源入口的 C7 線組，插頭卻有歐規與美規等不同版本 [[source:3]][[source:4]][[source:5]]。採購若把兩地訂單都寫成「附 C7 電源線」，工廠仍無法從這一欄辨認該裝哪個版本。ZIMONAI 的編輯判讀是，把線組列成獨立料號，並跟市場、兩端照片和佐證文件綁在同一筆訂單上，換料和驗收才有相同的比對依據。",
+        "answer": "可拆式交流電源線上的 C7，指插進電源適配器的接頭。SCHURTER 的型錄列出能搭配 C8 電源入口的 C7 線組，插頭卻有歐規與美規等不同版本 [[source:3]][[source:4]][[source:5]]。採購若把兩地訂單都寫成「附 C7 電源線」，工廠仍無法從這一欄辨認該裝哪個版本。請在訂單上為各市場的線組分列料號，附上兩端照片和規格文件。工廠換料時、倉庫驗收時，才能用同一份資料確認插頭和接頭都選對了。",
         "takeaways": [
           "C7 是設備端接頭，對應的設備電源入口是 C8。",
           "同樣標 C7 的電源線，插牆的一端可能不同。",
@@ -11076,7 +11076,7 @@ export const knowledgeContent = {
         "description": "同一系列有兩個 MTBF 時數，差異來自什麼？從明緯規格看懂預估條件、實測紀錄與退貨資料各自的用途。",
         "imageAlt": "白色 LG 桌上型電源適配器，外殼有銘牌，一旁是連接線與直角直流插頭。",
         "imageCaption": "Dinkun Chen 於 2022 年 8 月拍攝的 LG PA-1650-43 適配器與直流插頭。編輯用照片來自 Wikimedia Commons，依 CC BY-SA 4.0 授權等比縮放、壓縮及裁切。照片中的型號與內文明緯規格範例不同。",
-        "answer": "MTBF 是平均故障間隔。電源適配器規格表常用這個指標，表達特定條件下的可靠度預估。明緯 GST60A 的規格表列了兩個時數，各有不同的估算方法 [[source:1]]。單一適配器能用多久，得另外看符合實際使用條件的壽命資料。海外買家比價時，方法和使用條件要對齊，時數才有比較意義。ZIMONAI 的判讀是，預估值適合用來比較設計，採購量產產品則需要對應到報價版本的試驗或使用紀錄。",
+        "answer": "MTBF 是平均故障間隔。電源適配器規格表常用這個指標，表達特定條件下的可靠度預估。明緯 GST60A 的規格表列了兩個時數，各有不同的估算方法 [[source:1]]。單一適配器能用多久，得另外看符合實際使用條件的壽命資料。海外買家比價時，方法和使用條件要對齊，時數才有比較意義。預估值適合拿來比較設計。要判斷這批產品是否符合可靠度要求，請先看試驗或實際使用紀錄，確認受測硬體就是報價單上的版本。",
         "takeaways": [
           "同一系列也可能有兩種 MTBF。時數要和估算方法一起看。",
           "可靠度預估、試驗結果與保固，各有不同用途。",
@@ -11171,7 +11171,7 @@ export const knowledgeContent = {
   "description": "輸入調整率、負載調整率與電壓容差各有用途。以明緯電源適配器規格為例，說明買家比較百分比前，如何確認包含範圍、負載條件與量測位置。",
   "imageAlt": "暖黃色背景前的白色插牆式電源適配器。",
   "imageCaption": "Fortal Fototeca 於 2022 年拍攝的真實照片，經 Pexels 提供，依 Pexels License 使用。圖片為電源適配器類別示意，並非 GST25A 型號、電壓測試或 ZIMONAI 委託案。僅按比例縮放、壓縮及配合版面裁切。",
-  "answer": "輸入調整率與負載調整率，分別描述電源在輸入電壓或負載改變時，輸出電壓的變動程度 [[source:2]]。明緯 GST25A 的規格把這兩項影響與初始設定容差納入電壓容差，但適用範圍仍受文件條件限制 [[source:1]]。海外買家看懂這層關係，才能避免重複計入容差，也較容易比較不同報價。ZIMONAI 的編輯判讀是，採購要求應落在明確量測位置的電壓範圍，並用符合使用條件的紀錄支持，而不是只挑百分比較小的數字。",
+  "answer": "輸入調整率與負載調整率，分別描述電源在輸入電壓或負載改變時，輸出電壓的變動程度 [[source:2]]。明緯 GST25A 的規格把這兩項影響與初始設定容差納入電壓容差，但適用範圍仍受文件條件限制 [[source:1]]。海外買家看懂這層關係，才能避免重複計入容差，也較容易比較不同報價。把量測位置和該處可接受的電壓範圍寫進採購規格，再請廠商提供相同使用條件下的實測值。量測位置不同，百分比較小也未必比較適合你的設備。",
   "takeaways": [
     "輸入調整率看輸入電壓變化；負載調整率看負載變化，各自的固定條件也要保留。",
     "總容差可能已包含個別影響，相加之前先讀規格註解。",
@@ -11273,7 +11273,7 @@ export const knowledgeContent = {
   "description": "保持時間要連同輸入電壓、負載與輸出界線一起讀。以原廠 10 毫秒規格為例，釐清電源規格與整機短暫斷電表現的差別。",
   "imageAlt": "白色插牆式電源適配器，背景為暖黃色。",
   "imageCaption": "Fortal Fototeca 於 2022 年拍攝的真實電源適配器照片，來源為 Pexels，依 Pexels 授權使用。僅作產品類別示意，並非 VER24、斷電測試紀錄或 ZIMONAI 專案。已等比例縮放、壓縮並依版面裁切。",
-  "answer": "保持時間描述電源失去輸入後，輸出還能維持多久。XP Power 的 VER24 規格列出滿載、100 VAC 下至少 10 毫秒 [[source:1]]；這個條件下的電源規格，與整機遇到短暫斷電時能否持續運作，仍是不同層次的證據。海外買家比較報價時，保留輸入、負載與判定界線，才能讓後續測試對應實際用途。ZIMONAI 的編輯判讀是，採購要求應把中斷時間、輸出界線與設備行為連在一起，讓毫秒數成為可驗收的條件，而非籠統的持續供電承諾。",
+  "answer": "保持時間描述電源失去輸入後，輸出還能維持多久。XP Power 的 VER24 規格列出滿載、100 VAC 下至少 10 毫秒 [[source:1]]；這個條件下的電源規格，與整機遇到短暫斷電時能否持續運作，仍是不同層次的證據。海外買家比較報價時，保留輸入、負載與判定界線，才能讓後續測試對應實際用途。先說清楚電源短暫中斷時，設備要維持哪些功能。把中斷多久、輸出可降到什麼程度和設備應有的反應一起寫進驗收條件，才知道規格表上的毫秒數是否夠用。",
   "takeaways": [
     "保持時間應連同最小值或典型值欄位、輸入電壓與負載閱讀。",
     "電源輸出維持規格，與整機持續運作，需要分別確認。",
@@ -11375,7 +11375,7 @@ export const knowledgeContent = {
   "description": "電源適配器規格書中的湧入電流，應連同輸入電壓、溫度及冷啟動條件閱讀。釐清重新上電情境，讓採購比較有共同依據。",
   "imageAlt": "黃色背景上的白色插牆式電源適配器，金屬插腳清楚可見。",
   "imageCaption": "產品類別示意照片，由 Fortal Fototeca 拍攝，來源為 Pexels。圖中並非本文舉例的 VER24，也不是電流量測或 ZIMONAI 查核現場；沿用既有尺寸調整與壓縮，僅配合版面裁切。",
-  "answer": "湧入電流規格描述電源適配器接通電源時的短暫輸入電流需求，與正常運作電流不同 [[source:2]]。原廠標示的冷啟動數值有其適用條件，例如 XP Power 的 VER24 規格表就同時註明電壓與溫度 [[source:1]]。海外買家在比較型號或規劃設備重新上電時，需要保留這些條件，才能判斷資料是否回答實際需求。ZIMONAI 的判讀是，先約定必須涵蓋的啟動情境，再比較峰值與佐證紀錄，比單看安培數更有採購意義。",
+  "answer": "湧入電流規格描述電源適配器接通電源時的短暫輸入電流需求，與正常運作電流不同 [[source:2]]。原廠標示的冷啟動數值有其適用條件，例如 XP Power 的 VER24 規格表就同時註明電壓與溫度 [[source:1]]。海外買家在比較型號或規劃設備重新上電時，需要保留這些條件，才能判斷資料是否回答實際需求。採購前先約定要模擬哪一種啟動情境。請供應商提供該型號在相同條件下的測試紀錄，再拿峰值電流比較，才知道兩份報價能不能放在一起評估。",
   "takeaways": [
     "啟動瞬間的峰值、正常輸入電流與輸出電流，應分開閱讀。",
     "數字旁的電壓、溫度及冷啟動註記，是規格的一部分。",
@@ -11476,7 +11476,7 @@ export const knowledgeContent = {
   "description": "從一張原廠降額曲線，理解電源適配器在不同環境溫度下的輸出限制，以及輸入電壓、擺放方式和散熱條件如何影響採購規格。",
   "imageAlt": "黃色背景上的白色插牆式電源適配器，金屬插腳清楚可見。",
   "imageCaption": "產品類別示意照片，由 Fortal Fototeca 拍攝，來源為 Pexels。照片並非本文舉例的 GST120A，也不是溫度測試、供應商查核現場或 ZIMONAI 設施；僅進行尺寸調整、壓縮及版面裁切。",
-  "answer": "降額曲線說明電源適配器的可用功率如何隨使用條件改變。規格書列出的工作溫度範圍，需要連同輸入電壓與散熱條件閱讀，最高溫度並不代表全程都能維持額定功率 [[source:1]][[source:2]]。海外買家把實際安裝環境與所需的連續輸出寫清楚，才有依據判斷報價中的瓦數是否適用。ZIMONAI 的判讀是，先確認產品必須在哪個工作點交付多少功率，再比對型號及佐證文件，能讓選型與替代料審查更有依據。",
+  "answer": "降額曲線說明電源適配器的可用功率如何隨使用條件改變。規格書列出的工作溫度範圍，需要連同輸入電壓與散熱條件閱讀，最高溫度並不代表全程都能維持額定功率 [[source:1]][[source:2]]。海外買家把實際安裝環境與所需的連續輸出寫清楚，才有依據判斷報價中的瓦數是否適用。先寫下設備實際使用時的溫度和所需功率。若供應商提議換料，請對照兩個型號在相同條件下的降額曲線與測試紀錄，再決定能否替換。",
   "takeaways": [
     "降額曲線要連同溫度、輸入電壓及散熱條件閱讀。",
     "環境溫度、外殼溫度與保護動作，各自回答不同問題。",
@@ -11579,7 +11579,7 @@ export const knowledgeContent = {
   "description": "充電器漣波報告的數字受量測定義、頻寬、探棒接法與測試位置影響。買家比較樣品前，如何對齊輸出模式、負載及允收條件？",
   "imageAlt": "數位示波器螢幕顯示訊號波形與頻譜，右側有控制旋鈕，下方可見輸入接頭。",
   "imageCaption": "儀器示意照片：Wilson Monse 於 2023 年 4 月 28 日拍攝的 Modern Digital Oscilloscope。螢幕中的訊號與頻譜並非充電器漣波測試。僅縮放、壓縮及版面裁切，圖片維持 CC BY-SA 4.0 授權；非 ZIMONAI 設施或查核紀錄。",
-  "answer": "輸出漣波報告用來描述電源在特定條件下，輸出電壓出現的細微變動。探棒接法、量測頻寬及測試位置都會影響讀值，因此報告的數字必須連同方法一起解讀 [[source:1]][[source:2]]。海外買家比較充電器樣品時，先對齊量測定義與運作條件，才有依據判斷較低讀值的意義。ZIMONAI 認為，採購前先約定測試方法，並讓波形對應型號、輸出模式及允收條件，比單獨追求一個更小的毫伏數字，更能減少驗收時的爭議。",
+  "answer": "輸出漣波報告用來描述電源在特定條件下，輸出電壓出現的細微變動。探棒接法、量測頻寬及測試位置都會影響讀值，因此報告的數字必須連同方法一起解讀 [[source:1]][[source:2]]。海外買家比較充電器樣品時，先對齊量測定義與運作條件，才有依據判斷較低讀值的意義。採購前先談妥量測方法和允收值，再請廠商把型號與輸出模式標在波形圖上。日後若對驗收結果有疑問，雙方才有辦法按同一條件重測。",
   "takeaways": [
     "峰對峰值與有效值是不同量測，僅有毫伏數字不足以比較。",
     "頻寬、濾波、探棒接法與測試位置，都是報告的一部分。",
@@ -11686,7 +11686,7 @@ export const knowledgeContent = {
     "checklist": "買家核對清單",
     "limits": "範圍與證據限制"
   },
-  "answer": "充電器耐壓測試紀錄，用來記載絕緣在指定電氣條件下承受測試的結果 [[source:1]]。通過判定對應的是受測配置與程序，完整產品安全及整批出貨涵蓋範圍仍需要其他證據。海外買家掌握測試條件，才有依據比對訂單要求。ZIMONAI 的判讀是，採購上有用的紀錄，應讓測試方法、允收條件與受測產品彼此對得起來；單看一個很高的電壓數字，容易忽略真正決定結果意義的條件。",
+  "answer": "充電器耐壓測試紀錄，用來記載絕緣在指定電氣條件下承受測試的結果 [[source:1]]。通過判定對應的是受測配置與程序，完整產品安全及整批出貨涵蓋範圍仍需要其他證據。海外買家掌握測試條件，才有依據比對訂單要求。先看測試紀錄能否辨認受測產品，再對照測試方法與允收條件。即使報告寫著很高的測試電壓，採購人員仍要知道是哪一批產品、按哪個標準判定合格。",
   "takeaways": [
     "先辨識測試項目，再解讀通過判定或電流數值。",
     "交流、直流、測試位置、時間與門檻應一起核對。",
@@ -11788,7 +11788,7 @@ export const knowledgeContent = {
   "description": "供應商說外殼使用 V-0 材料時，從塑膠牌號、顏色與最小厚度讀懂 UL 黃卡，再把材料紀錄接到實際交付的外殼。",
   "imageAlt": "白色電源適配器放在黃色背景前，可見塑膠外殼及兩支圓形插腳。",
   "imageCaption": "外殼示意照片：Fortal Fototeca／Pexels，拍攝於 2022 年 11 月 17 日。沿用依 Pexels 授權儲存的真實照片，僅經等比例縮放與版面裁切；圖中產品的塑膠牌號及燃燒等級未經查證，也不是 ZIMONAI 測試或專案影像。",
-  "answer": "UL 材料黃卡記載塑膠材料經評估的性能，燃燒分類須連同厚度與顏色閱讀 [[source:1]]。其中的 V-0 描述材料在指定試驗下的表現，裝入充電器後是否適用，仍屬成品評估範圍 [[source:2]][[source:6]]。海外買家需要把黃卡條件對上訂購外殼，並確認量產實際使用的材料。ZIMONAI 的編輯判讀是，一項有採購價值的 V-0 聲明，應同時說清楚材料規格，以及這項材料如何進入本批交付的外殼。",
+  "answer": "UL 材料黃卡記載塑膠材料經評估的性能，燃燒分類須連同厚度與顏色閱讀 [[source:1]]。其中的 V-0 描述材料在指定試驗下的表現，裝入充電器後是否適用，仍屬成品評估範圍 [[source:2]][[source:6]]。海外買家需要把黃卡條件對上訂購外殼，並確認量產實際使用的材料。請供應商提供投料紀錄。即使原料牌號相同，若外殼的厚度或顏色不同，也要查黃卡上的 V-0 評級涵蓋哪種條件。",
   "takeaways": [
     "材料製造商、完整牌號、顏色、厚度與燃燒分類，必須一起核對。",
     "ALL 顏色限於材料製造商供應的配方，後續調色須另行評估。",
@@ -11893,7 +11893,7 @@ export const knowledgeContent = {
     "checklist": "買家核對清單",
     "limits": "證據限制"
   },
-  "answer": "IP 測試報告依 IEC 60529 的分類，說明外殼在指定防塵或防水試驗中的防護表現 [[source:1]][[source:3]]。結果對應的是受測配置，保護蓋、連接器與配件都可能是其中一部分 [[source:2]]。海外買家採購行動電源時，應把這個配置對回交付產品與預定使用方式。ZIMONAI 的編輯判讀是，真正影響採購的問題，在於報告、使用說明與銷售宣稱是否描述同一種使用狀態；若只展示等級數字，讀者仍無從判斷宣稱適用的情境。",
+  "answer": "IP 測試報告依 IEC 60529 的分類，說明外殼在指定防塵或防水試驗中的防護表現 [[source:1]][[source:3]]。結果對應的是受測配置，保護蓋、連接器與配件都可能是其中一部分 [[source:2]]。海外買家採購行動電源時，應把這個配置對回交付產品與預定使用方式。先比對測試報告、說明書和銷售頁描述的使用狀態。例如測試時若蓋著連接埠防護蓋，採購時就要追問：插著充電線時的防護效果，有哪份紀錄可以佐證？",
   "takeaways": [
     "先讀完整 IP 代碼與試驗條件，再比較產品宣稱。",
     "外殼、連接埠保護蓋與配件，應能對回受測配置。",
@@ -11994,7 +11994,7 @@ export const knowledgeContent = {
     "checklist": "買家核對清單",
     "limits": "證據範圍"
   },
-  "answer": "Cpk 製程能力報告用來比較某項量測特性與規格界限，同時反映數據的變異及平均值偏移。判讀的前提是製程穩定、統計方法適用；常見的計算方式以常態分布為假設 [[source:1]][[source:3]]。海外買家採購充電器時，這份報告的價值在於說清楚哪個型號、哪些量測條件與哪段生產期間受到評估。ZIMONAI 的編輯判讀是，原始數據能否一路對回訂單規格，比單獨一個漂亮的指數更值得重視，也能避免把製程研究當成整批出貨的合格證明。",
+  "answer": "Cpk 製程能力報告用來比較某項量測特性與規格界限，同時反映數據的變異及平均值偏移。判讀的前提是製程穩定、統計方法適用；常見的計算方式以常態分布為假設 [[source:1]][[source:3]]。海外買家採購充電器時，這份報告的價值在於說清楚哪個型號、哪些量測條件與哪段生產期間受到評估。先調出計算 Cpk 的原始量測值，核對當時採用的規格上下限和訂單是否一致。單一項目的指數再高，也不能代替整批貨的驗收。",
   "takeaways": [
     "Cpk 評估的是指定特性與規格之間的關係，並非整台充電器的品質分數。",
     "先查看依時間排列的數據與穩定性分析，再解讀製程能力。",
@@ -12095,7 +12095,7 @@ export const knowledgeContent = {
     "checklist": "買家核對清單",
     "limits": "範圍與限制"
   },
-  "answer": "充電器老化測試紀錄，是產品在指定條件下持續運轉、進行製造篩選的過程紀錄。閱讀重點在於受測產品、運轉條件與異常結果如何對應，單靠累計時數並不足以推算使用壽命 [[source:1]][[source:3]]。海外買家掌握這些關係，才有依據判斷報告是否涵蓋這次訂單，而非只看到一張通過章。ZIMONAI 的編輯判讀是，保留失敗原因與重測歷程的完整紀錄，比只有漂亮時數的合格摘要，更能支持出貨前的接受或追查決定。",
+  "answer": "充電器老化測試紀錄，是產品在指定條件下持續運轉、進行製造篩選的過程紀錄。閱讀重點在於受測產品、運轉條件與異常結果如何對應，單靠累計時數並不足以推算使用壽命 [[source:1]][[source:3]]。海外買家掌握這些關係，才有依據判斷報告是否涵蓋這次訂單，而非只看到一張通過章。出貨前先看哪些產品第一次沒通過、原因是什麼、後來怎麼處理。若摘要只有老化時數和合格章，請供應商補上原始紀錄及重測結果。",
   "takeaways": [
     "先看測試方法與受測範圍，再比較老化時數。",
     "重測通過仍應保留原先異常，讓改善過程可以追溯。",
@@ -12192,7 +12192,7 @@ export const knowledgeContent = {
   "description": "10,000 mAh 的行動電源，為何額定輸出容量比較小？用小米 PLM13ZM 原廠規格拆解 mAh、Wh 與測試條件，讓採購要求有明確驗收基準。",
   "imageAlt": "玫瑰金色的小米行動電源高配版，斜放在淺色木紋桌面。",
   "imageCaption": "小米行動電源高配版，OnionBulb 攝於 2024 年 8 月 20 日。產品示意，並非本文的 PLM13ZM 範例或 ZIMONAI 測試。照片經縮圖及裁切，沿用 CC BY-SA 4.0 授權。",
-  "answer": "行動電源規格中的電芯容量與額定輸出容量，描述的是不同位置與電壓下的容量。小米 PLM13ZM 手冊同時列出電芯 10,000 mAh／3.7 V，以及額定輸出 5,500 mAh／5.1 V、2.6 A；兩個數字相除，並不是實測轉換效率。海外買家比較報價時，換算成 Wh 有助於統一能量單位，但仍須保留各自的測試條件。ZIMONAI 的判讀是，容量要求若連同量測位置與結束條件一起約定，才有明確的驗收依據。 [[source:1]][[source:2]]",
+  "answer": "行動電源規格中的電芯容量與額定輸出容量，描述的是不同位置與電壓下的容量。小米 PLM13ZM 手冊同時列出電芯 10,000 mAh／3.7 V，以及額定輸出 5,500 mAh／5.1 V、2.6 A；兩個數字相除，並不是實測轉換效率。海外買家比較報價時，換算成 Wh 有助於統一能量單位，但仍須保留各自的測試條件。訂規格時，請把承諾的容量、量測位置、負載和測試結束條件一起寫清楚，交貨時雙方才有共同的驗收依據。 [[source:1]][[source:2]]",
   "takeaways": [
     "mAh 要連同電壓及量測位置一起看，才能比較容量標示。",
     "PLM13ZM 的兩項規格換算為 37 Wh 與 28.05 Wh；這是標示值換算，並非本文實測。",
@@ -12288,7 +12288,7 @@ export const knowledgeContent = {
   "description": "核對單埠與雙埠功率，再用帶載插拔測試確認原先供電會不會短暫中斷。",
   "imageAlt": "黑色 ADTEC 充電器的正面可見兩個 USB-C 埠及一個 USB-A 埠。",
   "imageCaption": "ADTEC APD-V140AC2-BK 的三個連接埠。編輯用實拍照片由 RuinDig / Yuki Uchida 拍攝，來源為 Wikimedia Commons，採 CC BY 4.0 授權。2026 年 11 月 9 日下載，經等比縮圖及壓縮。功率數字依原廠手冊。",
-  "answer": "多孔 USB-C 充電器的功率分配表會按使用中的連接埠，列出每個埠可供應的功率。外盒標示的最高瓦數只涵蓋特定用法，分配表也只是廠商規格。海外買家若要同時替筆電與手機充電，還得確認第二台裝置接上或拔除時，原本供電的連接埠會降到多少瓦、有沒有短暫中斷。ZIMONAI 的判讀是，採購規格應同時寫明使用組合、穩定輸出及可接受的中斷時間，才能拿同一套條件比對樣品與交貨批次。",
+  "answer": "多孔 USB-C 充電器的功率分配表會按使用中的連接埠，列出每個埠可供應的功率。外盒標示的最高瓦數只涵蓋特定用法，分配表也只是廠商規格。海外買家若要同時替筆電與手機充電，還得確認第二台裝置接上或拔除時，原本供電的連接埠會降到多少瓦、有沒有短暫中斷。請在採購規格寫明哪些連接埠要一起使用、各埠至少要持續輸出多少功率，以及切換時能中斷多久。樣品與交貨批次都按這些條件驗收。",
   "takeaways": [
     "單埠最高瓦數和雙埠同時使用時的功率，要分開核對。",
     "把 USB PD 協商結果與帶載量測值一起保存。",
@@ -12382,7 +12382,7 @@ export const knowledgeContent = {
   "description": "從電源轉接器的 R 字軌標識查到驗證登錄證書，核對主型式、系列型式、有效期限與進口授權。",
   "imageAlt": "白色 USB 電源轉接器，畫面可見兩片扁插腳與 USB 連接埠。",
   "imageCaption": "編輯用實拍照片由 Gregory Varnum 提供，來自 Wikimedia Commons，採 CC BY-SA 4.0 授權。2026 年 11 月 7 日下載並重新壓縮。畫面用於辨識轉接器外觀。",
-  "answer": "臺灣採商品驗證登錄的電源轉接器，機身上的 R 字軌標識可用來追查標準檢驗局的登錄資料 [[source:1]][[source:2]]。標識上的代碼與證書號碼分開編列，證書也有自己的型號範圍。海外買家採購時，還得確認報價型號和實際進口人。買家若換了型號尾碼，就要重新核對這張證書的適用範圍。ZIMONAI 的編輯判讀是，把銘牌、登錄型式與進口人放在同一份核對紀錄，才能看出證書和這張訂單之間少了哪一項證據。",
+  "answer": "臺灣採商品驗證登錄的電源轉接器，機身上的 R 字軌標識可用來追查標準檢驗局的登錄資料 [[source:1]][[source:2]]。標識上的代碼與證書號碼分開編列，證書也有自己的型號範圍。海外買家採購時，還得確認報價型號和實際進口人。買家若換了型號尾碼，就要重新核對這張證書的適用範圍。先核對銘牌與證書上的登錄型式，再查這筆訂單由誰進口。若名稱不同，請供應商補一份能說明彼此關係的文件。",
   "takeaways": [
     "R 字軌可作為查詢線索。驗證登錄查詢頁把登錄字號、證書號碼和型號分成不同欄位 [[source:1]][[source:2]]。",
     "看證書狀態和有效期限，再從主型式與系列型式找出採購的完整型號 [[source:2]]。",
@@ -12477,7 +12477,7 @@ export const knowledgeContent = {
   "description": "從受稽核工廠、範圍與後續改善紀錄，讀懂供應商的 SMETA 報告，並與充電器品質、產品認證及出貨驗收分開判斷。",
   "imageAlt": "黃色背景上的文件夾板，橫線紙上寫著 To Do。",
   "imageCaption": "文件審閱示意照片：MART PRODUCTION／Pexels。2026 年 11 月 5 日下載縮小版本，經 JPEG 壓縮與版面裁切。畫面是一般待辦清單，不是 SMETA 報告、受稽核工廠或 ZIMONAI 專案，亦無背書關係。",
-  "answer": "SMETA 是 Sedex 的現場社會責任稽核方法，用來了解工作場所的條件；會員身分與完成稽核都不是認證 [[source:1]][[source:2]]。報告的意義取決於受稽核地點與範圍，並不涵蓋某批充電器的安全或量產一致性。海外買家採購時，關鍵是把報告連回訂單的實際製造工廠。ZIMONAI 的編輯判讀是，工廠對應與改善紀錄應一起閱讀，區分供應商承諾改善，以及稽核方已查證結案的事項。",
+  "answer": "SMETA 是 Sedex 的現場社會責任稽核方法，用來了解工作場所的條件；會員身分與完成稽核都不是認證 [[source:1]][[source:2]]。報告的意義取決於受稽核地點與範圍，並不涵蓋某批充電器的安全或量產一致性。海外買家採購時，關鍵是把報告連回訂單的實際製造工廠。先確認稽核的是承接這張訂單的工廠，再看改善紀錄。供應商承諾改善，和稽核人員查證後同意結案，是兩個不同的進度。",
   "takeaways": [
     "Sedex 的 SMETA 方法沒有通過或不通過判定；會員畫面與完整稽核報告是不同紀錄 [[source:1]]。",
     "地點、日期與範圍要一起看；四大支柱的稽核，在勞動及健康安全之外，另納入環境與商業道德 [[source:2]]。",
@@ -12573,7 +12573,7 @@ export const knowledgeContent = {
   "description": "供應商報 DDP 價格，買家仍要釐清交貨地點、進口清關安排、卸貨費用與文件交付。從 Incoterms® 2020 看報價的責任與證據。",
   "imageAlt": "2020 年深圳媽灣港的貨櫃與紅色卡車，呈現港區陸路運輸情境。",
   "imageCaption": "歷史物流示意照片：Dinkun Chen 拍攝的 MAWAN PORT, SHENZHEN (4)，攝於 2020 年 12 月 12 日。沿用 2026 年 10 月 14 日下載的本地照片，11 月 3 日重新核對來源與授權。經裁切、等比例縮小及 JPEG 壓縮；照片與版面裁切沿用 CC BY-SA 4.0。圖中不是已確認的 DDP 貨物、充電器出貨、海關查驗或 ZIMONAI 專案，亦不表示攝影者背書。",
-  "answer": "Incoterms® 2020 的 DDP 條件，把約定目的地的交貨，以及進口清關、適用關稅與稅費的責任交給賣方 [[source:1]]。這項約定說明責任如何分配，賣方在當地能否實際辦理，仍須另外確認 [[source:2]]。海外買家比較充電器報價時，應把交貨位置與可執行的清關安排一起看。ZIMONAI 的編輯判讀是，先分清約定責任與履行證據，再把卸貨、付款與產品驗收寫清楚，才有基礎比較看似相同的到貨價格。",
+  "answer": "Incoterms® 2020 的 DDP 條件，把約定目的地的交貨，以及進口清關、適用關稅與稅費的責任交給賣方 [[source:1]]。這項約定說明責任如何分配，賣方在當地能否實際辦理，仍須另外確認 [[source:2]]。海外買家比較充電器報價時，應把交貨位置與可執行的清關安排一起看。先看合約約定由誰辦理，再看實際單據能否證明對方已履行。比較兩份到貨報價之前，也要把卸貨、付款和產品驗收條件分別談清楚。",
   "takeaways": [
     "DDP 要寫明交貨位置與適用版本；準備好卸貨，與已完成卸貨是不同階段 [[source:1]][[source:4]]。",
     "進口清關由賣方負責，不代表報價已證實當地執行安排可行 [[source:1]][[source:2]]。",
@@ -12669,7 +12669,7 @@ export const knowledgeContent = {
   "description": "原型已有 Qi 認證，貼上自有品牌後仍有登錄工作。從獨立 Qi-ID、外殼與接頭變更，到包裝核准及訂單版本，整理買家應銜接的證據。",
   "imageAlt": "2018 年柏林 IFA 展出的 Samsung 圓形無線充電盤，中央可見 Fast Charge 字樣。",
   "imageCaption": "歷史產品示意照片：Matti Blume 拍攝的 Samsung Wireless Charger Pad, IFA 2018, Berlin (P1070294)，攝於 2018 年 9 月 2 日。2026 年 11 月 1 日下載，經裁切、等比例縮小與 JPEG 壓縮；照片及版面裁切沿用 CC BY-SA 4.0。本文未核對圖中產品的認證，照片不是貼牌樣品、當期出貨或 ZIMONAI 專案。",
-  "answer": "WPC 的 Qi 登錄把無線充電產品與品牌身分連在一起。官方貼牌途徑讓技術及外形相同的變體有機會免重測，但每款仍須獨立登錄並取得 Qi-ID [[source:1]][[source:2]]。海外買家因此應把供應商原型證書與自有品牌版本分開對照，尤其要釐清外殼、接頭或表面材料是否變更。ZIMONAI 的編輯判讀是，在核准包裝前接好品牌登錄、確認設計與採購訂單之間的證據，讓認證身分落到實際訂購的產品；整批出貨的驗收仍有另外的工作。",
+  "answer": "WPC 的 Qi 登錄把無線充電產品與品牌身分連在一起。官方貼牌途徑讓技術及外形相同的變體有機會免重測，但每款仍須獨立登錄並取得 Qi-ID [[source:1]][[source:2]]。海外買家因此應把供應商原型證書與自有品牌版本分開對照，尤其要釐清外殼、接頭或表面材料是否變更。核准包裝前，請把登錄品牌和型號與確認過的設計、採購訂單逐一比對。查得到這款產品的登錄資料，不代表這批貨已通過驗收。",
   "takeaways": [
     "符合貼牌途徑的變體仍有自己的登錄與 Qi-ID，原型紀錄只是查核起點 [[source:1]]。",
     "WPC 明列外殼形狀、電源接頭及充電器表面材料變更涉及重測 [[source:1]]。",
@@ -12770,7 +12770,7 @@ export const knowledgeContent = {
     "checklist": "核准線材規格前",
     "limits": "本文的適用範圍"
   },
-  "answer": "USB-C 線材標示把功率能力與傳輸速率分成不同資訊，方便採購確認用途 [[source:1]]。USB-IF 指引也包含標示 240W、資料能力仍屬 USB 2.0 的線材，因此高瓦數本身未交代完整傳輸規格 [[source:2]]。海外買家為充電器搭配線材時，應把這兩項需求一起寫進訂單，再對回預定裝置。ZIMONAI 的編輯判讀是，採購的重點在於核准明確組態與使用情境，避免把較大的功率數字當成整條線材的性能結論。",
+  "answer": "USB-C 線材標示把功率能力與傳輸速率分成不同資訊，方便採購確認用途 [[source:1]]。USB-IF 指引也包含標示 240W、資料能力仍屬 USB 2.0 的線材，因此高瓦數本身未交代完整傳輸規格 [[source:2]]。海外買家為充電器搭配線材時，應把這兩項需求一起寫進訂單，再對回預定裝置。採購前先列出要連接的裝置，再把線材型號、長度、供電與資料傳輸要求寫進訂單。只寫最大瓦數，驗收時就缺了判斷傳輸功能的依據。",
   "takeaways": [
     "USB-IF 認證計畫要求 C 對 C 線材標示 60W 或 240W；這是計畫要求，不是對所有市售線材的個別判定 [[source:1]]。",
     "USB 2.0 Type-C 線材可有 60W 或 240W 額定能力，資料速率最高為 480Mbps [[source:2]]。",
@@ -12877,7 +12877,7 @@ export const knowledgeContent = {
           "checklist": "包裝核准前的核對清單",
           "limits": "本文查閱範圍"
         },
-        "answer": "GTIN 是識別交易品項的編號，Verified by GS1 可查編號對應的公司及資料庫已有的產品資料 [[source:1]]。這家公司可能是品牌商、進口商或零售商，條碼前置碼也不是產地證明 [[source:2]][[source:3]]。海外買家採購中國充電器時，實際要釐清的是這筆紀錄如何連到報價型號、簽約公司與生產工廠。ZIMONAI 的編輯判讀是，先把條碼當成產品身分的連結點，再補齊各方關係與訂單資料，才能降低包裝標示與實際交貨對不上的風險。",
+        "answer": "GTIN 是識別交易品項的編號，Verified by GS1 可查編號對應的公司及資料庫已有的產品資料 [[source:1]]。這家公司可能是品牌商、進口商或零售商，條碼前置碼也不是產地證明 [[source:2]][[source:3]]。海外買家採購中國充電器時，實際要釐清的是這筆紀錄如何連到報價型號、簽約公司與生產工廠。先核對 GTIN、產品型號和訂單上的公司。若供應商自稱是製造商，請再看生產紀錄，別只憑包裝上的條碼認定是哪家工廠生產。",
         "takeaways": [
           "查完整 GTIN 及可取得的產品資料，別把條碼前幾碼當成工廠所在地 [[source:1]][[source:3]]。",
           "品牌商可能委託製造；進口商或零售商也可能負責產品編號 [[source:2]]。",
@@ -12973,7 +12973,7 @@ export const knowledgeContent = {
         imageAlt: '深圳媽灣港堆場入口的一輛紅色貨櫃車，背景是多層堆放的貨櫃。',
         imageCaption: 'Dinkun Chen／Wikimedia Commons 攝於 2020 年 12 月 12 日的深圳媽灣港資料照，2026 年 10 月 14 日下載。沿用裁切、等比縮圖與 JPEG 壓縮，另依版面裁切；照片維持 CC BY-SA 4.0 授權，2026 年 10 月 26 日覆核。僅提供物流情境，不是歐盟海關查驗、BTI 適用貨件或 ZIMONAI 專案。',
         labels: { summary: '讀者摘要', checklist: '買家核對清單', limits: '本文查閱範圍' },
-        answer: '歐盟 BTI 是海關對特定貨品作成的稅則分類決定，對海關與決定持有人具有約束力 [[source:1]]。這項效力須連到持有人及相符貨品，公開紀錄也不顯示完整機密資料 [[source:2]]。海外買家採購充電器時，應將決定文件、產品規格與本次報關資料接在一起，避免把供應商建議的稅號直接當成適用依據。ZIMONAI 的編輯判讀是，BTI 最有價值的部分，是讓這批貨的分類關係可追溯，而非替相似外觀或其他進口要求背書。',
+        answer: '歐盟 BTI 是海關對特定貨品作成的稅則分類決定，對海關與決定持有人具有約束力 [[source:1]]。這項效力須連到持有人及相符貨品，公開紀錄也不顯示完整機密資料 [[source:2]]。海外買家採購充電器時，應將決定文件、產品規格與本次報關資料接在一起，避免把供應商建議的稅號直接當成適用依據。若供應商引用的是另一家公司的 BTI，請先核對持有人和適用貨品。兩款充電器即使外觀相似，也要分別確認分類依據，其他進口要求仍需另查。',
         takeaways: [
           'BTI 對海關及決定持有人具有約束力，供應商建議的稅號須另行核對。',
           '比對貨品描述及佐證規格，不只看充電器名稱、照片或外殼。',
@@ -13045,7 +13045,7 @@ export const knowledgeContent = {
         description: '從受影響料號、物料表與切換批次讀懂 PCN。分清上游零件通知、整機評估與買家核准，讓變更紀錄真正接到充電器訂單。',
         imageAlt: '桌面上的真實電源電路板，可見電容、變壓器與散熱片。',
         imageCaption: 'Abolfazl Pahlavan／Pexels 電路板示意照片，拍攝於 2025 年 1 月。沿用本機照片，2026 年 10 月 23 日重核原頁與 Pexels 授權；僅等比例縮圖與版面裁切。不是受影響零件、PCN 前後對照、充電器測試或 ZIMONAI 專案。原始下載日期未留存。',
-        answer: '產品／製程變更通知（PCN）用來交代上游零件改了什麼、影響哪些料號；TI 公開列出的通知欄位包含驗證資料與預計出貨日期 [[source:1]]。這份紀錄的證據層級在零件端，整台充電器的適用性與買家核准仍是另一項決策。海外買家應把受影響料號接回物料表、整機評估及訂單切換安排，才知道後續交貨採用哪個配置。ZIMONAI 的編輯判讀是，通知、評估與批次追溯應形成三份相連的紀錄，收到 PCN 本身不宜被當成出貨放行依據。',
+        answer: '產品／製程變更通知（PCN）用來交代上游零件改了什麼、影響哪些料號；TI 公開列出的通知欄位包含驗證資料與預計出貨日期 [[source:1]]。這份紀錄的證據層級在零件端，整台充電器的適用性與買家核准仍是另一項決策。海外買家應把受影響料號接回物料表、整機評估及訂單切換安排，才知道後續交貨採用哪個配置。收到 PCN 後，先查這次改料影響哪些型號，再找產品評估紀錄和第一批採用新料的批號。收到通知不代表買家已同意變更或放行出貨。',
         takeaways: [
           '以完整料號對回核准物料表，不只比品牌、封裝或零件外觀。',
           '通知、回覆、樣品與首次出貨日期各有作用，應依實際通知及約定分開記錄。',
@@ -13138,7 +13138,7 @@ export const knowledgeContent = {
         description: '熟悉的郵件對話不等於新的收款指示已獲授權。從獨立聯絡管道、收款人與簽約方關係，到內部核准紀錄，拆解付款前的變更查核。',
         imageAlt: '黑色原子筆放在印有條款的文件上，作為文件往來的編輯示意照片。',
         imageCaption: '文件情境照片：Pixabay／Pexels，來源發布於 2016 年 12 月。沿用本機等比例縮圖及版面裁切；2026 年 10 月 21 日重核來源與 Pexels 授權。照片不是供應商發票、銀行證明、已驗證簽名或 ZIMONAI 專案文件。',
-        answer: '供應商更換收款帳戶，是一項需要重新確認的付款指示，即使通知出現在原本的郵件對話中也一樣。FBI 提醒，詐騙者可能侵入真實郵件往來，並建議透過獨立取得的聯絡方式核對變更 [[source:1]]。海外買家還要把新指示對回簽約方、訂單與收款人關係，因為一次回撥並不證明帳戶所有權。ZIMONAI 的編輯判讀是，將變更請求、獨立確認及內部核准分成三份紀錄，才能看清付款依據是否完整。',
+        answer: '供應商更換收款帳戶，是一項需要重新確認的付款指示，即使通知出現在原本的郵件對話中也一樣。FBI 提醒，詐騙者可能侵入真實郵件往來，並建議透過獨立取得的聯絡方式核對變更 [[source:1]]。海外買家還要把新指示對回簽約方、訂單與收款人關係，因為一次回撥並不證明帳戶所有權。請把變更申請、獨立查證結果和公司內部核准紀錄分開保存。付款前逐一核對，就能看出這次更改收款資料還少了哪一道確認。',
         takeaways: [
           '原有郵件、公司章或附件只能提供待查內容，不能單獨證明新收款人已獲授權。',
           '確認管道要獨立於變更通知，並記下聯絡來源、確認對象及具體核對內容。',
@@ -13234,7 +13234,7 @@ export const knowledgeContent = {
           "checklist": "買家核對清單",
           "limits": "證據邊界"
         },
-        "answer": "儀器校正證書記錄特定設備在列明條件下的示值、參考值關係與量測不確定度，是量測證據的一環 [[source:1]]。證書的作用不等於替受測充電器核發合格證明；量測追溯性還須有文件連起完整校正鏈 [[source:2]]。海外買家採用檢驗結果時，應將儀器身分、量測範圍及使用期間對回檢驗紀錄。ZIMONAI 的編輯判讀是，真正有用的是這段對應關係，而不只是證書日期很新，或出具機構的名稱很熟悉。",
+        "answer": "儀器校正證書記錄特定設備在列明條件下的示值、參考值關係與量測不確定度，是量測證據的一環 [[source:1]]。證書的作用不等於替受測充電器核發合格證明；量測追溯性還須有文件連起完整校正鏈 [[source:2]]。買家拿到檢驗數據後，先把紀錄上的儀器序號、量測範圍和使用日期，逐一對照校正資料。即使證書剛核發，也可能屬於另一台同型儀器。若序號對不上，請檢驗單位先說明實際使用的是哪一台。",
         "takeaways": [
           "先對實際儀器與序號，再看檢驗所用的量、範圍及校正點是否有支持依據。",
           "校正、調整與符合要求的查證是不同工作，合格判定還須有明確要求 [[source:1]][[source:5]]。",
@@ -13325,7 +13325,7 @@ export const knowledgeContent = {
         imageAlt: '電子工作桌上的數位三用電表，後方有顯微鏡與焊接工具。',
         imageCaption: 'IT services EU／Pexels 拍攝的電子工作桌示意照片，依 Pexels 授權重用。2026 年 10 月 8 日下載，10 月 17 日重新確認授權；僅等比例縮圖、JPEG 壓縮及版面裁切。畫面不是 AQL 驗貨、充電器安全測試或 ZIMONAI 的設施、客戶與供應商。',
         labels: { summary: '讀者摘要', checklist: '買家報告核對清單', limits: '研究限制' },
-        answer: '抽樣驗收是從界定好的批次抽取樣本，依約定規則決定整批是否接收，而非逐件認證或測出整批的精確不良率 [[source:1]]。對海外買家而言，AQL 合格結果的價值，取決於抽樣計畫、實際檢驗項目與出貨批次是否連得起來。ZIMONAI 的編輯判讀是，把「合格」讀成一份可追溯的決策紀錄：若樣本與交付貨物之間缺了一段證據，再醒目的 AQL 數值也補不上這個缺口。',
+        answer: '抽樣驗收是從界定好的批次抽取樣本，依約定規則決定整批是否接收，而非逐件認證或測出整批的精確不良率 [[source:1]]。對海外買家而言，AQL 合格結果的價值，取決於抽樣計畫、實際檢驗項目與出貨批次是否連得起來。請從箱單上的批號往回查，確認報告抽的是哪批貨、按哪些條件判定合格。如果樣本和交付批次對不起來，單看 AQL 數值也無從判斷能否收貨。',
         takeaways: [
           'AQL 是抽樣制度的參數，不是每批貨的不良比例承諾 [[source:2]]。',
           '樣本數、計數方式與允收條件，共同決定報告如何判讀 [[source:3]][[source:5]]。',
@@ -13415,7 +13415,7 @@ export const knowledgeContent = {
         imageAlt: '深圳媽灣港堆場入口的紅色貨櫃車，周圍堆放多層貨櫃。',
         imageCaption: 'Dinkun Chen 攝於 2020 年 12 月 12 日的深圳媽灣港照片，於 2026 年 10 月 14 日下載。依 CC BY-SA 4.0 授權裁切、縮圖、JPEG 壓縮及版面裁切，未做生成式修改。僅提供物流情境，不是 AEO 認證現場、畫面中企業的信用證據，或 ZIMONAI 客戶及供應商場址。',
         labels: { summary: '讀者摘要', checklist: '買家證據核對清單', limits: '研究限制' },
-        answer: '中國 AEO 制度用於海關企業信用管理，2026 年 4 月 1 日生效的新規將高級認證企業與認證企業都列為 AEO [[source:1]]。證書對應特定企業的海關身分，而非充電器型號的產品認證。海外買家採購時，應把目前等級與實際出口商連起來，再另行核對產品及工廠證據。ZIMONAI 的編輯判讀是，企業身分、現況與交易角色都能追溯的 AEO 文件，才有助於理解這筆訂單的海關背景。',
+        answer: '中國 AEO 制度用於海關企業信用管理，2026 年 4 月 1 日生效的新規將高級認證企業與認證企業都列為 AEO [[source:1]]。證書對應特定企業的海關身分，而非充電器型號的產品認證。海外買家採購時，應把目前等級與實際出口商連起來，再另行核對產品及工廠證據。先查 AEO 證書屬於哪家公司、目前是否有效，再確認這家公司在訂單裡負責什麼。這樣才知道它的海關紀錄和這批貨有什麼關係。',
         takeaways: [
           '新規有兩個 AEO 等級；常規企業不代表通過企業認證 [[source:1]][[source:2]]。',
           '企業與分支機構若分別辦理海關登記或備案，信用等級也分開認定 [[source:3]]。',
@@ -13497,7 +13497,7 @@ export const knowledgeContent = {
         imageAlt: '木桌上的黑色行動電源，透過橘色線材替手機充電。',
         imageCaption: '編輯用真實照片：Eleonora Vokueva／Pexels，依 Pexels License 使用，2026 年 10 月 12 日下載；僅等比例縮放、壓縮與版面裁切。照片不是合格空運包裝、測試電池或 ZIMONAI 客戶產品；手機螢幕讀數也不是行動電源荷電狀態的證據。',
         labels: { summary: '讀者摘要', checklist: '買家交接核對清單', limits: '適用範圍與證據界線' },
-        answer: 'UN 3480 是鋰離子電池貨運使用的運輸識別號；IATA 2026 指引把以供電為主要功能的行動電源按電池處理，而不是一般含電池設備 [[source:1]]。100 Wh 用於判別包裝路徑，不是全面空運許可；個別貨件的包裝、荷電狀態與承運條件仍須另行確認。海外買家若只拿到 UN 38.3 測試摘要，尚未接上本批出貨的證據。ZIMONAI 的編輯判讀是建立產品及運送兩組紀錄，以型號及箱單串接，讓運費與交期有可查證的條件。',
+        answer: 'UN 3480 是鋰離子電池貨運使用的運輸識別號；IATA 2026 指引把以供電為主要功能的行動電源按電池處理，而不是一般含電池設備 [[source:1]]。100 Wh 用於判別包裝路徑，不是全面空運許可；個別貨件的包裝、荷電狀態與承運條件仍須另行確認。海外買家若只拿到 UN 38.3 測試摘要，尚未接上本批出貨的證據。比運費之前，先用型號和裝箱單核對這批貨的運送資料。UN 38.3 摘要說明哪一種電池經過測試，這條航線有沒有訂到艙位則要看訂艙紀錄。',
         takeaways: [
           '鋰離子行動電源按電池分類，不因有外殼或充電電路就成為設備內含電池 [[source:1]]。',
           '100 Wh 是門檻；符合容量條件仍有適用的空運包裝、標示與文件要求 [[source:2]]。',
@@ -13579,7 +13579,7 @@ export const knowledgeContent = {
         imageAlt: '電子工作檯上的數位三用電表，後方有顯微鏡與焊接工具。',
         imageCaption: 'IT services EU 拍攝的編輯示意照片，於 2026 年 10 月 8 日自 Pexels 下載，僅調整尺寸與壓縮，未經生成式編修。圖中工作檯未被識別為 CNAS 認可實驗室、ZIMONAI 設施或充電器測試證據。',
         labels: { summary: '讀者總覽', checklist: '買家核對清單', limits: '證據邊界' },
-        answer: '實驗室認可評估的是特定活動的技術能力，不是替充電器核發產品許可。帶有 CNAS 標誌的報告，仍可能列有明確標示的非認可項目；報告真偽則須向出具報告的實驗室確認 [[source:1]][[source:2]]。海外買家採用報告前，應將機構、地點與測試方法對回適用認可範圍。ZIMONAI 的編輯判讀是將實驗室能力範圍與樣品對應關係分開審閱：可靠的實驗室紀錄，仍需連上正確的電源適配器配置，才有採購判斷價值。',
+        answer: '實驗室認可評估的是特定活動的技術能力，不是替充電器核發產品許可。帶有 CNAS 標誌的報告，仍可能列有明確標示的非認可項目；報告真偽則須向出具報告的實驗室確認 [[source:1]][[source:2]]。海外買家採用報告前，應將機構、地點與測試方法對回適用認可範圍。請分兩步查：實驗室的認可範圍是否涵蓋這項測試？報告裡的樣品和報價的電源適配器是否為同一種配置？即使第一項查得到，第二項仍需另外比對。',
         takeaways: [
           'ISO/IEC 17025 處理實驗室能力；獲認可的方法與活動，須看具體範圍 [[source:7]]。',
           '封面有標誌，不代表混合報告中的每個結果都在認可範圍內 [[source:2]]。',
@@ -13614,7 +13614,7 @@ export const knowledgeContent = {
         imageAlt: '手持深色多埠 USB 電源適配器的近照。',
         imageCaption: 'Pedro Paiva 拍攝的真實產品類別示意照片，於 2026 年 10 月 4 日自 Pexels 重新下載並調整尺寸，未經生成式編修。照片中的適配器並非本文所述的 BIS 註冊產品、印度市場型號、ZIMONAI 客戶產品或任何登記紀錄的證據。',
         labels: { summary: '讀者總覽', checklist: '買家應比對的資料', limits: '範圍與證據限制' },
-        answer: '印度標準局（BIS）的強制註冊計畫（CRS）公開紀錄，可把登記製造商與工廠地址連到電源適配器類別、印度標準、品牌、型號範圍、狀態與效期。BIS 說明，CRS 由製造商申請，授權範圍依製造單位、申報品牌與型號建立；新增型號還須提交相關測試報告。海外買家應把 R 號、報價型號、銘牌與登記工廠地址及現行範圍對在一起，單批貨況與量產一致性則要另外驗證。ZIMONAI 的編輯判讀是把公開紀錄視為工廠與型號比對的索引，不是賣家或每批出貨都已自動獲涵蓋的證明。',
+        answer: '拿到電源適配器的 BIS 註冊號碼（R 號），先查印度標準局的強制註冊計畫（CRS）紀錄，核對登記的工廠地址和銘牌上的完整型號。製造商是按生產地點、品牌和型號申請註冊，新增型號還要提交相關測試報告。採購時，除了比對報價單，也要查看產品類別、適用的印度標準和註冊效期。即使 R 號有效，若登記的是另一家工廠或另一款產品，仍要請供應商補證明。賣方授權和這批貨是否符合規格，都要另外查。',
         takeaways: [
           'BIS 公開查詢不只顯示品牌；登記製造商、工廠地址、產品類別、印度標準、狀態、效期與授權範圍都是比對欄位。',
           '實際型號要出現在適用的註冊範圍，若以系列型號涵蓋，也要在紀錄中明確列出；同系列名稱或相同瓦數不足以代替。',
@@ -13645,7 +13645,7 @@ export const knowledgeContent = {
         description: '海外買家如何用加州 MAEDbS 查詢受管制的電池充電器，理解 Approved 與 Archived 紀錄，並把 Title 20 能效狀態和電氣安全證據分開。',
         imageAlt: '黃色背景上的白色無標示電源適配器，用作加州型號紀錄查核的編輯示意照片。',
         imageCaption: 'Fortal Fototeca 拍攝的 Pexels 授權編輯照片。圖中電源適配器並未被識別為加州核准型號，也不是 ZIMONAI 供應商、測試或出貨證據。',
-        answer: '加州能源委員會的 MAEDbS 是 Title 20 家電能效規定所使用的公開型號資料庫。CEC 說明，資料庫中的 Approved 型號代表該受管制產品符合適用的 Title 20 要求，買家無須再索取另一張證書來證明這項狀態；不過，產品首先得落在法規定義的受管制類別，而這筆紀錄處理的是能效，不是電氣安全認證，也不會替某批實際出貨驗明身分。對要把充電相關產品賣進加州的買家，關鍵在於將報價型號與產品功能對回正確資料列。ZIMONAI 的判讀是：比起供應商轉來的截圖，型號與適用範圍的吻合度更能支撐採購判斷。',
+        answer: '加州能源委員會的 MAEDbS 是 Title 20 家電能效規定所使用的公開型號資料庫。CEC 說明，資料庫中的 Approved 型號代表該受管制產品符合適用的 Title 20 要求，買家無須再索取另一張證書來證明這項狀態；不過，產品首先得落在法規定義的受管制類別，而這筆紀錄處理的是能效，不是電氣安全認證，也不會替某批實際出貨驗明身分。對要把充電相關產品賣進加州的買家，關鍵在於將報價型號與產品功能對回正確資料列。先回資料庫核對產品分類和完整型號。供應商轉來的截圖若沒有日期，很難看出這筆登錄現在還適不適用。',
         takeaways: [
           'CEC 開放民眾依型號、品牌、公司或產品類別查詢 MAEDbS；目前要看的狀態是適用型號的 Approved 紀錄。',
           '資料庫提供型號層級的能效狀態，不等於公開完整測試報告；CEC 表示 Approved 型號不必另附證書來證明 Title 20 狀態。',
@@ -13798,7 +13798,7 @@ export const knowledgeContent = {
           checklist: '進口商應逐項對照什麼',
           limits: '適用範圍與證據限制'
         },
-        answer: '加拿大《能源效率規例》允許符合條件的外接電源供應器，以 DOE 羅馬數字標誌替代一般能效驗證標誌；前提是認證機構驗證已提交 NRCan 的性能資料，且標籤型號完全相同。進口申報仍適用，這也不是電氣安全認證。買家須對照實物型號、技術配置與加拿大進口商紀錄。ZIMONAI 的判讀：Level VI 是查證起點，不是放行結論。',
+        answer: '加拿大《能源效率規例》允許符合條件的外接電源供應器，以 DOE 羅馬數字標誌替代一般能效驗證標誌；前提是認證機構驗證已提交 NRCan 的性能資料，且標籤型號完全相同。進口申報仍適用，這也不是電氣安全認證。買家須對照實物型號、技術配置與加拿大進口商紀錄。看到 Level VI 標示，先按銘牌上的完整型號回查加拿大的能效資料。光看這個標示，還不足以決定能否放行。',
         takeaways: [
           '羅馬數字標誌只替代特定外接電源供應器的加拿大能源效率驗證標誌，不等於全面加拿大核准。',
           '認證機構須驗證提交給 NRCan 的能源性能資料，產品標籤上的完整型號必須與受驗證型號相同。',
@@ -13916,7 +13916,7 @@ export const knowledgeContent = {
         description: '韓國 KC 標誌橫跨不同法定制度；採購電源適配器時，要分別核對 Safety Korea 與 RRA 的型號、責任主體及紀錄狀態。',
         imageAlt: '一顆白色雙圓腳電源適配器與線材，放在有紋理的藍色表面上。',
         imageCaption: 'Markus Winkler 拍攝的通用電源適配器真實編輯照片，依 Pexels License 使用。圖中產品不代表已取得韓國 KC 認證，也不是 ZIMONAI 客戶產品、供應商樣品或 Safety Korea、RRA 的查核證據。',
-        answer: '韓國 KC 是跨制度共用的國家標誌，不等於一張包辦所有要求的證書。以直流電源適配器為例，相關官方證據可能分別出現在 Safety Korea 的電氣用品安全紀錄，以及韓國國立電波研究院 RRA 的《電波法》符合性登錄；買家應把報價型號及其衍生型號，逐一對回紀錄狀態、責任業者、製造商與日期。ZIMONAI 的編輯判讀是：雙資料庫核對最有價值的地方，在於揭露 KC 標誌照片看不出的型號或責任主體斷點；兩筆紀錄本身仍不能代表當批品質、USB Power Delivery 性能或其他市場准入。',
+        answer: '韓國 KC 是跨制度共用的國家標誌，不等於一張包辦所有要求的證書。以直流電源適配器為例，相關官方證據可能分別出現在 Safety Korea 的電氣用品安全紀錄，以及韓國國立電波研究院 RRA 的《電波法》符合性登錄；買家應把報價型號及其衍生型號，逐一對回紀錄狀態、責任業者、製造商與日期。先比對兩筆紀錄裡的型號和責任業者。這些差異光看 KC 標誌照片看不出來。兩份紀錄也無法證明這批貨的品質、USB Power Delivery 效能或其他市場的准入資格。',
         takeaways: [
           '韓國技術標準院說明，KC 把 13 種強制標誌整合為同一國家標誌，但原有發證機構與制度並未消失；單看標誌無法辨認背後是哪一條法定程序。',
           'Safety Korea 與 RRA 回答不同問題：前者公開電氣用品安全紀錄，後者公開《電波法》下的符合性評估紀錄。',
@@ -14014,7 +14014,7 @@ export const knowledgeContent = {
         description: '打叉垃圾桶只表示電子設備須分類回收；WEEE 合規還要逐一確認各銷售國的生產者登記、申報責任與廢棄處理安排。',
         imageAlt: '淡色大理石桌面上的白色歐規充電器、USB-C 線材、行動電源與其他充電配件。',
         imageCaption: 'ready made 拍攝的通用充電配件編輯照片，依 Pexels License 使用。畫面只用來說明產品類別，不代表其中產品已完成 WEEE 登記、符合相關規定，也不是 ZIMONAI 客戶產品、供應商樣品或國家登記證據。',
-        answer: '打叉垃圾桶標誌是在提醒使用者，電子電氣設備必須分類回收；它本身不是登記編號，也無法呈現後端的申報與回收責任。依歐盟 WEEE 制度，相關生產者或授權代表須在充電器實際銷售的成員國完成登記，申報投放市場的設備，並負擔或安排廢棄物管理。買家真正要取得的是逐國資料，讓法律主體、品牌、設備類別與銷售路徑彼此對得上。ZIMONAI 的編輯判讀是，標籤設計稿應該是這條證據鏈的最後一環，而不是查核起點。',
+        answer: '打叉垃圾桶標誌是在提醒使用者，電子電氣設備必須分類回收；它本身不是登記編號，也無法呈現後端的申報與回收責任。依歐盟 WEEE 制度，相關生產者或授權代表須在充電器實際銷售的成員國完成登記，申報投放市場的設備，並負擔或安排廢棄物管理。買家真正要取得的是逐國資料，讓法律主體、品牌、設備類別與銷售路徑彼此對得上。標籤定稿前，請先查清楚由誰在銷售地登記，以及登記範圍是否涵蓋這款產品。',
         takeaways: [
           'WEEE 標誌與生產者登記功能不同：標誌傳達分類回收，國家登記則識別負責的生產者或授權代表。',
           '登記要跟著產品實際投放的成員國走，不能把單一國家的編號、回收組織會員資格或供應商聲明直接當成歐盟全境通行證。',
@@ -14132,7 +14132,7 @@ export const knowledgeContent = {
         description: '現行規則下，大不列顛市場接受 CE 或 UKCA，北愛爾蘭則沿用 CE 路徑；聲明、進口商與技術文件都要跟著目的市場對齊。',
         imageAlt: '白色背景上的英規 BS 1363 三腳插頭近拍，插頭為白色與紅色設計。',
         imageCaption: 'Asim18 拍攝的英規 BS 1363 插頭編輯用照片，依 CC BY-SA 4.0 授權使用並配合版面裁切。畫面只用來說明目的地插頭形式，不是充電器、合規標誌、ZIMONAI 客戶產品、供應商樣品或合規紀錄。',
-        answer: '充電器銷往大不列顛（英格蘭、蘇格蘭與威爾斯），現行制度可依適用要求使用 CE 或 UKCA；CE 對應 EU Declaration of Conformity，UKCA 對應 UK Declaration of Conformity。北愛爾蘭仍採 CE，只有特定第三方評估情形才加 UKNI。買家應在包裝定稿前，把各目的地分別對上聲明、技術證據與進口商。ZIMONAI 的判讀是，共用外殼與插頭不等於共用法律文件。',
+        answer: '充電器銷往大不列顛（英格蘭、蘇格蘭與威爾斯），現行制度可依適用要求使用 CE 或 UKCA；CE 對應 EU Declaration of Conformity，UKCA 對應 UK Declaration of Conformity。北愛爾蘭仍採 CE，只有特定第三方評估情形才加 UKNI。買家應在包裝定稿前，把各目的地分別對上聲明、技術證據與進口商。若同一款充電器要銷往兩地，請把文件分成兩組，別只因外殼和插頭相同就沿用同一份聲明。',
         takeaways: [
           '充電器等電氣設備進入大不列顛市場時，現行英國規則接受 UKCA 或 CE；官方並確認電氣安全與電磁相容制度都保留這項彈性。',
           '標誌路徑會決定聲明文件：UKCA 對應 UK Declaration of Conformity，CE 對應 EU Declaration of Conformity，兩者仍須有技術文件與明確產品識別。',
@@ -14250,7 +14250,7 @@ export const knowledgeContent = {
         description: '銷往澳洲的充電器，應把 RCM、責任供應商、EESS 設備登記、證明書與適用的 ACMA 合規資料連成同一條證據鏈。',
         imageAlt: '一款舊式插牆電源適配器，配有澳規 Type I 插腳與圓形直流接頭，放在深色桌面上。',
         imageCaption: '舊式澳規插牆電源適配器的編輯用實拍；主動與中性插腳尚未絕緣。畫面只用來說明產品類型，不代表現行合規型號、RCM 紀錄、ZIMONAI 客戶設備、供應商樣品或測試結果。',
-        answer: '澳洲 RCM 是合規流程最後呈現在產品上的標誌，不是主管機關單獨核發給中國工廠的批准。採購市電充電器時，買家應把完整品牌與型號連回澳洲或紐西蘭責任供應商、EESS 設備登記與有效證明書，以及適用的 ACMA 符合性聲明與測試紀錄。EESS 更把手機充電器列為 Level 3「電源供應器或充電器」示例，設備登記與有效 Certificate of Conformity 因此是核心查核點。ZIMONAI 的判讀是，把 RCM 當成追查路徑的起點；找到負責主體與型號紀錄，標誌才會成為有價值的採購證據。',
+        answer: '澳洲 RCM 是合規流程最後呈現在產品上的標誌，不是主管機關單獨核發給中國工廠的批准。採購市電充電器時，買家應把完整品牌與型號連回澳洲或紐西蘭責任供應商、EESS 設備登記與有效證明書，以及適用的 ACMA 符合性聲明與測試紀錄。EESS 更把手機充電器列為 Level 3「電源供應器或充電器」示例，設備登記與有效 Certificate of Conformity 因此是核心查核點。看到 RCM，先問供應商兩件事：澳洲或紐西蘭的責任供應商是誰？登記的完整型號和報價單一致嗎？',
         takeaways: [
           'EESS 的 RCM 使用權由已登記的責任供應商掌握；境外製造商本身不能登記成 EESS 責任供應商。',
           'EESS 要求 Level 2、Level 3 設備完成設備登記，官方並以手機充電器作為 Level 3「電源供應器或充電器」的示例。',
@@ -14366,7 +14366,7 @@ export const knowledgeContent = {
         description: '出口美國的外接電源供應器，須把 Level VI 標誌、DOE 申報紀錄、基本型號、測試資料與美國進口商連成同一條證據鏈。',
         imageAlt: '一名使用者手持白色插牆式電源適配器，桌上另有數個充電器，作為美國 DOE Level VI 證據核對文章的編輯用圖片。',
         imageCaption: '一般電源適配器的編輯用照片；畫面中的產品不代表已向 DOE 申報、符合 Level VI，也不是 ZIMONAI 客戶裝置、供應商樣品或測試證據。',
-        answer: '電源適配器上的 Level VI 羅馬數字，是美國外接電源供應器規則使用的效率等級標誌。真正支撐這個標誌的是一條資料鏈：先確認產品是否納管與 10 CFR 430.32(w) 的適用門檻。接著核對 DOE 測試結果、正確基本型號或設計系列的 CCMS 申報，以及申報中負責的製造商或進口商。DOE 公開資料庫呈現業者提交的資料，並不等於主管機關核准產品。對買家而言，最有價值的判讀，是把報價型號、全部輸出檔位與美國進口商逐一對回同一筆有效紀錄。ZIMONAI 認為，這條對應關係完整時，Level VI 才能成為實質採購證據。',
+        answer: '電源適配器上的 Level VI 羅馬數字，是美國外接電源供應器規則使用的效率等級標誌。真正支撐這個標誌的是一條資料鏈：先確認產品是否納管與 10 CFR 430.32(w) 的適用門檻。接著核對 DOE 測試結果、正確基本型號或設計系列的 CCMS 申報，以及申報中負責的製造商或進口商。DOE 公開資料庫呈現業者提交的資料，並不等於主管機關核准產品。對買家而言，最有價值的判讀，是把報價型號、全部輸出檔位與美國進口商逐一對回同一筆有效紀錄。若銘牌和紀錄上的型號不同，請供應商先說明差異，再判斷 Level VI 是否適用。',
         takeaways: [
           'DOE 現行外接電源供應器頁面仍指向 10 CFR 430.32(w)；該條文規範主動模式效率、無負載功耗與適用的國際效率等級標誌。',
           '申報以基本型號或設計系列為單位，零售型號與相關輸出電壓必須可追溯到申報範圍，不能只憑共用外殼或相近照片推定。',
@@ -14483,7 +14483,7 @@ export const knowledgeContent = {
         description: '日本將受管制的 AC／DC 電源適配器列為特定電氣用品。買家要把菱形 PSE、責任事業者、適合性檢查證明書、檢查紀錄與精確型式連成一條證據鏈。',
         imageAlt: '深色桌面上的插牆式電源適配器，作為日本 PSE 文件核對文章的編輯用圖片。',
         imageCaption: '一般插牆式電源適配器的編輯用照片；畫面中的產品不代表已標示 PSE、取得日本准入，也不是 ZIMONAI 客戶裝置、供應商樣品或合規證據。',
-        answer: '日本《電氣用品安全法》將受管制的 AC／DC 電源裝置列為特定電氣用品。菱形 PSE 標誌上線前，屆出事業者須完成技術基準確認、適合性檢查、自主檢查與紀錄保存；一般進口案由日本進口商負責，特定海外直售業者另有日本國內管理人程序。買家應把精確型號、型式分類、責任方、證明書、檢查紀錄與最終標示逐一對上。ZIMONAI 的判讀是，只有整條證據鏈指向同一產品與事業者，PSE 資料才具有採購判斷價值。',
+        answer: '日本《電氣用品安全法》將受管制的 AC／DC 電源裝置列為特定電氣用品。菱形 PSE 標誌上線前，屆出事業者須完成技術基準確認、適合性檢查、自主檢查與紀錄保存；一般進口案由日本進口商負責，特定海外直售業者另有日本國內管理人程序。買家應把精確型號、型式分類、責任方、證明書、檢查紀錄與最終標示逐一對上。核對 PSE 標示時，請把銘牌上的型號和事業者名稱逐一對回文件。若名稱不同，先問清楚由哪一家業者負責這款產品。',
         takeaways: [
           '日本經濟產業省把 AC／DC 電源裝置列為 116 項特定電氣用品的代表品項，除自主檢查外，還須完成登錄檢查機構的適合性檢查。',
           '一般進口案由日本進口商擔任屆出事業者並承擔法定程序；中國工廠提供的測試文件，本身不會指出誰是把產品投入日本市場的責任方。',
@@ -14718,7 +14718,7 @@ export const knowledgeContent = {
         description: '歐盟電池護照將於 2027 年 2 月 18 日上路，卻不是所有充電電池都適用。行動電源買家要先分清電池類別，再核對 QR code 後方的資料。',
         imageAlt: '手機透過線材連接可攜式行動電源，作為歐盟電池護照查核文章的編輯用圖片。',
         imageCaption: '手機連接行動電源的編輯用照片；不是 ZIMONAI 產品、客戶裝置、供應商樣品、合規文件、電池護照或測試紀錄。',
-        answer: '自 2027 年 2 月 18 日起，歐盟電池護照適用於電動車、LMT 及容量超過 2kWh 的工業電池。一般行動電源若密封、未逾 5 公斤且非專為工業用途設計，通常屬於可攜式電池，不在護照範圍；但同日起仍須有所有電池適用的 QR code，連結另一組法定資料。ZIMONAI 認為，買家應先核對精確型號、重量、瓦時數、用途與分類依據，再索取正確數位文件，避免用一個看似完整的「護照」回答錯法律問題。',
+        answer: '自 2027 年 2 月 18 日起，歐盟電池護照適用於電動車、LMT 及容量超過 2kWh 的工業電池。一般行動電源若密封、未逾 5 公斤且非專為工業用途設計，通常屬於可攜式電池，不在護照範圍；但同日起仍須有所有電池適用的 QR code，連結另一組法定資料。買家先記下完整型號、重量、瓦時數與用途，請供應商說明分類依據。確認適用的類別後，再看 QR Code 連到的資料是否正確。',
         takeaways: [
           '《歐盟電池法規》第 77 條把 2027 年 2 月 18 日的電池護照義務，限於電動車電池、LMT 電池與容量超過 2kWh 的工業電池。',
           '一般消費型行動電源多半依重量、密封狀態與設計用途歸入可攜式電池；實際產品仍要依完整規格判定，不能只看商品名稱。',
@@ -14833,7 +14833,7 @@ export const knowledgeContent = {
         description: '歐盟現行規則已涵蓋列名有線充電裝置與筆電，充電器本身的新生態設計要求則自 2028 年適用；買家需要兩套清楚分開的證據。',
         imageAlt: '大理石桌面上的 USB-C 接頭、線材與轉接器，用於說明歐盟通用充電器規則。',
         imageCaption: 'USB-C 線材與轉接器為編輯用照片；不是 ZIMONAI 的供應商、客戶、送測充電器、工廠、認證文件或歐盟符合性證據。',
-        answer: '歐盟「通用充電器」目前規範列名有線充電裝置的 USB-C 插孔、USB Power Delivery、分售選項與消費者標示；筆電已於 2026 年 4 月 28 日納入。這不會讓「USB-C」自動成為充電器合規證明：裝置端 RED 文件與包裝資訊，和充電器的安全、EMC、能效及 2028 年生態設計要求，仍是不同證據。買家應把裝置、充電器與線材完整型號，逐項對上功率、USB PD、包裝標示及 EU 符合性聲明。ZIMONAI 的判讀是，真正風險是把現行裝置規則、充電器規則與未生效要求混成一句「已符合」。',
+        answer: '供應商說「符合歐盟 USB-C 規定」，先問他指的是裝置、充電器，還是整套產品。歐盟通用充電器規定涵蓋指定有線充電裝置的 USB-C 插孔、USB Power Delivery、分售選項與消費者標示，筆電自 2026 年 4 月 28 日起也納入。採購時，請對照裝置、充電器與線材的完整型號、功率範圍、USB PD 和包裝圖示，確認歐盟符合性聲明與 RED 文件涵蓋哪款裝置。充電器的安全、EMC 和能效資料要另查，並把現行規定與 2028 年的生態設計要求分開。',
         takeaways: [
           '自 2026 年 4 月 28 日起，筆電也納入歐盟通用充電器要求；其他十二類可用有線充電的可攜裝置，已從 2024 年 12 月 28 日開始適用。',
           '適用裝置要有 USB Type-C 插孔；有線充電超過 5 V、3 A 或 15 W 時，必須支援 USB Power Delivery，其他快充協定也不能妨礙 USB PD 完整運作。',
@@ -14891,7 +14891,7 @@ export const knowledgeContent = {
         description: 'CCC 能支持列名充電器或電源適配器在中國市場的特定認證範圍；買家仍要核對證書、型號、製造商、工廠與各出口市場要求。',
         imageAlt: '大理石桌面上的白色雙圓腳電源適配器，用於說明中國 CCC 證書查核。',
         imageCaption: '電源適配器編輯用照片；不是 ZIMONAI 的供應商、客戶、工廠、證書、送測樣品或市場准入紀錄。',
-        answer: '有效的中國強制性產品認證（CCC）證書，能支持列名充電器或電源適配器在中國市場的特定認證範圍，前提是證書持有人、製造商、生產工廠、完整型號、額定值與即時狀態都和產品一致。它不是全球出口通行證；歐盟、美國、英國或其他市場仍有各自的法規與文件。對海外買家，ZIMONAI 的判讀是：CCC 可以是一筆有力的中國市場證據，但報價產品仍須對上精確型號與當期量產，銷往哪個市場，就要另外建立該市場的准入資料。',
+        answer: '有效的中國強制性產品認證（CCC）證書，能支持列名充電器或電源適配器在中國市場的特定認證範圍，前提是證書持有人、製造商、生產工廠、完整型號、額定值與即時狀態都和產品一致。它不是全球出口通行證；歐盟、美國、英國或其他市場仍有各自的法規與文件。海外買家請先核對報價單的完整型號和目前量產版本，再看是否落在 CCC 認證範圍內。銷往不同市場時，各地要求的准入文件還是要分開準備。',
         takeaways: [
           '國家認監委 2026 年 8 月更新的目錄仍將「電源」列為 0807、0907，電子產品及安全附件依 CNCA-C09-01:2023 執行。',
           '證書查核要看委託人、製造商、生產工廠、產品名稱、完整型號或系列、認證依據、發證機構、日期與目前狀態。',
@@ -15205,7 +15205,7 @@ export const knowledgeContent = {
         description: '聲明只有在型號、物料表版本與候選清單基準日都清楚時，才有可追溯價值；它不是 ECHA 核發的產品證書，也不會自動涵蓋後續換料。',
         imageAlt: '小型電路板上的電子零組件，用於說明 REACH 與 SVHC 文件核對。',
         imageCaption: '電子零組件編輯用照片；不是 ZIMONAI 客戶、供應商、充電器、工廠、查核樣品、實驗室結果或合規紀錄。',
-        answer: 'REACH／SVHC 聲明整理特定充電器的型號、物料表版本、候選清單日期與零件判定依據，形成可追溯的材料紀錄。REACH 第 33 條關注候選清單物質超過門檻時的資訊傳遞；「REACH compliant」這類籠統聲明並非 ECHA 產品證書，也不會涵蓋後續換料與其他義務。海外買家採購時，聲明要能連回當期物料表和零件證據才有決策價值；ZIMONAI 的判讀是，這類文件應作為材料查核的入口，而非整體合規的結案依據。',
+        answer: 'REACH／SVHC 聲明整理特定充電器的型號、物料表版本、候選清單日期與零件判定依據，形成可追溯的材料紀錄。REACH 第 33 條關注候選清單物質超過門檻時的資訊傳遞；「REACH compliant」這類籠統聲明並非 ECHA 產品證書，也不會涵蓋後續換料與其他義務。海外買家採購時，聲明要能連回當期物料表和零件證據才有決策價值。若供應商換過材料，請他指出新零件對應哪份上游資料。原本的聲明是否仍涵蓋目前版本，得看這些紀錄。',
         takeaways: [
           '先核對聲明所指的產品、出具法律主體、物料表版本與候選清單基準日，再閱讀合規結論。',
           '充電器是由多個物件組成的複合產品；0.1% w/w 門檻要套用到其中每個仍屬於「物品」的組成件，不能只拿整機重量稀釋。',
@@ -15262,7 +15262,7 @@ export const knowledgeContent = {
         description: '有效證書能支持所載組織在特定場所與範圍內運作品質管理系統，卻不能證明充電器已獲產品認證，也不能單獨確認誰生產報價型號。',
         imageAlt: '橘色背景上的寫字板與條紋核對單，用於說明 ISO 9001 工廠證據查核。',
         imageCaption: '核對單為編輯用照片；不是 ZimonAI 的供應商、客戶、工廠、稽核、ISO 證書或生產紀錄。',
-        answer: 'ISO 9001 證書記錄特定組織、場所與活動範圍內的品質管理系統，並以證書狀態和有效期間界定可採信的範圍。這項管理系統認證不等於充電器產品認證，也不會證明賣方擁有工廠，或本批訂單確實在受認證場所生產。海外買家應把證書持有人、營運地址與製造範圍，連回報價型號和近期生產紀錄；ZIMONAI 的判讀是，證書最適合用來檢驗供應商的管理主張，而不是替實際工廠身分背書。',
+        answer: 'ISO 9001 證書記錄特定組織、場所與活動範圍內的品質管理系統，並以證書狀態和有效期間界定可採信的範圍。這項管理系統認證不等於充電器產品認證，也不會證明賣方擁有工廠，或本批訂單確實在受認證場所生產。買家請先查證書是否仍有效，再比對持有人、廠址與製造範圍。若報價是總公司開的、實際由另一處工廠接單，就要再看能連到該廠和報價型號的近期生產紀錄。',
         takeaways: [
           '確認發證機構並查詢證書目前狀態；ISO 負責制定標準，本身不替企業發出 ISO 9001 證書。',
           '逐項核對組織名稱、統一社會信用代碼、註冊地址、證書涵蓋的營運地址與製造範圍，不能只看 ISO 標誌或公司名稱。',
@@ -15319,7 +15319,7 @@ export const knowledgeContent = {
         description: '測試報告可以支持列明樣品與材料的結果，但不能取代精確產品的技術文件、EU 符合性聲明與量產管制。',
         imageAlt: '電路板上電子元件與焊接部位的近景照片，用於說明 RoHS 證據查核。',
         imageCaption: '電路板為編輯用圖片；不是 ZimonAI 的供應商、客戶、工廠、充電器、送測樣品或合規紀錄。',
-        answer: 'RoHS 測試報告記錄指定樣品或均質材料的測試方法、受測物質與結果，讓買家了解這次檢測實際涵蓋的對象。報告上的 Passed 不會自動延伸到整台充電器、未送測材料或後續替代料，也不會取代適用豁免、技術文件、EU 符合性聲明與量產變更管制。海外買家應確認樣品、型號和材料都與當期物料表吻合；ZIMONAI 的判讀是，測試報告只是產品證據鏈中的一張快照，完整合規仍要回到產品與量產紀錄。',
+        answer: 'RoHS 測試報告記錄指定樣品或均質材料的測試方法、受測物質與結果，讓買家了解這次檢測實際涵蓋的對象。報告上的 Passed 不會自動延伸到整台充電器、未送測材料或後續替代料，也不會取代適用豁免、技術文件、EU 符合性聲明與量產變更管制。海外買家應確認樣品、型號和材料都與當期物料表吻合。先問送測後換過哪些材料，再看變更紀錄和補測資料。報告能說明當時的送測結果，現行量產版是否適用則要另查。',
         takeaways: [
           '先看送測樣品，而不是先看封面上的 Passed：產品／材料身分、型號、零件、顏色、方法、物質、結果與限值都要讀得到。',
           '把每個樣品連回報價型號當下的 BOM 與均質材料；一項材料通過，不能自行延伸到沒有送測的變體。',
@@ -15376,7 +15376,7 @@ export const knowledgeContent = {
         description: 'Safety Gate 收錄主管機關通報的危險產品與矯正措施；查無結果，不是對充電器、供應商或出貨批次的安全核准。',
         imageAlt: '大理石桌面上的電源適配器與 USB-C 線材，用於說明歐盟 Safety Gate 查核。',
         imageCaption: '電源適配器與線材為編輯用圖片；不是 ZimonAI 的供應商、客戶、查核、召回或產品安全證據。',
-        answer: 'Safety Gate 彙整歐盟會員國提交的危險產品通報與矯正措施，讓買家掌握特定型號、風險和後續處置。這套系統不是上市前核准或安全產品名單；搜尋沒有結果，只代表當次使用的名稱、型號與篩選條件未找到公開通報。海外買家遇到相符紀錄時，應立即核對型號與批次；ZIMONAI 的判讀是，Safety Gate 適合作為風險升級依據，空白結果仍須搭配產品和出貨證據。',
+        answer: 'Safety Gate 彙整歐盟會員國提交的危險產品通報與矯正措施，讓買家掌握特定型號、風險和後續處置。這套系統不是上市前核准或安全產品名單；搜尋沒有結果，只代表當次使用的名稱、型號與篩選條件未找到公開通報。如果查到外觀相似的產品，請先比對照片、型號與批號，再請供應商說明這批貨是否受影響。即使查無通報，仍需核對產品文件與出貨紀錄。',
         takeaways: [
           '查到相符通報時，把它視為必須立即核對型號與批次的官方市場後風險證據；不能直接延伸成該供應商所有產品都有同一問題。',
           '不要只輸入一種名稱；應比對通報編號、產品描述、品牌、Model／Type、照片、風險與採取措施。',
@@ -15432,7 +15432,7 @@ export const knowledgeContent = {
         description: 'CB 證書有助於申請各國認證，但買家仍要核對官方紀錄、精確型號、簽發機構與目的國要求。',
         imageAlt: '黃色背景上的白色電源適配器，用於說明 IECEE CB 證書查核。',
         imageCaption: '電源適配器為編輯用圖片；不是 ZimonAI 的供應商、客戶、實驗室、證書或市場准入證據。',
-        answer: 'IECEE CB 測試證書記錄選定樣品依特定標準完成的評估，可為後續申請目的國認證提供技術基礎。證書不含持續性的工廠監督，也不代表所有市場已自動准入；目的國仍可能另有國家差異、標誌、登錄或其他程序。海外買家應把現行官方狀態、精確型號、額定值、標準版本與簽發機構對回報價產品；ZIMONAI 的判讀是，CB 證書的價值在於協助走完目的國認證，而非充當全球通行證。',
+        answer: '先看報價單上的完整型號，連尾碼一起比對。銘牌上的額定電壓和電流，跟 IECEE CB 測試證書寫的一樣嗎？證書記錄的是特定樣品依哪個版本的標準接受評估，可用來申請目的國認證。買家還要查證書狀態、簽發機構，以及製造商和品牌的關係，再向當地認證機構確認還有哪些差異要補測、是否要另辦標誌或登錄。CB 不包含持續的工廠監督，光靠證書也看不出這批貨是否和受測樣品一致。',
         takeaways: [
           '用證書編號回到 IECEE 官方資料庫查詢，不要只看供應商寄來的 PDF、標誌或報告封面。',
           '逐項比對型號、額定值、品牌、製造商、標準版本與 National Differences，不能把同外殼或同系列直接視為受涵蓋。',
@@ -15488,7 +15488,7 @@ export const knowledgeContent = {
         description: 'USB PD 是供應商宣稱支援的技術；要證明 USB-IF 認證，還要找到精確產品紀錄，並把公司、型號與 TID 對起來。',
         imageAlt: '電源適配器旁的 USB-C 線材照片，用於說明 USB-IF 充電器紀錄核對。',
         imageCaption: '電源適配器與 USB-C 線材為編輯用圖片；不是 ZimonAI 的供應商、客戶、實驗室或認證證據。',
-        answer: 'USB-IF 認證會把通過適用測試程序的產品，以公司、型號、產品類別、認證日期與 TID 列入官方紀錄。報價中的「USB PD」、「USB-C」或「GaN」只是技術主張；這些字樣、晶片能力或相似外殼，都不等於精確產品已列名，也不涵蓋電氣安全和市場准入。海外買家應把官方紀錄對回報價型號、功率與連接埠配置；ZIMONAI 的判讀是，查核重點不在熱門標示，而在這款產品是否具有可追溯的認證身分。',
+        answer: 'USB-IF 認證會把通過適用測試程序的產品，以公司、型號、產品類別、認證日期與 TID 列入官方紀錄。報價中的「USB PD」、「USB-C」或「GaN」只是技術主張；這些字樣、晶片能力或相似外殼，都不等於精確產品已列名，也不涵蓋電氣安全和市場准入。海外買家應把官方紀錄對回報價型號、功率與連接埠配置。即使外觀一樣，若充電功率或連接埠數量不同，請供應商指出哪一筆認證紀錄涵蓋這個版本。',
         takeaways: [
           '先問清楚供應商是在宣稱支援 USB 規格，還是在宣稱取得 USB-IF 認證；兩者需要的證據不同。',
           '用精確產品與公司名稱查 USB-IF Product Search，並保存 TID、型號、類別、認證日期與查詢日期。',
@@ -15544,7 +15544,7 @@ export const knowledgeContent = {
         description: '歐盟經濟營運者的地址能幫助追溯產品，但它本身無法把中國賣方、精確型號與必要合規文件連起來。',
         imageAlt: '桌面上擺放的充電器照片，用於說明歐盟產品可追溯性。',
         imageCaption: '桌面上的充電器為編輯用圖片；不是 ZimonAI 的供應商、客戶、查核現場或合規紀錄。',
-        answer: '歐盟經濟營運者的名稱與地址，為適用產品提供歐盟境內可辨識的聯絡點，也是市場監管和索取文件的追溯入口。這項聯絡資料不會證明中國賣方就是製造商，也不替精確型號、EU 符合性聲明或每批出貨的符合性背書。海外買家應先確認聯絡方的法律角色，再連結中國賣方、製造商、歐盟營運者與產品文件；ZIMONAI 的判讀是，地址的價值在於建立責任鏈，而不是製造產品已獲歐盟認可的表象。',
+        answer: '歐盟經濟營運者的名稱與地址，為適用產品提供歐盟境內可辨識的聯絡點，也是市場監管和索取文件的追溯入口。這項聯絡資料不會證明中國賣方就是製造商，也不替精確型號、EU 符合性聲明或每批出貨的符合性背書。海外買家應先確認聯絡方的法律角色，再連結中國賣方、製造商、歐盟營運者與產品文件。看到地址，先問這個聯絡人能提供哪一款產品的文件、負責哪些事。地址本身無法證明產品已獲歐盟核准。',
         takeaways: [
           '先逐字記下產品、包裝或隨附文件上的歐盟聯絡資料，再確認它扮演的法律角色。',
           '製造商、歐盟進口商或授權代表要分開問，也要分開索取對應報價型號的文件。',
@@ -15597,7 +15597,7 @@ export const knowledgeContent = {
         description: '如何用中文企業名稱與統一社會信用代碼，核對合約、收款帳戶、營業執照與認證持有人。',
         imageAlt: '合約與鋼筆的近景照片，用於說明供應商法律主體查核。',
         imageCaption: '合約上的名稱，必須能連回登記主體與預計收款人，才有判讀價值。',
-        answer: '完整中文企業名稱、18 位統一社會信用代碼，是中國供應商法律主體的穩定識別基準，也能連回官方公示紀錄。登記資料只支持查詢當下可見的主體身分與狀態，不會證明該公司自有工廠、具備足夠產能，或一定履行下一筆訂單。海外買家付款前，應比對登記主體、合約方、發票方、銀行收款人與認證持有人；ZIMONAI 的判讀是，這項查核的重點不在名稱看起來一致，而在確認誰收款、誰負責。',
+        answer: '完整中文企業名稱、18 位統一社會信用代碼，是中國供應商法律主體的穩定識別基準，也能連回官方公示紀錄。登記資料只支持查詢當下可見的主體身分與狀態，不會證明該公司自有工廠、具備足夠產能，或一定履行下一筆訂單。海外買家付款前，應比對登記主體、合約方、發票方、銀行收款人與認證持有人。若合約方與收款人不同，付款前請對方書面說明兩者的關係，確認由誰收款、由誰履約。',
         takeaways: [
           '中文企業名稱要照營業執照保留原字，不要自行修成比較順眼的版本。',
           '搭配 18 位統一社會信用代碼，可降低同名與英文譯名造成的誤判。',
@@ -15651,7 +15651,7 @@ export const knowledgeContent = {
         description: 'FCC Certification 與 SDoC 是不同程序。先確認產品功能與適用路徑，再決定查不到 FCC ID 是否真的有問題。',
         imageAlt: '電子電路板微距照片，用於說明 FCC 設備授權查核。',
         imageCaption: '先看產品的射頻功能與適用程序，再看標誌或資料庫。',
-        answer: 'FCC 設備授權會依產品功能採用不同程序；Certification 程序形成可查詢的 FCC ID 紀錄，供應商符合性聲明（SDoC）則走另一條資料路徑。查不到 FCC ID 不會自動代表產品違規；即使找到有效授權，紀錄處理的仍是適用射頻要求，不延伸到電氣安全、工廠關係或出貨一致性。海外買家應先判斷適用程序，再核對申請人、精確型號、設備類別與公開附件；ZIMONAI 的判讀是，產品功能必須先於資料庫搜尋，才不會用錯路徑。',
+        answer: 'FCC 設備授權會依產品功能採用不同程序；Certification 程序形成可查詢的 FCC ID 紀錄，供應商符合性聲明（SDoC）則走另一條資料路徑。查不到 FCC ID 不會自動代表產品違規；即使找到有效授權，紀錄處理的仍是適用射頻要求，不延伸到電氣安全、工廠關係或出貨一致性。海外買家應先判斷適用程序，再核對申請人、精確型號、設備類別與公開附件。請先確認這款產品有哪些無線功能，再決定該查哪種授權資料，避免把查不到 FCC ID 直接解讀成不合規。',
         takeaways: [
           '還沒確定適用程序以前，不要把「查不到 FCC ID」直接寫成不合格。',
           '供應商若提供 FCC ID，要繼續核對申請人、產品代碼、型號證據與功能描述。',
@@ -15705,7 +15705,7 @@ export const knowledgeContent = {
         description: '如何使用 UL Product iQ 核對供應商的 UL 主張，避免把真實檔案號誤當成所有型號都受涵蓋。',
         imageAlt: '手持多孔電源適配器的照片，用於說明 UL 檔案查核。',
         imageCaption: '外殼相似的產品可能有不同電氣版本，認證範圍仍要回到實際型號。',
-        answer: 'UL 檔案號或識別碼能讓買家回到 UL Product iQ，核對認證持有人、產品類別、型號與標誌適用地區。真實檔案不會自動涵蓋共用外殼下的不同瓦數、插腳、電路板或安全元件，也不證明目前賣方與檔案持有人具有授權關係。海外買家應把供應商、認證持有人、產品類別與精確型號連成完整關係；ZIMONAI 的判讀是，UL 查核的重點不在檔案真假，而在報價產品是否確實落在紀錄範圍內。',
+        answer: 'UL 檔案號或識別碼能讓買家回到 UL Product iQ，核對認證持有人、產品類別、型號與標誌適用地區。真實檔案不會自動涵蓋共用外殼下的不同瓦數、插腳、電路板或安全元件，也不證明目前賣方與檔案持有人具有授權關係。海外買家應把供應商、認證持有人、產品類別與精確型號連成完整關係。如果檔案是真的，型號尾碼或額定值卻不同，請供應商指出紀錄中哪一項涵蓋報價產品。',
         takeaways: [
           '優先查 UL 官方資料庫，不要只看供應商寄來的證書 PDF。',
           '比對精確型號、電氣額定值與產品類別，不只比公司名稱。',
@@ -15759,7 +15759,7 @@ export const knowledgeContent = {
         description: '供應商說電源適配器「有 CE」時，買家應索取哪些聲明、型號與技術證據。',
         imageAlt: '藍色背景上的歐規雙圓腳電源適配器，用於說明 CE 文件查核。',
         imageCaption: 'CE 標誌是文件查核的起點，不代表有某個歐盟中央機構核准產品。',
-        answer: 'CE 標誌是製造商完成適用的歐盟符合性程序後，對產品符合相關要求作出的聲明；核心文件：EU Declaration of Conformity。歐盟沒有中央機構核發通用的「CE 證書」；標誌、實驗室報告或自願性證書，也不會取代精確型號的技術文件與量產管制。海外買家應把製造商、型號、額定值、適用法規和簽署資料連回產品證據；ZIMONAI 的判讀是，CE 查核重點在文件的法律角色與產品連結，而不是外觀多正式。',
+        answer: 'CE 標誌是製造商完成適用的歐盟符合性程序後，對產品符合相關要求作出的聲明；核心文件：EU Declaration of Conformity。歐盟沒有中央機構核發通用的「CE 證書」；標誌、實驗室報告或自願性證書，也不會取代精確型號的技術文件與量產管制。海外買家應把製造商、型號、額定值、適用法規和簽署資料連回產品證據。先看聲明由誰簽署、涵蓋哪個型號。測試報告和符合性聲明的用途不同，不能只看封面就當成同一種文件。',
         takeaways: [
           '索取精確型號與製造商對應的 EU Declaration of Conformity。',
           '核對法規、標準、日期、簽署人與產品識別資料。',
@@ -15814,7 +15814,7 @@ export const knowledgeContent = {
         description: 'UN 38.3 鋰電池測試摘要應有哪些欄位，以及如何把文件連回實際行動電源型號。',
         imageAlt: '白色行動電源與線材照片，用於說明 UN 38.3 運輸文件查核。',
         imageCaption: '運輸證據必須跟著產品內部的電池種類、型號與瓦時數。',
-        answer: 'UN 38.3 測試摘要記錄特定鋰電芯或電池類型的運輸測試資料，包括製造商、實驗室、電池型號、瓦時數、報告資訊與測試結果。這份摘要的證據範圍停在受測電池類型，不延伸到標示容量、循環壽命、電氣安全或本批出貨品質。海外買家應把摘要中的電池型號與瓦時數，連回報價行動電源的當批內部配置；ZIMONAI 的判讀是，真實文件若對不上實際電池，仍不足以支援這筆採購的運輸判斷。',
+        answer: 'UN 38.3 測試摘要會列出接受運輸測試的鋰電芯或電池型號。海外買家拿到文件後，先核對摘要上的電池型號與瓦時數，看看是否與這批行動電源的用料一致。就算商品名稱沒變，工廠也可能換過電池。若供應商換了電池，請他提供相應的測試摘要，並在出貨文件上註明實際使用的電池型號。通過運輸測試，不能證明標示容量、循環壽命、電氣安全或整批產品的品質。',
         takeaways: [
           '測試摘要不是一張只有「UN 38.3」字樣的通用證書圖片。',
           '型號與瓦時數，是把摘要連回行動電源的重要欄位。',
@@ -15824,7 +15824,7 @@ export const knowledgeContent = {
           {
             title: '官方測試摘要應包含哪些內容',
             paragraphs: [
-              '第 38.3.5 節列出測試摘要應提供的資訊，包括電芯、電池或產品製造商、聯絡資料、測試實驗室、唯一報告編號、報告日期、電池描述、測試與結果、採用的手冊修訂版，以及用來確認資訊有效性的簽署。',
+              '依聯合國《試驗和標準手冊》第八版第 38.3.5 節，請核對製造商及實驗室的名稱與聯絡資料、報告編號與日期、電池規格、測試項目及結果。摘要也要列出採用的手冊版本、適用的修正案，以及負責人的姓名與職稱。若涉及組裝電池，還要核對適用的測試條文。',
               '其中電池描述至少要包含電池種類、重量、瓦時額定值或鋰含量、外觀描述與型號。買家正是靠這些欄位，判斷文件是否屬於正在採購的產品。'
             ]
           },
@@ -15840,14 +15840,14 @@ export const knowledgeContent = {
               '唯一報告編號與報告日期',
               '電池種類、重量與瓦時數',
               '外觀描述與型號',
-              '測試項目、結果、手冊版本與簽署'
+              '測試項目與結果、手冊版本與修正案、負責人的姓名與職稱'
             ]
           },
           {
             title: '要求提供，不等於每一箱貨都要附一份',
             paragraphs: [
-              '聯合國相關說明指出，測試摘要應可提供，但並非設計成每次出貨都必須隨貨附上的文件。買家、貨代或其他有合理需求的單位，都可以提出要求。',
-              '建議把摘要和產品規格、運輸資料放在同一個案件檔案裡。如果供應商無法把摘要連回實際電池，應先補齊文件關係，再拿它做物流判斷。'
+              '以空運為例，國際航空運輸協會（IATA）在 2026 年指引中說明，製造商與後續經銷商須讓相關人員能取得測試摘要，例如提供文件連結。這不代表每箱貨都要附一份紙本。',
+              '把摘要、訂單規格和運輸文件放在一起。若看不出這批貨用哪款電池，請供應商以書面確認。特定航線是否另需文件，再向承運人確認。'
             ]
           }
         ],
@@ -15869,7 +15869,7 @@ export const knowledgeContent = {
         description: '把 Anatel 核准資料連回手機充電器的精確型號、額定值與製造商。第 5155 號法令界定適用範圍，外觀標誌不等於出貨身分證明。',
         imageAlt: '灰色桌面上的白色 USB 手機充電器與線材，作為通用編輯示意照片。',
         imageCaption: '通用充電器示意照片，不代表照片中的產品已取得 Anatel 核准，也不是巴西市場准入證據。',
-        answer: 'Anatel 第 5155 號法令的附件自 2024 年 10 月 14 日起強制適用於特定交流／直流手機充電器、感應式充電器與專供供電的 USB 介面；電視、電腦等設備設計內建的 USB 埠不在這項要求範圍。買家應把 Anatel 核准號及證書連回報價中的精確型號、額定值、製造商與宣稱的系列關係，因為相似外殼或另一變體的真實證書都無法識別眼前這款產品。對海外採購而言，這會影響巴西市場規劃與 OEM 變更管理；ZIMONAI 的判讀是，型號身分鏈比標誌或文件標題更值得優先核對。',
+        answer: 'Anatel 第 5155 號法令的附件自 2024 年 10 月 14 日起強制適用於特定交流／直流手機充電器、感應式充電器與專供供電的 USB 介面；電視、電腦等設備設計內建的 USB 埠不在這項要求範圍。買家應把 Anatel 核准號及證書連回報價中的精確型號、額定值、製造商與宣稱的系列關係，因為相似外殼或另一變體的真實證書都無法識別眼前這款產品。對海外採購而言，這會影響巴西市場規劃與 OEM 變更管理。先核對登錄紀錄、標籤與訂單上的完整型號，才能判斷 Anatel 標誌是否用在正確的產品上。',
         takeaways: [
           '第 5155 號法令列出特定手機充電器類型，包括交流插座與車用直流充電器、感應式充電器及專供供電的 USB 介面。',
           '核准資料與證書須能對上報價型號、額定值、製造商及實際產品配置。',
@@ -16007,7 +16007,7 @@ export const knowledgeContent = {
       published: '发布日期',
       updated: '更新日期',
       readTime: '阅读时间',
-      quickAnswer: '总结',
+      quickAnswer: '核查要点',
       buyerChecklist: '买家核对清单',
       limits: '这些证据不能证明什么',
       sources: '资料来源与核查依据',
@@ -16075,7 +16075,7 @@ export const knowledgeContent = {
         "description": "同样是 C7 线组，插座一端的插头可能不同。用两款原厂料号说明怎样核对插头和认证记录。",
         "imageAlt": "四种电源线连接器握在手中，后方是两孔的 C7，右侧是三孔的 C5。",
         "imageCaption": "Hayden Schiff 于 2025 年 9 月 14 日拍摄。后方的八字形连接器为 C7。照片通过 Wikimedia Commons 按 CC BY 4.0 授权使用，做了等比缩放、压缩和版面裁切，仅用于说明接口外形。",
-        "answer": "供应商报价里的 C7，说明的是电源线插入适配器的一端。SCHURTER 的同一款 C8 输入插座可搭配多个 C7 线组料号，其中有欧规插头版本，也有美规插头版本 [[source:3]][[source:4]][[source:5]]。对采购方来说，订单只写 C7，目的地需要的插头和整套线组的认证范围依然没有落实。ZIMONAI 的判断是，按市场把线组单列为可追溯料号，验货人员才有依据识别错装或未经确认的替代料。",
+        "answer": "供应商报价里的 C7，说明的是电源线插入适配器的一端。SCHURTER 的同一款 C8 输入插座可搭配多个 C7 线组料号，其中有欧规插头版本，也有美规插头版本 [[source:3]][[source:4]][[source:5]]。对采购方来说，订单只写 C7，目的地需要的插头和整套线组的认证范围依然没有落实。建议按销售地区把线组单独列在订单上，注明料号并附上两端照片。收货时按料号对照实物，才容易发现装错插头或未经确认的替换。",
         "takeaways": [
           "C7 指线端连接器，配对的设备输入插座是 C8。",
           "设备端相同的两条线可以使用不同的电源插头。",
@@ -16121,7 +16121,7 @@ export const knowledgeContent = {
         "description": "明纬在同一份规格书列出两项 MTBF。了解采购怎样核对预计方法，再用试验和退货记录判断交付产品。",
         "imageAlt": "白色 LG 桌面电源适配器及其铭牌，旁边是连接线和直角直流插头。",
         "imageCaption": "Dinkun Chen 于 2022 年 8 月拍摄的 LG PA-1650-43 电源适配器。照片来自 Wikimedia Commons，按 CC BY-SA 4.0 许可缩放、压缩和裁剪，用于说明桌面适配器的形态。图中产品与正文引用的明纬系列不同。",
-        "answer": "电源适配器规格书中的 MTBF 指平均故障间隔，常用于表示可靠性预计。明纬在 GST60A 规格书的同一行给出两项结果，分别标明所用方法 [[source:1]]。这些小时数依赖计算假设。估计单台设备能用多久，则需要与使用条件相符的寿命数据。采购方若要给供应商报价排序，首先得确认条件是否一致。ZIMONAI 的编辑判断是，预计值适合用于方案筛选，下单前则要核对同一硬件版本的试验或使用数据。",
+        "answer": "电源适配器规格书中的 MTBF 指平均故障间隔，常用于表示可靠性预计。明纬在 GST60A 规格书的同一行给出两项结果，分别标明所用方法 [[source:1]]。这些小时数依赖计算假设。估计单台设备能用多久，则需要与使用条件相符的寿命数据。采购方若要给供应商报价排序，首先得确认条件是否一致。预计值适合用来筛选设计方案。下单前先核对试验样机和报价产品的硬件版本，再查看该版本的测试数据或实际使用记录。",
         "takeaways": [
           "比较两项小时数前，先核对预计方法和使用条件。",
           "规格书写的最低小时数，不等于单台设备的寿命承诺。",
@@ -16216,7 +16216,7 @@ export const knowledgeContent = {
   "description": "电网调整率、负载调整率与电压容差并非同一指标。通过明纬适配器规格，了解采购比较中应保留的定义、负载区间和测量位置。",
   "imageAlt": "暖黄色背景前的一只白色插墙式电源适配器。",
   "imageCaption": "真实照片由 Fortal Fototeca 于 2022 年拍摄，经 Pexels 提供，依据 Pexels License 使用。画面仅作适配器类别示意，不是 GST25A 产品、电压测试或 ZIMONAI 项目记录。图片仅作等比例缩放、压缩和版面裁切。",
-  "answer": "电网调整率和负载调整率，说明电源在输入电压或负载发生变化时，输出电压会有多大变化 [[source:2]]。明纬 GST25A 规格中的电压容差，已将这两项影响与初始设定容差纳入，但这一约定有相应的适用条件 [[source:1]]。对海外采购方而言，厘清包含关系有助于避免重复计算，也能让不同报价的比较更有依据。ZIMONAI 的编辑判断是，采购要求应明确电压在哪个位置、哪些条件下满足什么范围，再用对应记录支持，而不宜只按百分比大小排序。",
+  "answer": "电网调整率和负载调整率，说明电源在输入电压或负载发生变化时，输出电压会有多大变化 [[source:2]]。明纬 GST25A 规格中的电压容差，已将这两项影响与初始设定容差纳入，但这一约定有相应的适用条件 [[source:1]]。对海外采购方而言，厘清包含关系有助于避免重复计算，也能让不同报价的比较更有依据。先在采购要求中写清楚测量位置、使用条件和允许的电压范围，再向供应商索取对应的实测数据。不同条件下得出的百分比不宜直接比较。",
   "takeaways": [
     "电网调整率改变输入电压，负载调整率改变负载；比较时保留各自的固定条件。",
     "总容差可能已包含分项影响，先看定义再决定如何计算。",
@@ -16318,7 +16318,7 @@ export const knowledgeContent = {
   "description": "保持时间需要结合输入电压、负载和输出限值理解。通过原厂 10 毫秒规格，区分电源参数与设备在短时断电中的实际表现。",
   "imageAlt": "暖黄色背景前的一只白色插墙式电源适配器。",
   "imageCaption": "真实产品照片由 Fortal Fototeca 于 2022 年拍摄，经 Pexels 提供，按 Pexels 许可使用。图片仅说明产品类别，不是 VER24、断电测试记录或 ZIMONAI 项目。已按比例缩放、压缩并作版面裁切。",
-  "answer": "保持时间用于描述输入供电消失后，电源输出能够维持的时间。XP Power 为 VER24 系列标注的条件是满载、100 VAC，最小值为 10 毫秒 [[source:1]]。这项参数针对电源在指定条件下的表现，整机是否继续工作还需要应用层面的验证。对海外买家来说，完整保留测试条件，有助于避免把不同口径的报价直接排序。ZIMONAI 的编辑判断是，采购应先明确断电期间设备需要保持什么行为，再把中断时长和输出限值写进验收要求，数字才有实际用途。",
+  "answer": "保持时间用于描述输入供电消失后，电源输出能够维持的时间。XP Power 为 VER24 系列标注的条件是满载、100 VAC，最小值为 10 毫秒 [[source:1]]。这项参数针对电源在指定条件下的表现，整机是否继续工作还需要应用层面的验证。对海外买家来说，完整保留测试条件，有助于避免把不同口径的报价直接排序。采购时先明确短时断电期间设备要维持哪些功能，再把中断时长和输出限值写进验收要求。这样才能判断规格书上的毫秒数能否满足实际需要。",
   "takeaways": [
     "最小值和典型值应分清，输入电压及负载条件也应保留。",
     "电源输出符合规格，不等于整机在中断期间持续工作。",
@@ -16420,7 +16420,7 @@ export const knowledgeContent = {
   "description": "读懂电源适配器输入浪涌电流的电压、温度和冷启动限定，并将重新上电需求纳入采购记录，避免只按峰值大小比较型号。",
   "imageAlt": "白色插墙式电源适配器置于黄色背景前，金属插脚清晰可见。",
   "imageCaption": "产品类别示意照片，摄影者为 Fortal Fototeca，来源为 Pexels。画面不是本文讨论的 VER24、电流测试或 ZIMONAI 核查现场；保留既有缩放与压缩，仅进行版面裁切。",
-  "answer": "适配器的输入浪涌电流，指接通电源时短暂出现的电流需求，与稳定工作时的输入电流应分别理解 [[source:2]]。规格中的冷启动数值需要结合条件阅读，XP Power 的 VER24 表格便注明了输入电压和温度 [[source:1]]。对于海外采购团队，这些限定关系到型号比较是否公平，也关系到设备重新上电的需求是否得到覆盖。ZIMONAI 的编辑判断是，采购文件应先明确启动场景，再把峰值和相应证据对应起来，单独一个安培数不足以支撑选型。",
+  "answer": "适配器的输入浪涌电流，指接通电源时短暂出现的电流需求，与稳定工作时的输入电流应分别理解 [[source:2]]。规格中的冷启动数值需要结合条件阅读，XP Power 的 VER24 表格便注明了输入电压和温度 [[source:1]]。对于海外采购团队，这些限定关系到型号比较是否公平，也关系到设备重新上电的需求是否得到覆盖。先写明要验证的启动场景，再请供应商提供报价型号在该条件下的电流记录。这样比较峰值，才不会把测试条件的差异误认为产品性能的差异。",
   "takeaways": [
     "启动峰值、正常输入电流和输出电流属于不同信息。",
     "比较数据时，保留电压、温度及冷启动限定。",
@@ -16521,7 +16521,7 @@ export const knowledgeContent = {
   "description": "通过原厂规格书中的降额曲线，厘清额定功率、环境温度、输入电压及散热条件的关系，让适配器采购要求对应实际使用场景。",
   "imageAlt": "黄色背景中放置着白色插墙式电源适配器，金属插脚清晰可见。",
   "imageCaption": "产品类别示意照片，摄影者为 Fortal Fototeca，来源为 Pexels。图中产品并非文中举例的 GST120A，也不代表温度测试、供应商核查现场或 ZIMONAI 设施；仅作尺寸调整、压缩和版面裁切。",
-  "answer": "电源适配器的降额曲线，用来说明不同使用条件下的输出功率。规格书中的工作温度范围要结合输入电压和散热条件理解，不能把温度上限当作始终满功率运行的承诺 [[source:1]][[source:2]]。海外买家据此明确实际安装环境与连续输出需求，才能判断报价中的额定值是否适合项目。ZIMONAI 的判断是，先确定工作点，再审阅型号及支持文件，能为选型和替代方案提供清楚依据。",
+  "answer": "电源适配器的降额曲线，用来说明不同使用条件下的输出功率。规格书中的工作温度范围要结合输入电压和散热条件理解，不能把温度上限当作始终满功率运行的承诺 [[source:1]][[source:2]]。海外买家据此明确实际安装环境与连续输出需求，才能判断报价中的额定值是否适合项目。先确定设备实际工作温度下需要的输出功率。如果供应商提出替代型号，请对照两款产品相同配置下的降额曲线和测试记录，再决定是否接受。",
   "takeaways": [
     "查看降额曲线时，同时确认温度、输入电压与散热条件。",
     "环境温度、外壳温度和保护动作，应分别审阅。",
@@ -16624,7 +16624,7 @@ export const knowledgeContent = {
   "description": "比较充电器纹波报告，先核对测量定义、带宽、探头连接和测试点，再对齐输出模式与负载。避免把不同条件下的读数直接排名。",
   "imageAlt": "一台数字示波器显示信号波形及频谱，旁边是控制旋钮，面板下部排列着输入接口。",
   "imageCaption": "仪器示意照片：Modern Digital Oscilloscope，由 Wilson Monse 摄于 2023 年 4 月 28 日。屏幕内容并非充电器纹波测试。本图仅调整尺寸、压缩并按版面裁切，继续采用 CC BY-SA 4.0 许可；不代表 ZIMONAI 设施或核查现场。",
-  "answer": "输出纹波报告记录电源在给定条件下的输出电压细小变化，为比较电气表现提供依据。探头连接、测量带宽和测试点都会影响结果，单独的毫伏读数并未交代完整条件 [[source:1]][[source:2]]。海外买家选购充电器时，统一测量定义与工作状态，才能把样品差异放在同一基础上讨论。ZIMONAI 的判断是，先约定方法，再把波形、型号、输出模式和验收要求对应起来，比围绕一个较低数值议价，更有助于减少交付后的分歧。",
+  "answer": "输出纹波报告记录电源在给定条件下的输出电压细小变化，为比较电气表现提供依据。探头连接、测量带宽和测试点都会影响结果，单独的毫伏读数并未交代完整条件 [[source:1]][[source:2]]。海外买家选购充电器时，统一测量定义与工作状态，才能把样品差异放在同一基础上讨论。采购时先约定测量方法和验收限值，再请供应商在波形图上标明型号与输出模式。验收出现分歧时，双方就能按同一条件复测。",
   "takeaways": [
     "峰峰值和有效值采用不同定义，比较时应先统一口径。",
     "带宽、滤波、探头连接及测量位置都会影响报告的可比性。",
@@ -16731,7 +16731,7 @@ export const knowledgeContent = {
     "checklist": "采购核对清单",
     "limits": "适用范围"
   },
-  "answer": "充电器耐压记录描述绝缘在特定电气条件下接受测试的结果 [[source:1]]。一次通过对应具体的受测配置和程序，不能据此包办整机安全评价或确认全部出货产品都已受测。海外采购要判断这份记录是否支持订单要求，首先需要读懂这些条件。ZIMONAI 认为，审核的重点是方法、判定准则和受测产品能否相互对应；将较高的测试电压直接理解为更可靠，反而容易忽略决定证据范围的关键差异。",
+  "answer": "充电器耐压记录描述绝缘在特定电气条件下接受测试的结果 [[source:1]]。一次通过对应具体的受测配置和程序，不能据此包办整机安全评价或确认全部出货产品都已受测。海外采购要判断这份记录是否支持订单要求，首先需要读懂这些条件。先查受测产品的编号，再把测试方法和判定准则与订单要求逐项对照。仅凭测试电压高低，采购人员很难判断这批产品是否通过了约定的测试。",
   "takeaways": [
     "先确认实际测试项目，避免把不同的电气结果混为一谈。",
     "测试方式、位置、时间及电流限值共同决定结果的含义。",
@@ -16833,7 +16833,7 @@ export const knowledgeContent = {
   "description": "外壳宣称采用 V-0 塑料，采购应怎样核对？从 UL 黄卡的牌号、颜色和最小厚度入手，追溯材料与交付零件的关系。",
   "imageAlt": "黄色背景前的白色电源适配器，塑料外壳和两根圆形插脚清晰可见。",
   "imageCaption": "产品外壳示意图，摄影：Fortal Fototeca／Pexels，拍摄日期为 2022 年 11 月 17 日。沿用依 Pexels 许可保存的真实照片，仅作等比例缩放和排版裁切。未核实图中产品的塑料牌号或燃烧等级，也不代表 ZIMONAI 的检测或项目。",
-  "answer": "UL 黄卡为塑料选材提供性能记录，燃烧分类对应明确的材料、厚度和颜色条件 [[source:1]]。V-0 属于规定试验条件下的材料表现，整台充电器的适用性需要结合成品另行评估 [[source:2]][[source:6]]。对海外采购而言，关键是把这份材料记录与订单外壳及实际投料联系起来。ZIMONAI 认为，V-0 声明只有落实到确定的用料规格和交付追溯记录，才便于买家判断供应商交来的零件是否有相应依据。",
+  "answer": "UL 黄卡为塑料选材提供性能记录，燃烧分类对应明确的材料、厚度和颜色条件 [[source:1]]。V-0 属于规定试验条件下的材料表现，整台充电器的适用性需要结合成品另行评估 [[source:2]][[source:6]]。对海外采购而言，关键是把这份材料记录与订单外壳及实际投料联系起来。请供应商提供这批外壳的投料记录。材料牌号相同，厚度或颜色却有差异时，还要看黄卡上的 V-0 等级是否适用。",
   "takeaways": [
     "核对完整材料牌号，并连同颜色、厚度和燃烧分类阅读。",
     "ALL 颜色认可能覆盖的范围，不等于加工厂可以随意加色母。",
@@ -16938,7 +16938,7 @@ export const knowledgeContent = {
     "checklist": "采购方核对清单",
     "limits": "证据边界"
   },
-  "answer": "IP 测试报告按照 IEC 60529 的分类，记录外壳在规定防尘或防水试验中的防护表现 [[source:1]][[source:3]]。结论针对送测配置，保护盖、连接器和附件等细节属于需要明确的范围 [[source:2]]。海外采购方选购移动电源时，应将这些条件与交付状态、实际用途联系起来。ZIMONAI 的判断是，报告、说明书和销售文案对使用状态的描述一致，才有助于形成明确的采购要求；脱离配置只展示等级，容易让防护声明超出已有证据。",
+  "answer": "IP 测试报告按照 IEC 60529 的分类，记录外壳在规定防尘或防水试验中的防护表现 [[source:1]][[source:3]]。结论针对送测配置，保护盖、连接器和附件等细节属于需要明确的范围 [[source:2]]。海外采购方选购移动电源时，应将这些条件与交付状态、实际用途联系起来。先对照报告、说明书和销售页面上的使用条件。如果测试时接口防护盖处于闭合状态，采购人员还应问清楚，连接充电线使用时的防护效果有什么依据。",
   "takeaways": [
     "比较 IP 声明前，先明确完整代码与测试条件。",
     "外壳、接口盖和随附配件应与送测配置对应。",
@@ -17039,7 +17039,7 @@ export const knowledgeContent = {
     "checklist": "采购方核对清单",
     "limits": "证据边界"
   },
-  "answer": "Cpk 报告把某项过程特性的测量结果与规格限进行比较，既考虑波动，也考虑均值偏离规格中心的影响。解释这一指标，需要过程保持稳定、统计模型适用；常用算法建立在正态分布假设之上 [[source:1]][[source:3]]。对采购充电器的海外买家而言，报告应说明结论对应的型号、测量条件和生产时段。ZIMONAI 的判断是，采购价值来自原始数据与订单要求之间可追溯的联系；脱离这些依据的高数值，容易被误读为整批货物已经获准放行。",
+  "answer": "Cpk 报告把某项过程特性的测量结果与规格限进行比较，既考虑波动，也考虑均值偏离规格中心的影响。解释这一指标，需要过程保持稳定、统计模型适用；常用算法建立在正态分布假设之上 [[source:1]][[source:3]]。对采购充电器的海外买家而言，报告应说明结论对应的型号、测量条件和生产时段。先查看计算 Cpk 所用的原始测量值，再核对规格上下限是否与订单一致。单项指标再高，也不能代替采购方对整批货物的验收。",
   "takeaways": [
     "Cpk 针对具体特性和规格限，不是充电器的综合质量评分。",
     "先确认过程随时间是否稳定，再讨论能力指数。",
@@ -17140,7 +17140,7 @@ export const knowledgeContent = {
     "checklist": "采购核对要点",
     "limits": "范围与证据边界"
   },
-  "answer": "充电器的老化记录用于说明产品在规定条件下运行的过程，为生产筛选提供资料。记录是否有用，取决于测试对象、运行条件及异常处理能否相互对应；累计时长本身还不足以支持使用寿命预测 [[source:1]][[source:3]]。对海外采购方来说，这些对应关系决定了报告能否用于审查本次交付，而不是只接受一个合格结论。ZIMONAI 的编辑判断是，能够追溯初次失败和后续复测的记录，比单独强调老化时间更有助于识别交付前尚未解决的问题。",
+  "answer": "充电器的老化记录用于说明产品在规定条件下运行的过程，为生产筛选提供资料。记录是否有用，取决于测试对象、运行条件及异常处理能否相互对应；累计时长本身还不足以支持使用寿命预测 [[source:1]][[source:3]]。对海外采购方来说，这些对应关系决定了报告能否用于审查本次交付，而不是只接受一个合格结论。发货前先查哪些产品首次测试没通过、问题如何处理、复测结果怎样。如果摘要上只有老化时长和合格章，请供应商补充首次测试和复测记录。",
   "takeaways": [
     "比较时长之前，先弄清测试方法和覆盖的产品。",
     "复测合格仍应保留原始异常及处理记录。",
@@ -17237,7 +17237,7 @@ export const knowledgeContent = {
   "description": "同一款移动电源为什么有两组 mAh？从小米 PLM13ZM 的原厂参数出发，说明额定输出、Wh 换算和采购验收条件，避免把容量比值误读为效率。",
   "imageAlt": "浅色木纹桌面上斜放着一块玫瑰金色的小米移动电源高配版。",
   "imageCaption": "OnionBulb 于 2024 年 8 月 20 日拍摄的小米移动电源高配版。仅作产品示意，并非 PLM13ZM 样机或 ZIMONAI 测试。图片经缩放、裁切，继续采用 CC BY-SA 4.0 许可。",
-  "answer": "移动电源的电芯容量描述内部储能，额定输出容量则对应 USB 端的指定条件。小米 PLM13ZM 手册给出的两组数据分别是 10,000 mAh／3.7 V 和 5,500 mAh／5.1 V、2.6 A，不能把二者之比当成实测效率。对于海外采购方，换算为 Wh 有助于比较能量，但额定数值仍须与测试条件一起使用。ZIMONAI 认为，把测量位置、负载和终止条件写进采购规格，才能将笼统的容量宣传变成双方可核验的交付要求。 [[source:1]][[source:2]]",
+  "answer": "移动电源的电芯容量描述内部储能，额定输出容量则对应 USB 端的指定条件。小米 PLM13ZM 手册给出的两组数据分别是 10,000 mAh／3.7 V 和 5,500 mAh／5.1 V、2.6 A，不能把二者之比当成实测效率。对于海外采购方，换算为 Wh 有助于比较能量，但额定数值仍须与测试条件一起使用。请在采购规格中写清承诺的容量、测量位置、负载和测试终止条件，这样双方才能按同一标准核验交付产品。 [[source:1]][[source:2]]",
   "takeaways": [
     "比较 mAh 前，先确认电压以及数值对应电芯还是 USB 输出端。",
     "这款产品的两项标称参数分别对应 37 Wh 和 28.05 Wh，计算结果不等于实测记录。",
@@ -17333,7 +17333,7 @@ export const knowledgeContent = {
   "description": "按端口组合核对输出上限，记录带载插拔前后的功率和短暂中断。",
   "imageAlt": "黑色 ADTEC 充电器正面有两个 USB-C 接口和一个 USB-A 接口。",
   "imageCaption": "ADTEC APD-V140AC2-BK 的接口实拍。摄影为 RuinDig / Yuki Uchida，来源为 Wikimedia Commons，采用 CC BY 4.0 许可。图片于 2026 年 11 月 9 日下载，经过等比缩放与压缩。功率数值见原厂手册。",
-  "answer": "多口 USB-C 充电器的功率分配表按端口组合列出输出上限。采购方可以据此判断两台设备同时接入时各用哪个口，铭牌上的最大功率则无法交代这些组合。表格给出的是厂家标称值，插拔另一台设备时原端口会不会掉电，还要对报价型号带载验证。ZIMONAI 的判断是，把各口最低输出、持续时间和允许的中断时长一起写入采购要求，才能用同一标准比较不同方案。",
+  "answer": "多口 USB-C 充电器的功率分配表按端口组合列出输出上限。采购方可以据此判断两台设备同时接入时各用哪个口，铭牌上的最大功率则无法交代这些组合。表格给出的是厂家标称值，插拔另一台设备时原端口会不会掉电，还要对报价型号带载验证。采购前先确定同时使用哪些接口，写明每个接口的最低持续输出、持续时间和允许中断的时长。验收时分别检查稳定输出和切换过程。",
   "takeaways": [
     "先找出需要使用的端口组合，再读每口的功率上限。",
     "协商值与实际输出要分开记录，两者对应同一组负载。",
@@ -17427,7 +17427,7 @@ export const knowledgeContent = {
   "description": "用电源适配器上的 R 字轨标识查询台湾 BSMI 证书，核对型号、证书状态和进口授权。",
   "imageAlt": "一只白色 USB 电源适配器，可见两个扁插脚和 USB 接口。",
   "imageCaption": "编辑配图为 Gregory Varnum 拍摄的实物照片，来源为 Wikimedia Commons，采用 CC BY-SA 4.0 许可。2026 年 11 月 7 日下载并重新压缩。照片展示适配器外观。",
-  "answer": "在台湾采用商品验证登录的电源适配器上，R 字轨标识为查询标准检验局的登记信息提供线索 [[source:1]][[source:2]]。查到证书后，仍需看实际订购的型号是否在登记范围内，并确认使用证书办理进口的主体。对海外采购来说，尤其要留意型号后缀和进口方的变化。证书与订单的对应关系也应留给收货人员核对。ZIMONAI 的编辑判断是，将铭牌照片、具体证书和进口安排一并归档，方便发现订单在哪个环节缺少证据。",
+  "answer": "在台湾采用商品验证登录的电源适配器上，R 字轨标识为查询标准检验局的登记信息提供线索 [[source:1]][[source:2]]。查到证书后，仍需看实际订购的型号是否在登记范围内，并确认使用证书办理进口的主体。对海外采购来说，尤其要留意型号后缀和进口方的变化。请把铭牌照片、证书型号和这次的进口方资料放在同一份收货清单中，方便验收人员逐项比对。如果涉及不同企业，请供应商补充能说明各方关系的文件。",
   "takeaways": [
     "把产品标识、登录字号和证书号码分开记录。官方证书查询页另设型号栏 [[source:1]][[source:2]]。",
     "先看证书当前状态及有效期，再找与所购型号对应的主型式或系列型式 [[source:2]]。",
@@ -17522,7 +17522,7 @@ export const knowledgeContent = {
   "description": "审核的是哪家工厂，整改是否经过验证？沿着场所、范围和 CAPR 阅读 SMETA 报告，分清社会责任审核与充电器产品质量。",
   "imageAlt": "夹板上的横线纸写着 To Do，背后是黄色桌面。",
   "imageCaption": "文件审阅示意照片：MART PRODUCTION／Pexels。2026 年 11 月 5 日下载缩小版本，再作 JPEG 压缩及版面裁切。图中为普通待办清单，并非 SMETA 报告、受审核工厂或 ZIMONAI 项目，也不表示背书。",
-  "answer": "SMETA 由 Sedex 制定，是评估工作场所条件的现场社会责任审核方法；Sedex 会员资格和完成审核均不属于认证 [[source:1]][[source:2]]。报告反映的是特定场所与范围，充电器安全和批量质量仍需各自的证据。海外买家使用这份资料时，应先建立它与订单实际生产工厂的联系。ZIMONAI 的编辑判断是，把工厂身份与整改进度合并审阅更有价值：供应商提出措施，与审核方验证关闭问题，代表不同的进展。",
+  "answer": "SMETA 由 Sedex 制定，是评估工作场所条件的现场社会责任审核方法；Sedex 会员资格和完成审核均不属于认证 [[source:1]][[source:2]]。报告反映的是特定场所与范围，充电器安全和批量质量仍需各自的证据。海外买家使用这份资料时，应先建立它与订单实际生产工厂的联系。先核实接受审核的工厂是否负责这笔订单，再查看整改记录。供应商提出整改措施只是第一步，还要看哪些问题已经由审核方核实并结案。",
   "takeaways": [
     "SMETA 方法不设通过或不通过结论；Sedex 会员记录并不等同于验厂报告 [[source:1]]。",
     "审核范围应落实到场所、时间和项目；四支柱审核在劳工、健康安全之外，还评估环境与商业道德 [[source:2]]。",
@@ -17618,7 +17618,7 @@ export const knowledgeContent = {
   "description": "DDP 报价怎样落到实际交付？围绕指定交货地点、进口清关、卸货费用和单证，梳理海外采购充电器时需要写明的安排。",
   "imageAlt": "深圳妈湾港堆放的集装箱旁，一辆红色卡车驶过港区道路，照片摄于 2020 年。",
   "imageCaption": "历史物流示意照片：Dinkun Chen，MAWAN PORT, SHENZHEN (4)，拍摄日期为 2020 年 12 月 12 日。沿用 2026 年 10 月 14 日下载的本地图片，11 月 3 日复核来源及许可。图片经过裁切、等比例缩小与 JPEG 压缩，照片和版面裁切继续适用 CC BY-SA 4.0。图中货物并未确认为 DDP 货物或充电器订单，也不代表海关查验、ZIMONAI 项目或摄影者认可。",
-  "answer": "DDP 是 Incoterms® 2020 中分配交货责任的规则：卖方将货物送至约定目的地，并承担进口清关及适用关税、税费 [[source:1]]。责任写进报价之后，还需要落实当地能够执行的进口安排，ICC 的指引也提醒卖方可能面临实际限制 [[source:2]]。对海外充电器买家而言，比较价格应以相同交货地点和明确分工为前提。ZIMONAI 的编辑判断是，把合同中的责任承诺与后续履行单证分开核对，并另行约定卸货、付款和产品验收，能够减少到货价比较中的遗漏。",
+  "answer": "DDP 是 Incoterms® 2020 中分配交货责任的规则：卖方将货物送至约定目的地，并承担进口清关及适用关税、税费 [[source:1]]。责任写进报价之后，还需要落实当地能够执行的进口安排，ICC 的指引也提醒卖方可能面临实际限制 [[source:2]]。对海外充电器买家而言，比较价格应以相同交货地点和明确分工为前提。比较两份到货报价时，先问清卸货、付款和验收条件。合同约定谁负责，实际又由谁办理，要分别看条款和履行单据。",
   "takeaways": [
     "写明指定交货地点及规则版本，DDP 的交付状态是到达车辆上准备卸货 [[source:1]][[source:4]]。",
     "卖方承担进口清关责任，但仍需核实当地手续和执行主体 [[source:1]][[source:2]]。",
@@ -17714,7 +17714,7 @@ export const knowledgeContent = {
   "description": "供应商原产品已有 Qi 证书，贴牌版本还需单独登记。梳理 Qi-ID、设计变更、证书链接和订单之间的对应关系。",
   "imageAlt": "Samsung 在柏林 IFA 2018 展出的圆形无线充电板，中心标有 Fast Charge。",
   "imageCaption": "资料照片：Matti Blume 摄，原题为 Samsung Wireless Charger Pad, IFA 2018, Berlin (P1070294)，拍摄日期为 2018 年 9 月 2 日。2026 年 11 月 1 日下载后裁切、等比例缩小并作 JPEG 压缩，照片及版式裁切继续采用 CC BY-SA 4.0。本文未核验图中产品的认证；它并非贴牌样品、本次出货或 ZIMONAI 项目。",
-  "answer": "WPC 的 Qi 登记用于识别获认证的无线充电产品及其品牌。针对技术一致、外形相同的贴牌变体，官方设有免重测的登记途径，但各变体仍需独立登记并获得自己的 Qi-ID [[source:1]][[source:2]]。海外采购据此应分别核对供应商原产品和拟售品牌版本，同时关注外壳、接口及表面材料变化。ZIMONAI 的编辑判断是，把品牌登记、确认设计和采购订单连起来，在批准包装前完成证据交接；登记所确认的产品身份，与整批货物的验收有不同范围。",
+  "answer": "WPC 的 Qi 登记用于识别获认证的无线充电产品及其品牌。针对技术一致、外形相同的贴牌变体，官方设有免重测的登记途径，但各变体仍需独立登记并获得自己的 Qi-ID [[source:1]][[source:2]]。海外采购据此应分别核对供应商原产品和拟售品牌版本，同时关注外壳、接口及表面材料变化。包装定稿前先核对登记品牌、型号、确认过的设计和采购订单。数据库记录可以说明登记的是哪款产品，整批货物是否符合要求仍需另行验收。",
   "takeaways": [
     "贴牌变体即使符合免重测条件，也要单独登记并取得 Qi-ID [[source:1]]。",
     "外壳形状、电源接口或充电器表面材料发生变化，属于 WPC 明列的重测情形 [[source:1]]。",
@@ -17815,7 +17815,7 @@ export const knowledgeContent = {
     "checklist": "确认线缆规格前",
     "limits": "本文适用范围"
   },
-  "answer": "USB-C 线缆通过功率及数据速率标识表达不同的能力，采购时需要分别阅读 [[source:1]]。USB-IF 的标识指南明确包含 240W 的 USB 2.0 线缆，高额定功率与较低数据速率并不矛盾 [[source:2]]。对采购充电器配套线缆的海外买家，关键是把两项需求写清，并与目标设备的用途对应。ZIMONAI 的编辑判断是，应确认一套有型号、长度及验收条件的线缆配置，避免让瓦数代替完整规格，也避免把线缆能力当成整机使用结果。",
+  "answer": "USB-C 线缆通过功率及数据速率标识表达不同的能力，采购时需要分别阅读 [[source:1]]。USB-IF 的标识指南明确包含 240W 的 USB 2.0 线缆，高额定功率与较低数据速率并不矛盾 [[source:2]]。对采购充电器配套线缆的海外买家，关键是把两项需求写清，并与目标设备的用途对应。先列出要连接的设备，再把线缆型号、长度、供电和数据传输要求写入采购规格。只看瓦数，既看不出传输能力，也无法判断整套设备的实际表现。",
   "takeaways": [
     "USB-IF 合规计划要求 C 对 C 线缆标注 60W 或 240W；该要求有明确的计划范围，不是对所有在售线缆作出结论 [[source:1]]。",
     "USB 2.0 Type-C 的 60W 和 240W 线缆，数据速率最高为 480Mbps [[source:2]]。",
@@ -17922,7 +17922,7 @@ export const knowledgeContent = {
           "checklist": "确认包装前逐项核对",
           "limits": "本文资料范围"
         },
-        "answer": "GTIN 为交易商品提供统一标识，Verified by GS1 可返回分配编号的企业，以及系统中已有的商品信息 [[source:1]]。登记企业与制造工厂各有不同角色，号码前缀也不代表原产地 [[source:2]][[source:3]]。对采购中国充电器的海外买家，查询的价值在于把包装信息连到采购订单，而不是直接认定供应商拥有工厂。ZIMONAI 的编辑判断是，应先建立编号、型号和交易主体的对应关系，再用生产资料说明由谁制造，避免把商品身份记录当成工厂证明。",
+        "answer": "GTIN 为交易商品提供统一标识，Verified by GS1 可返回分配编号的企业，以及系统中已有的商品信息 [[source:1]]。登记企业与制造工厂各有不同角色，号码前缀也不代表原产地 [[source:2]][[source:3]]。对采购中国充电器的海外买家，查询的价值在于把包装信息连到采购订单，而不是直接认定供应商拥有工厂。先把 GTIN 和型号对应到订单上的企业。如果卖家还声称产品由自家工厂生产，请再核对生产记录。商品条码本身证明不了由谁制造。",
         "takeaways": [
           "用完整 GTIN 核对企业和现有商品信息，号码前缀不表示制造地点 [[source:1]][[source:3]]。",
           "编号通常由品牌方分配，品牌方可能安排代工，也可能是进口商或零售商 [[source:2]]。",
@@ -18018,7 +18018,7 @@ export const knowledgeContent = {
         imageAlt: '深圳妈湾港集装箱堆场前的一辆红色卡车，后方排列着多层集装箱。',
         imageCaption: '深圳妈湾港物流资料照片，Dinkun Chen／Wikimedia Commons，摄于 2020 年 12 月 12 日，2026 年 10 月 14 日下载。沿用裁剪、等比缩放和 JPEG 压缩，并作版面裁剪；照片继续采用 CC BY-SA 4.0 许可，2026 年 10 月 26 日复核。不是欧盟海关查验、适用某份 BTI 的货物或 ZIMONAI 项目。',
         labels: { summary: '读者摘要', checklist: '采购核对清单', limits: '本文查阅范围' },
-        answer: '欧盟 BTI 是海关针对特定货物作出的税则归类决定，对海关和决定持有人具有约束力 [[source:1]]。适用关系取决于持有人及货物是否对应，公开数据库也不会展示全部保密信息 [[source:2]]。对海外采购方而言，供应商提供的税号或相似充电器记录，应继续与产品规格、本票申报资料核对。ZIMONAI 的编辑判断是，BTI 的实际价值在于形成可追溯的归类依据；文件真实存在，并不等于本次进口关系已经建立，也没有包办其他准入要求。',
+        answer: '欧盟 BTI 是海关针对特定货物作出的税则归类决定，对海关和决定持有人具有约束力 [[source:1]]。适用关系取决于持有人及货物是否对应，公开数据库也不会展示全部保密信息 [[source:2]]。海外采购方拿到供应商建议的税号后，请先查决定书写的是哪家企业、哪种货物，再对照产品规格和这批货的申报资料。两款充电器的外观相似，未必适用同一归类依据，其他进口要求也要单独核实。',
         takeaways: [
           '先识别决定持有人，再判断与本次进口的关系，不把公开记录当成通用许可。',
           '货物描述和佐证规格比外观相似更重要，型号名称不能代替完整比对。',
@@ -18090,7 +18090,7 @@ export const knowledgeContent = {
         description: '收到 PCN 后，按受影响料号、物料清单、整机评估和切换批次追踪变更。通知时限与元器件验证，不等于采购订单已经获准出货。',
         imageAlt: '实拍电源电路板，桌面上可见电容、变压器和金属散热片。',
         imageCaption: '电路板场景照片：Abolfazl Pahlavan／Pexels，2025 年 1 月拍摄。使用现有本地图片，2026 年 10 月 23 日复核来源及 Pexels 许可；仅等比例缩放和版面裁切。图片不是变更涉及的元器件、PCN 对照材料、充电器测试或 ZIMONAI 项目；最初下载日期没有记录。',
-        answer: '产品／工艺变更通知（PCN）负责说明元器件发生的变化及涉及料号；TI 列出的公开通知内容包括验证资料和计划出货时间 [[source:1]]。元器件层面的说明与整台充电器是否适用，属于不同层次的判断，收到通知也不等于买家已经批准。海外采购需要追踪料号在物料清单中的位置、整机评估结果，以及订单从旧配置转向新配置的安排。ZIMONAI 的编辑判断是，把上游通知、产品评审和批次追溯连接起来，比单独保存一份 PCN 更能说明交货状态。',
+        answer: '产品／工艺变更通知（PCN）负责说明元器件发生的变化及涉及料号；TI 列出的公开通知内容包括验证资料和计划出货时间 [[source:1]]。元器件层面的说明与整台充电器是否适用，属于不同层次的判断，收到通知也不等于买家已经批准。海外采购需要追踪料号在物料清单中的位置、整机评估结果，以及订单从旧配置转向新配置的安排。收到 PCN 后，先确认变更影响哪些型号，再查产品评审记录和首批使用新料的批号。收到通知不等于买家已同意变更或批准发货。',
         takeaways: [
           '核对完整料号和已批准的物料清单，同品牌或同封装不足以确定影响范围。',
           '分别管理回复、样品和导入时间，按实际通知与合同安排处理。',
@@ -18183,7 +18183,7 @@ export const knowledgeContent = {
         description: '原来的邮件链和盖章通知，不代表新的收款安排已经得到授权。分别核实联系渠道、合同主体与收款方关系，并留下变更审批依据。',
         imageAlt: '一支黑色笔横放在印有合同条款的纸张上，用于说明文件往来场景。',
         imageCaption: '文件场景示意照片，来源 Pixabay／Pexels，原始页面发布于 2016 年 12 月。沿用本地等比例缩图与版面裁切，2026 年 10 月 21 日复核来源和 Pexels 许可。画面不是供应商发票、银行证明、已核实的签名或 ZIMONAI 项目文件。',
-        answer: '收款账户变更通知的作用，是提出新的付款安排，而不是自动替换已经核准的供应商资料。FBI 的防范指引指出，犯罪者可能进入真实邮件往来，因此账户及付款流程的变化需要另行确认 [[source:1]]。对于海外采购，联系渠道核实之外，还要查清合同主体、订单与新收款方的关系；电话确认本身没有证明账户归属。ZIMONAI 的编辑判断是，把变更申请、独立确认和内部审批分别留档，才能判断一笔付款依赖哪些证据。',
+        answer: '收款账户变更通知的作用，是提出新的付款安排，而不是自动替换已经核准的供应商资料。FBI 的防范指引指出，犯罪者可能进入真实邮件往来，因此账户及付款流程的变化需要另行确认 [[source:1]]。对于海外采购，联系渠道核实之外，还要查清合同主体、订单与新收款方的关系；电话确认本身没有证明账户归属。变更申请、独立核实结果和内部审批记录应分别留存。付款前先逐项核对，确认每一步都有依据，避免把同一封邮件当成多次确认。',
         takeaways: [
           '邮件链、印章和附件提供的是待核实信息，不是收款授权的完整证据。',
           '用独立于变更通知的渠道联系供应商，记录实际确认的事项和依据。',
@@ -18279,7 +18279,7 @@ export const knowledgeContent = {
           "checklist": "买家核对清单",
           "limits": "证据边界"
         },
-        "answer": "校准证书说明的是某台仪器在规定条件下，示值与参考值之间的关系及测量不确定度，为测量结果提供支持 [[source:1]]。这类设备文件与充电器合格结论承担不同角色，计量溯源性还需要文件化的完整校准链 [[source:2]]。海外采购采用检验数据时，须把设备身份、使用量程和检验时段连在一起看。ZIMONAI 的编辑判断是，证书是否接得上实际检验，比一张新日期的封面或熟悉的实验室名称更有决策价值。",
+        "answer": "校准证书说明的是某台仪器在规定条件下，示值与参考值之间的关系及测量不确定度，为测量结果提供支持 [[source:1]]。这类设备文件与充电器合格结论承担不同角色，计量溯源性还需要文件化的完整校准链 [[source:2]]。采购人员拿到检验结果后，请先核对仪器编号，再看校准范围是否覆盖实际使用的量程，并对照校准和检验日期。同型号仪器可能有好几台，证书即使是最近出具的，也未必对应这次使用的设备。",
         "takeaways": [
           "核对执行检验的设备编号，再确认所用测量项目、量程和校准点。",
           "校准不等于调整，也不同于确认符合指定要求；合格判定须说明要求是什么 [[source:1]][[source:5]]。",
@@ -18370,7 +18370,7 @@ export const knowledgeContent = {
         imageAlt: '电子工作台上摆着数字万用表，背景可见显微镜和焊接工具。',
         imageCaption: 'IT services EU／Pexels 的电子工作台实拍，按 Pexels 许可用于编辑示意。2026 年 10 月 8 日下载，10 月 17 日复核许可；仅等比例缩放、JPEG 压缩和版面裁切。照片不展示 AQL 验货、充电器安全试验或 ZIMONAI 的场所、客户与供应商。',
         labels: { summary: '读者概要', checklist: '采购审核清单', limits: '证据边界' },
-        answer: 'AQL 抽样检验以约定的样本和判定规则，支持对特定批次作出接收决定，其用途并非逐台认证或测定整批货的精确不良率 [[source:1]]。海外买家拿到报告后，真正需要衔接的是抽样方案、已检项目和最终交付批次。ZIMONAI 的编辑判断是，一份有价值的合格报告应当让接收决定可以追溯；相比单独展示 AQL 数字，说明样本来自哪批货、查了哪些要求，更能减少采购交接中的误读。',
+        answer: 'AQL 抽样检验以约定的样本和判定规则，支持对特定批次作出接收决定，其用途并非逐台认证或测定整批货的精确不良率 [[source:1]]。海外买家拿到报告后，真正需要衔接的是抽样方案、已检项目和最终交付批次。建议采购人员从装箱单上的批号查起，确认抽检样品来自哪批货、按什么条件判定合格。样品和交付批次对不上，单看 AQL 数值就无法判断能否收货。',
         takeaways: [
           'AQL 用于抽样制度，不等于供应商承诺每批货的不良百分比 [[source:2]]。',
           '样本量、计数口径及接收条件缺一项，判定就难以复核 [[source:3]][[source:5]]。',
@@ -18460,7 +18460,7 @@ export const knowledgeContent = {
         imageAlt: '深圳妈湾港堆场入口的一辆红色集装箱卡车，周围是层叠的集装箱。',
         imageCaption: 'Dinkun Chen 于 2020 年 12 月 12 日拍摄的深圳妈湾港资料照片，下载于 2026 年 10 月 14 日。按 CC BY-SA 4.0 许可裁剪、缩放、JPEG 压缩及版面裁剪，未使用生成式编辑。仅作物流背景，不是 AEO 认证现场、所摄企业的信用证明或 ZIMONAI 客户及供应商场地。',
         labels: { summary: '读者摘要', checklist: '采购证据核对清单', limits: '研究限制' },
-        answer: '中国 AEO 是海关企业信用管理制度中的认证身份，2026 年 4 月 1 日起施行的新规将高级认证企业和认证企业都纳入 AEO [[source:1]]。企业证书针对持有人的海关身份，充电器型号是否符合销售地要求属于另一套产品证据。海外买家需要核对当前等级与实际出口主体，产品文件和工厂信息仍应单独建立关联。ZIMONAI 的编辑判断是，只有把证书持有人、现行状态和订单角色对应起来，AEO 资料才对采购决策有具体价值。',
+        answer: '中国 AEO 是海关企业信用管理制度中的认证身份，2026 年 4 月 1 日起施行的新规将高级认证企业和认证企业都纳入 AEO [[source:1]]。企业证书针对持有人的海关身份，充电器型号是否符合销售地要求属于另一套产品证据。海外买家需要核对当前等级与实际出口主体，产品文件和工厂信息仍应单独建立关联。采购人员应先核实 AEO 证书持有人和当前状态，再确认这家企业在订单里承担的具体工作。这样才能看出这份海关记录对本次交易有多大参考价值。',
         takeaways: [
           '新规的两个认证等级都属于 AEO；常规企业并非通过企业认证的结论 [[source:1]][[source:2]]。',
           '企业与分支机构分别办理海关登记或备案时，其信用等级分开认定 [[source:3]]。',
@@ -18542,7 +18542,7 @@ export const knowledgeContent = {
         imageAlt: '黑色移动电源通过橙色连接线给木桌上的手机充电。',
         imageCaption: '编辑用真实照片，摄影师 Eleonora Vokueva，来自 Pexels，按 Pexels License 使用；2026 年 10 月 12 日下载，仅等比例缩放、压缩及版面裁剪。它不是获准空运的包装、测试电池或 ZIMONAI 客户产品，手机屏幕读数也不能证明移动电源的荷电状态。',
         labels: { summary: '读者摘要', checklist: '采购交接核对清单', limits: '适用范围与证据边界' },
-        answer: '移动电源主要为其他设备供电，IATA 2026 指引将它按电池分类；锂离子产品使用 UN 3480 运输识别号 [[source:1]]。100 Wh 影响包装路径，却不等于一张通用空运许可，实际货件的包装、荷电状态和承运条件要分别落实。海外采购收到 UN 38.3 测试概要后，还需把受测设计与此次装箱内容连接起来。ZIMONAI 的编辑判断是按型号和装箱单关联产品证据与运输记录，让物流报价建立在明确条件上，交期承诺也有可追溯的依据。',
+        answer: '移动电源主要为其他设备供电，IATA 2026 指引将它按电池分类；锂离子产品使用 UN 3480 运输识别号 [[source:1]]。100 Wh 影响包装路径，却不等于一张通用空运许可，实际货件的包装、荷电状态和承运条件要分别落实。海外采购收到 UN 38.3 测试概要后，还需把受测设计与此次装箱内容连接起来。比较运费前，先通过型号和装箱单核对这批货的运输资料。UN 38.3 摘要能说明哪类电池做过测试，具体航线和交期还要看订舱记录。',
         takeaways: [
           '外壳和充电电路没有改变锂离子移动电源的电池分类，不能自动套用设备内置电池路径 [[source:1]]。',
           '100 Wh 门槛之外，商业空运仍有适用的包装、标识和文件条件 [[source:2]]。',
@@ -18624,7 +18624,7 @@ export const knowledgeContent = {
         imageAlt: '电子工作台上的数字万用表，背景中有显微镜和焊接工具。',
         imageCaption: 'IT services EU 拍摄的编辑示意照片，2026 年 10 月 8 日从 Pexels 下载，仅调整尺寸和压缩，没有生成式编辑。图中工作台未被确认为 CNAS 认可实验室、ZIMONAI 设施或充电器检测证据。',
         labels: { summary: '读者总览', checklist: '采购核对清单', limits: '证据边界' },
-        answer: '实验室认可评估特定活动的技术能力，并非充电器的产品许可。带 CNAS 标识的报告中，部分项目可能明确注明不在认可范围内；具体报告的真实性还需向出具机构确认 [[source:1]][[source:2]]。海外采购人员使用报告时，应核对机构、检测地点和方法是否落在相应范围。ZIMONAI 的编辑判断是将实验室能力与产品对应关系分别审核：即使认可记录可靠，也要有证据把受测样品连到实际报价的电源适配器配置，避免用正确的报告支撑错误的型号。',
+        answer: '实验室认可评估特定活动的技术能力，并非充电器的产品许可。带 CNAS 标识的报告中，部分项目可能明确注明不在认可范围内；具体报告的真实性还需向出具机构确认 [[source:1]][[source:2]]。海外采购人员使用报告时，应核对机构、检测地点和方法是否落在相应范围。建议分两步核实：实验室的认可能力范围是否包括这项测试？受测样品与报价的电源适配器配置是否一致？认可记录只能帮助回答第一个问题。',
         takeaways: ['ISO/IEC 17025 关注实验室能力，具体覆盖的方法与活动要查看认可范围 [[source:7]]。', '封面标识不等于混合报告中的所有结果均获认可 [[source:2]]。', 'CNAS 公共信息可核实机构认可资格；报告真伪须联系出具实验室 [[source:1]]。'],
         sections: [
           { title: '机构名称之外，还要核对地点和方法', paragraphs: [
@@ -18655,7 +18655,7 @@ export const knowledgeContent = {
         imageAlt: '手持深色多接口 USB 电源适配器的近照。',
         imageCaption: 'Pedro Paiva 拍摄的真实产品类别示意照片，于 2026 年 10 月 4 日从 Pexels 重新下载并调整尺寸，没有生成式编辑。图中的适配器并非本文所述的 BIS 注册产品、印度市场型号、ZIMONAI 客户产品或任何登记记录的证据。',
         labels: { summary: '读者总览', checklist: '买家应比对的资料', limits: '范围与证据限制' },
-        answer: '印度标准局（BIS）的强制注册计划（CRS）公开记录，可以把登记制造商与工厂地址关联到电源适配器类别、印度标准、品牌、型号范围、状态和有效期。BIS 说明，CRS 由制造商申请，许可范围围绕制造单元、申报品牌与型号建立；新增型号还要提交相关测试报告。海外采购人员应把 R 编号、报价型号、铭牌与登记工厂地址及当前许可范围逐项核对，单批货况和量产一致性则需要另外的证据。ZIMONAI 的编辑判断是：应把公开记录当作工厂与型号匹配的索引，而不是卖家或每批出货都已自动获覆盖的凭据。',
+        answer: '拿到电源适配器的 BIS 注册号（R 号），先查印度标准局强制注册计划（CRS）的公开记录，核对登记的生产地址和铭牌上的完整型号。制造商按生产地点、品牌和型号申请注册，增加型号还需提交相应的测试报告。采购时要对照报价单，查看产品类别、适用的印度标准、注册状态和有效期。如果查到的是另一家工厂或另一款产品，就要请供应商补充依据。销售授权和这批货是否符合规格，也需要单独核实。',
         takeaways: [
           'CRS 公开查询不只是品牌检索，还列出制造商、工厂地址、产品类别、印度标准、状态、有效期和许可范围。',
           '报价上的完整型号必须落在适用范围中；系列名称相似、瓦数相同或外壳相同，都不能代替明确列出的型号记录。',
@@ -18686,7 +18686,7 @@ export const knowledgeContent = {
         description: '海外买家如何用加州 MAEDbS 查询受管制的电池充电器，理解 Approved 与 Archived 记录，并将 Title 20 能效状态和电气安全证据分开。',
         imageAlt: '黄色背景上的白色无标识电源适配器，用作加州型号记录核查的编辑示意照片。',
         imageCaption: 'Fortal Fototeca 拍摄的 Pexels 授权编辑照片。图中适配器未被识别为加州批准型号，也不是 ZIMONAI 供应商、测试或出货证据。',
-        answer: '加州能源委员会的 MAEDbS 是 Title 20 家电能效规定所使用的公开型号数据库。CEC 说明，数据库中的 Approved 型号代表相应受监管产品符合适用的 Title 20 要求，买家无需另外索取一张证书来证明这一状态；但产品必须先属于法规定义的受监管类别，而且这项记录针对能效，不是电气安全认证，也不会替某批实际货物验明身份。对于计划把充电相关产品销售到加州的买家，重要的是将报价型号与产品用途对应到正确的数据行。ZIMONAI 的编辑判断是：与供应商转来的未标日期截图相比，型号匹配和适用范围更能支撑采购决定。',
+        answer: '加州能源委员会的 MAEDbS 是 Title 20 家电能效规定所使用的公开型号数据库。CEC 说明，数据库中的 Approved 型号代表相应受监管产品符合适用的 Title 20 要求，买家无需另外索取一张证书来证明这一状态；但产品必须先属于法规定义的受监管类别，而且这项记录针对能效，不是电气安全认证，也不会替某批实际货物验明身份。对于计划把充电相关产品销售到加州的买家，重要的是将报价型号与产品用途对应到正确的数据行。请先查当前登记的产品类别和完整型号。供应商发来的截图若没有日期，很难说明这条记录现在是否适用。',
         takeaways: [
           'CEC 开放公众按型号、品牌、公司或产品类别搜索 MAEDbS；适用型号目前应查看 Approved 记录。',
           '数据库提供型号层级的能效状态，并不公开完整测试报告；CEC 表示，Approved 型号无需另交证书来证明 Title 20 状态。',
@@ -18839,7 +18839,7 @@ export const knowledgeContent = {
           checklist: '进口商应逐项核对什么',
           limits: '适用范围与证据边界'
         },
-        answer: '加拿大《能源效率法规》允许符合条件的外接电源使用 DOE 罗马数字标记替代常规能效验证标志，但认证机构须核验提交给 NRCan 的性能信息，标签型号也必须完全一致。进口申报仍需满足，这不等于电气安全认证或全面准入。买家应关联实物型号、技术配置和加拿大进口商记录。ZIMONAI 的判断：Level VI 是核查线索，不是放行结论。',
+        answer: '加拿大《能源效率法规》允许符合条件的外接电源使用 DOE 罗马数字标记替代常规能效验证标志，但认证机构须核验提交给 NRCan 的性能信息，标签型号也必须完全一致。进口申报仍需满足，这不等于电气安全认证或全面准入。买家应关联实物型号、技术配置和加拿大进口商记录。看到 Level VI 标志，先按铭牌上的完整型号核对加拿大的能效资料。仅凭这个标志还不能决定是否放行。',
         takeaways: [
           '罗马数字标记只替代特定外接电源的加拿大能效验证标志，不等于全面加拿大批准。',
           '认证机构必须核验提交给 NRCan 的能效信息，标签上的完整型号必须与受核验型号一致。',
@@ -18957,7 +18957,7 @@ export const knowledgeContent = {
         description: '韩国 KC 标志横跨不同法定制度；采购电源适配器时，应分别核对 Safety Korea 与 RRA 的型号、责任主体和记录状态。',
         imageAlt: '一个白色双圆脚电源适配器和线材，放在带有纹理的蓝色表面上。',
         imageCaption: 'Markus Winkler 拍摄的通用电源适配器真实编辑照片，依据 Pexels License 使用。图中产品不代表已取得韩国 KC 认证，也不是 ZIMONAI 客户产品、供应商样品或 Safety Korea、RRA 的核查证据。',
-        answer: '韩国 KC 是多个制度共用的国家标志，并非一张涵盖全部要求的证书。以直流电源适配器为例，相关官方证据可能分别出现在 Safety Korea 的电气用品安全记录，以及韩国国立电波研究院 RRA 的《电波法》符合性登记中；买家应将报价型号及其派生型号，逐一对应记录状态、责任企业、制造商和日期。ZIMONAI 的编辑判断是，双数据库核对的核心价值，在于发现 KC 标志照片无法呈现的型号或责任主体断点；两条记录本身仍不能代表当前批次质量、USB Power Delivery 性能或其他市场准入。',
+        answer: '韩国 KC 是多个制度共用的国家标志，并非一张涵盖全部要求的证书。以直流电源适配器为例，相关官方证据可能分别出现在 Safety Korea 的电气用品安全记录，以及韩国国立电波研究院 RRA 的《电波法》符合性登记中；买家应将报价型号及其派生型号，逐一对应记录状态、责任企业、制造商和日期。先对照两条记录中的型号和责任企业。即使 KC 标志照片看起来一样，登记的企业也可能不同。两项记录都不能证明该批次的质量、USB Power Delivery 性能或其他市场的准入资格。',
         takeaways: [
           '韩国技术标准院说明，KC 将 13 种强制标志整合为统一国家标志，但原有发证机构和制度并未取消；单看标志无法辨认背后的法定程序。',
           'Safety Korea 与 RRA 回答不同问题：前者公开电气用品安全记录，后者公开《电波法》下的符合性评估记录。',
@@ -19055,7 +19055,7 @@ export const knowledgeContent = {
         description: '打叉垃圾桶只表示电子设备须分类回收；WEEE 合规还要逐一确认各销售国的生产者注册、申报责任和废弃处理安排。',
         imageAlt: '浅色大理石桌面上的白色欧规充电器、USB-C 线缆、移动电源和其他充电配件。',
         imageCaption: 'ready made 拍摄的通用充电配件编辑照片，依据 Pexels License 使用。画面只用于说明产品类别，不代表其中产品已完成 WEEE 注册、符合相关规定，也不是 ZIMONAI 客户产品、供应商样品或国家注册证据。',
-        answer: '打叉垃圾桶标志是在提醒用户，电子电气设备必须分类回收；它本身不是注册编号，也无法呈现后端的申报和回收责任。按照欧盟 WEEE 制度，相关生产者或授权代表须在充电器实际销售的成员国完成注册，申报投放市场的设备，并承担或安排废弃物管理。买家真正需要的是逐国资料，使法律主体、品牌、设备类别和销售路径能够相互对应。ZIMONAI 的编辑判断是，标签设计稿应当是这条证据链的最后一环，而不是核查起点。',
+        answer: '打叉垃圾桶标志是在提醒用户，电子电气设备必须分类回收；它本身不是注册编号，也无法呈现后端的申报和回收责任。按照欧盟 WEEE 制度，相关生产者或授权代表须在充电器实际销售的成员国完成注册，申报投放市场的设备，并承担或安排废弃物管理。买家真正需要的是逐国资料，使法律主体、品牌、设备类别和销售路径能够相互对应。确认标签设计稿之前，先核实由谁在销售地办理登记，以及登记范围是否包括这款产品。',
         takeaways: [
           'WEEE 标志与生产者注册功能不同：标志传达分类回收，国家注册则识别负责的生产者或授权代表。',
           '注册要跟随产品实际投放的成员国，不能把单一国家的编号、回收组织会员资格或供应商声明直接当成欧盟全境通行证。',
@@ -19173,7 +19173,7 @@ export const knowledgeContent = {
         description: '按照现行规则，大不列颠市场接受 CE 或 UKCA，北爱尔兰则继续采用 CE 路径；声明、进口商和技术文件都要与目的市场对应。',
         imageAlt: '浅色背景上的英国 BS 1363 三脚插头特写，插头采用白色和红色设计。',
         imageCaption: 'Asim18 拍摄的英国 BS 1363 插头编辑照片，按照 CC BY-SA 4.0 许可使用并为版面裁切。图片只用于说明目的地插头形式，不是充电器、合规标志、ZIMONAI 客户产品、供应商样品或合规记录。',
-        answer: '充电器销往大不列颠（英格兰、苏格兰和威尔士），现行制度可按适用要求使用 CE 或 UKCA；CE 对应 EU Declaration of Conformity，UKCA 对应 UK Declaration of Conformity。北爱尔兰仍采用 CE，只有特定第三方评估情形才增加 UKNI。买家应在包装定稿前，把各目的地分别对应声明、技术证据和进口商。ZIMONAI 的判断是，共用外壳和插头不等于共用法律文件。',
+        answer: '充电器销往大不列颠（英格兰、苏格兰和威尔士），现行制度可按适用要求使用 CE 或 UKCA；CE 对应 EU Declaration of Conformity，UKCA 对应 UK Declaration of Conformity。北爱尔兰仍采用 CE，只有特定第三方评估情形才增加 UKNI。买家应在包装定稿前，把各目的地分别对应声明、技术证据和进口商。如果同款充电器销往两地，请分别整理对应文件，避免因为外壳和插头相同就直接沿用同一份声明。',
         takeaways: [
           '充电器等电气设备进入大不列颠市场时，现行英国规则接受 UKCA 或 CE；官方确认电气安全和电磁兼容制度都保留这一选择。',
           '标志路径决定声明文件：UKCA 对应 UK Declaration of Conformity，CE 对应 EU Declaration of Conformity，两者仍须具备技术文件和明确的产品识别。',
@@ -19291,7 +19291,7 @@ export const knowledgeContent = {
         description: '销往澳大利亚的充电器，应把 RCM、责任供应商、EESS 设备登记、证书与适用的 ACMA 合规资料连成同一条证据链。',
         imageAlt: '一款老式插墙电源适配器，带有澳大利亚 Type I 插脚和圆形直流接头，放在深色桌面上。',
         imageCaption: '老式澳规插墙电源适配器的编辑实拍；火线与中性线插脚尚未绝缘。图片只用于说明产品类别，不代表当前合规型号、RCM 记录、ZIMONAI 客户设备、供应商样品或测试结果。',
-        answer: '澳大利亚 RCM 是合规流程最终呈现在产品上的标志，并非主管机构单独颁发给中国工厂的批准。采购市电充电器时，买家应把完整品牌与型号连回澳大利亚或新西兰责任供应商、EESS 设备登记与有效证书，以及适用的 ACMA 符合性声明和测试记录。EESS 还把手机充电器列为 Level 3“电源适配器或充电器”示例，设备登记与有效 Certificate of Conformity 因此是核心核查点。ZIMONAI 的编辑判断是，应把 RCM 当作追查路径的起点；找到责任主体和型号记录，这个标志才会成为有价值的采购证据。',
+        answer: '澳大利亚 RCM 是合规流程最终呈现在产品上的标志，并非主管机构单独颁发给中国工厂的批准。采购市电充电器时，买家应把完整品牌与型号连回澳大利亚或新西兰责任供应商、EESS 设备登记与有效证书，以及适用的 ACMA 符合性声明和测试记录。EESS 还把手机充电器列为 Level 3“电源适配器或充电器”示例，设备登记与有效 Certificate of Conformity 因此是核心核查点。看到 RCM 标志，先问供应商两件事：澳大利亚或新西兰的责任供应商是谁？登记记录里的完整型号和报价单一致吗？',
         takeaways: [
           'EESS 的 RCM 使用权由已登记的责任供应商掌握；境外制造商自身不能登记成为 EESS 责任供应商。',
           'EESS 要求 Level 2、Level 3 设备完成设备登记，官方并以手机充电器作为 Level 3“电源适配器或充电器”的示例。',
@@ -19407,7 +19407,7 @@ export const knowledgeContent = {
         description: '面向美国市场的外部电源，需要把 Level VI 标识、DOE 备案记录、基本型号、测试数据与美国进口商连成同一条证据链。',
         imageAlt: '一名使用者手持白色插墙式电源适配器，桌面上摆有多个充电器，用作美国 DOE Level VI 证据核查文章的编辑图片。',
         imageCaption: '普通电源适配器的编辑图片；画面中的产品不代表已经向 DOE 备案、符合 Level VI，也不是 ZIMONAI 客户设备、供应商样品或测试证据。',
-        answer: '电源适配器上的 Level VI 罗马数字，是美国外部电源规则采用的效率等级标识。标识背后是一条合规资料链：先确认产品是否属于监管范围及 10 CFR 430.32(w) 的适用限值。然后核对 DOE 测试结果、正确基本型号或设计系列的 CCMS 备案，以及备案中承担责任的制造商或进口商。DOE 公开数据库展示的是企业提交的信息，并不代表监管部门批准产品。对采购方而言，关键是把报价型号、全部输出档位和美国进口商逐项对应到同一条有效记录。ZIMONAI 认为，只有这组对应关系完整，Level VI 才能成为有价值的采购证据。',
+        answer: '电源适配器上的 Level VI 罗马数字，是美国外部电源规则采用的效率等级标识。标识背后是一条合规资料链：先确认产品是否属于监管范围及 10 CFR 430.32(w) 的适用限值。然后核对 DOE 测试结果、正确基本型号或设计系列的 CCMS 备案，以及备案中承担责任的制造商或进口商。DOE 公开数据库展示的是企业提交的信息，并不代表监管部门批准产品。对采购方而言，关键是把报价型号、全部输出档位和美国进口商逐项对应到同一条有效记录。如果铭牌与记录上的型号不同，先请供应商说明差异，再判断 Level VI 是否适用。',
         takeaways: [
           'DOE 当前外部电源页面仍指向 10 CFR 430.32(w)；该条款规定工作模式效率、空载功耗以及适用的国际效率等级标识。',
           '备案以基本型号或设计系列为单位，零售型号与相关输出电压必须能够追溯到申报范围，不能根据共用外壳或相似图片推定。',
@@ -19524,7 +19524,7 @@ export const knowledgeContent = {
         description: '日本将受管制的 AC／DC 电源适配器列为特定电气用品。买家要把菱形 PSE、责任经营者、合格评定证书、检验记录和精确型式连成完整证据链。',
         imageAlt: '深色台面上的插墙式电源适配器，作为日本 PSE 文件核查文章的编辑图片。',
         imageCaption: '普通插墙式电源适配器的编辑图片；图中产品不代表带有 PSE 标识、已经获准进入日本市场，也不是 ZIMONAI 客户设备、供应商样品或合规证据。',
-        answer: '日本《电气用品安全法》将受管制的 AC／DC 电源装置列为特定电气用品。菱形 PSE 标识上架前，届出事业者须完成技术标准确认、合格评定、自主检验和记录保存；普通进口业务由日本进口商负责，特定境外直销经营者另有日本国内管理人程序。买家应把精确型号、型式分类、责任主体、证书、检验记录与最终标签逐项对应。ZIMONAI 的编辑判断是，只有整条证据链指向同一产品和经营者，PSE 资料才具有采购决策价值。',
+        answer: '日本《电气用品安全法》将受管制的 AC／DC 电源装置列为特定电气用品。菱形 PSE 标识上架前，届出事业者须完成技术标准确认、合格评定、自主检验和记录保存；普通进口业务由日本进口商负责，特定境外直销经营者另有日本国内管理人程序。买家应把精确型号、型式分类、责任主体、证书、检验记录与最终标签逐项对应。核实 PSE 标志时，先把铭牌上的型号和经营者名称与资料逐项比对。名称有差异，就请供应商说明具体由哪家企业负责。',
         takeaways: [
           '日本经济产业省把 AC／DC 电源装置列为 116 项特定电气用品的代表品类，除自主检验外，还需要完成注册检验机构的合格评定。',
           '普通进口业务由日本进口商担任届出事业者并承担法定程序；中国工厂提供的测试文件本身无法说明谁是将产品投放日本市场的责任方。',
@@ -19759,7 +19759,7 @@ export const knowledgeContent = {
         description: '欧盟电池护照将于 2027 年 2 月 18 日实施，但并非所有充电电池都适用。移动电源买家要先分清电池类别，再核对二维码背后的资料。',
         imageAlt: '手机通过线缆连接便携式移动电源，作为欧盟电池护照核查文章的编辑图片。',
         imageCaption: '手机连接移动电源的编辑图片；不是 ZIMONAI 产品、客户设备、供应商样品、合规文件、电池护照或测试记录。',
-        answer: '从 2027 年 2 月 18 日起，欧盟电池护照适用于电动汽车、LMT 电池和容量超过 2kWh 的工业电池。普通移动电源若为密封式、重量不超过 5 千克且非专门工业用途，通常属于便携式电池，不在护照范围。同日起，它仍须带有适用于所有电池的二维码，并链接另一组法定资料。ZIMONAI 认为，买家应先核对精确型号、重量和瓦时数并记录用途及分类依据。完成分类后再索取相应数字文件，才不会用错合规资料。',
+        answer: '从 2027 年 2 月 18 日起，欧盟电池护照适用于电动汽车、LMT 电池和容量超过 2kWh 的工业电池。普通移动电源若为密封式、重量不超过 5 千克且非专门工业用途，通常属于便携式电池，不在护照范围。同日起，它仍须带有适用于所有电池的二维码，并链接另一组法定资料。买家应先记下完整型号、重量、瓦时数和用途，再请供应商说明分类依据。确认电池类别后，才能判断二维码应当指向哪种资料。',
         takeaways: [
           '《欧盟电池法规》第 77 条把 2027 年 2 月 18 日的电池护照义务，限定为电动汽车电池、LMT 电池和容量超过 2kWh 的工业电池。',
           '普通消费类移动电源通常根据重量、密封状态和设计用途归入便携式电池；实际产品仍需按完整规格分类，不能只看商品名称。',
@@ -19874,7 +19874,7 @@ export const knowledgeContent = {
         description: '欧盟现行规则已覆盖清单内的有线充电设备和笔记本电脑，充电器自身的新生态设计要求从 2028 年起适用；买家需要区分两套证据。',
         imageAlt: '大理石台面上的 USB-C 接头、线缆和适配器，用于说明欧盟通用充电器规则。',
         imageCaption: 'USB-C 线缆与适配器为编辑配图；不是 ZIMONAI 的供应商、客户、送检充电器、工厂、认证文件或欧盟符合性证据。',
-        answer: '欧盟“通用充电器”目前规范清单内有线充电设备的 USB-C 接口、USB Power Delivery、单独销售选择和消费者标签；笔记本电脑已于 2026 年 4 月 28 日纳入。这不等于写有“USB-C”的充电器已经合规：设备端 RED 文件和包装信息，与充电器的安全、EMC、能效及 2028 年生态设计要求，仍属于不同证据。买家应把设备、充电器和线缆完整型号，逐项对应功率、USB PD、包装标签及 EU 符合性声明。ZIMONAI 的判断是，真正风险在于把现行设备规则、充电器规则和尚未生效的要求，混为一项笼统的合规结论。',
+        answer: '供应商说产品符合欧盟 USB-C 规定，先问清楚每份文件对应的是设备、充电器还是线缆。欧盟通用充电器规则涉及指定有线充电设备的 USB-C 接口、USB Power Delivery、分开销售的选项和消费者标识，笔记本电脑自 2026 年 4 月 28 日起也在范围内。采购时应逐项对照完整型号、功率范围、USB PD 和包装图标，确认欧盟符合性声明及 RED 文件对应哪款设备。充电器的安全、EMC 和能效资料需单独核查，现行规则与 2028 年的生态设计要求也要区分。',
         takeaways: [
           '从 2026 年 4 月 28 日起，笔记本电脑也适用欧盟通用充电器要求；另外十二类支持有线充电的便携设备，已从 2024 年 12 月 28 日开始执行。',
           '适用设备需要 USB Type-C 接口；有线充电超过 5 V、3 A 或 15 W 时，必须支持 USB Power Delivery，其他快充协议也不得妨碍完整的 USB PD 功能。',
@@ -19932,7 +19932,7 @@ export const knowledgeContent = {
         description: 'CCC 可以支持列名充电器或电源适配器在中国市场的特定认证范围；买家仍需核对证书、型号、制造商、工厂和各出口市场要求。',
         imageAlt: '大理石台面上的白色双圆脚电源适配器，用于说明中国 CCC 证书核查。',
         imageCaption: '电源适配器编辑配图；不是 ZIMONAI 的供应商、客户、工厂、证书、送检样品或市场准入记录。',
-        answer: '有效的中国强制性产品认证（CCC）证书，可以支持列名充电器或电源适配器在中国市场的特定认证范围，前提是证书持有人、制造商、生产工厂、完整型号、额定值和当前状态都与产品一致。它不是全球出口通行证；欧盟、美国、英国或其他市场仍有各自的法规和文件要求。对海外买家，ZIMONAI 的编辑判断是：CCC 可以是一项有力的中国市场证据，但报价产品仍须对应精确型号和当前量产配置，销往哪个市场，就要另外建立该市场的准入资料。',
+        answer: '有效的中国强制性产品认证（CCC）证书，可以支持列名充电器或电源适配器在中国市场的特定认证范围，前提是证书持有人、制造商、生产工厂、完整型号、额定值和当前状态都与产品一致。它不是全球出口通行证；欧盟、美国、英国或其他市场仍有各自的法规和文件要求。海外买家应先核对报价型号与当前量产配置是否在 CCC 认证范围内。产品销往不同市场时，还需按销售地分别准备相应的准入资料。',
         takeaways: [
           '国家认监委 2026 年 8 月更新的目录仍将“电源”列为 0807、0907，电子产品及安全附件按照 CNCA-C09-01:2023 执行。',
           '证书核查要看认证委托人、制造商、生产工厂、产品名称、完整型号或系列、认证依据、发证机构、日期和当前状态。',
@@ -20246,7 +20246,7 @@ export const knowledgeContent = {
         description: '声明只有在型号、物料清单版本和候选清单基准日都清楚时才具有可追溯价值；它不是 ECHA 颁发的产品证书，也不会自动覆盖后续换料。',
         imageAlt: '小型电路板上的电子零部件，用于说明 REACH 和 SVHC 文件核对。',
         imageCaption: '电子零部件编辑用照片；并非 ZIMONAI 客户、供应商、充电器、工厂、核查样品、实验室结果或合规记录。',
-        answer: 'REACH／SVHC 声明说明某一精确型号、物料清单版本，针对特定候选清单日期、各组成物品的 0.1% w/w 阈值采用了什么判断依据。它不是 ECHA 核发的产品证书，笼统的“REACH compliant”也不会自动覆盖后续换料、SCIP 申报或其他 REACH 义务。海外买家应把声明逐项连回当前零部件与上游证据；ZIMONAI 的编辑判断是，这份文件应当作为追溯工作的入口，而不是整个合规项目的结案依据。',
+        answer: 'REACH／SVHC 声明说明某一精确型号、物料清单版本，针对特定候选清单日期、各组成物品的 0.1% w/w 阈值采用了什么判断依据。它不是 ECHA 核发的产品证书，笼统的“REACH compliant”也不会自动覆盖后续换料、SCIP 申报或其他 REACH 义务。海外买家应把声明逐项连回当前零部件与上游证据。如果材料发生过变更，请供应商指出新零件对应的上游资料，再判断原来的声明是否还适用于当前版本。',
         takeaways: [
           '先核对声明所指的产品、出具法律主体、物料清单版本和候选清单基准日，再阅读合规结论。',
           '充电器是由多个对象组成的复杂产品；0.1% w/w 阈值要用于其中每个仍属于“物品”的组成件，不能只用整机重量稀释。',
@@ -20303,7 +20303,7 @@ export const knowledgeContent = {
         description: '有效证书可以支持证书所列组织在相应场所和范围内运行质量管理体系，但不能证明充电器已获得产品认证，也不能单独确认报价型号由谁生产。',
         imageAlt: '橙色背景上的写字板和条纹核对单，用于说明 ISO 9001 工厂证据核查。',
         imageCaption: '核对单为编辑用图片；不是 ZimonAI 的供应商、客户、工厂、审核、ISO 证书或生产记录。',
-        answer: 'ISO 9001 证书的作用，是支持特定法律主体在证书列明的场所、活动范围和有效期内运行质量管理体系。它属于管理体系认证，不代表充电器获得产品认证，也不会自动证明卖方拥有工厂或本批订单在该场所生产。海外买家应先独立核对证书状态，再把获证主体和生产地址连回报价型号及当前生产记录；ZIMONAI 的编辑判断是，这张证书是核查工厂关系的起点，不是“这就是工厂”的答案。',
+        answer: 'ISO 9001 证书的作用，是支持特定法律主体在证书列明的场所、活动范围和有效期内运行质量管理体系。它属于管理体系认证，不代表充电器获得产品认证，也不会自动证明卖方拥有工厂或本批订单在该场所生产。买家应先独立核实证书状态，再对照获证企业、地址和业务范围。如果总部报价、另一家工厂接单，还应查看能对应到实际生产地点和报价型号的近期生产记录。',
         takeaways: [
           '确认发证机构，并查询证书当前状态；ISO 负责制定标准，本身不为企业签发 ISO 9001 证书。',
           '核对组织名称、统一社会信用代码、注册地址、认证覆盖的经营地址和制造范围，不能只看 ISO 标识或公司名称。',
@@ -20360,7 +20360,7 @@ export const knowledgeContent = {
         description: '报告只能支持实际列出的样品和材料，不能替代具体产品的技术文件、EU 符合性声明和量产控制。',
         imageAlt: '电路板上电子元器件和焊接部位的微距照片，用于说明 RoHS 证据核查。',
         imageCaption: '电路板为编辑配图；不是 ZimonAI 的供应商、客户、工厂、充电器、送检样品或合规记录。',
-        answer: 'RoHS 测试报告的作用，是记录文件明确识别的样品或均质材料、测试方法、受测物质和结果。报告上的“PASS”不代表整台充电器的所有材料与后续替代料都已覆盖，也不等于制造商完成了技术文件、EU 符合性声明和批量生产控制。海外买家应把报告对应到当前型号、物料清单和变更记录；ZIMONAI 的编辑判断是，报告价值取决于覆盖关系是否清楚，而不是 PDF 数量或结论页上的一个词。',
+        answer: 'RoHS 测试报告的作用，是记录文件明确识别的样品或均质材料、测试方法、受测物质和结果。报告上的“PASS”不代表整台充电器的所有材料与后续替代料都已覆盖，也不等于制造商完成了技术文件、EU 符合性声明和批量生产控制。海外买家应把报告对应到当前型号、物料清单和变更记录。请供应商说明送检后换过哪些材料，再核对变更记录和补测资料。一份真实的报告也可能只适用于之前的版本。',
         takeaways: [
           '不要只看“PASS”结论，应逐项确认产品或材料身份、型号、部件、颜色、测试方法、物质、结果和报告限值。',
           '用当前物料清单把送检样品对应到报价充电器的均质材料，未检测的型号或材料不能依靠相似外观自动获得覆盖。',
@@ -20417,7 +20417,7 @@ export const knowledgeContent = {
         description: 'Safety Gate 发布主管部门通报的危险产品与纠正措施；搜索无结果，不等于充电器、供应商或本批货物获得安全认可。',
         imageAlt: '大理石台面上的电源适配器和 USB-C 线缆，用于说明欧盟 Safety Gate 核查。',
         imageCaption: '电源适配器和线缆为编辑配图；不是 ZimonAI 的供应商、客户、核查、召回或产品安全证据。',
-        answer: 'Safety Gate 的作用，是汇集欧盟成员国提交的危险产品通报与纠正措施，为特定产品提供可用于采购决策的市场后风险线索。它不是上市前审批或完整的安全产品名录，搜索无结果只说明按当次名称、型号和筛选条件没有找到公开预警。海外买家应把预警内容连回报价型号、批次和合规资料；ZIMONAI 的编辑判断是，这套系统适合筛查风险并升级异常，不适合作为“产品安全”的单一结论。',
+        answer: 'Safety Gate 的作用，是汇集欧盟成员国提交的危险产品通报与纠正措施，为特定产品提供可用于采购决策的市场后风险线索。它不是上市前审批或完整的安全产品名录，搜索无结果只说明按当次名称、型号和筛选条件没有找到公开预警。如果查到相似产品，请先对照图片、型号和批号，要求供应商说明这批货是否受到影响。即使没有查到通报，也要核对合规资料与出货记录。',
         takeaways: [
           '发现疑似匹配记录时，应把它视为需要立即核对型号和批次的官方市场后风险信息，不能直接推断该供应商的全部产品都有相同问题。',
           '不要只查一个名称；还要比较预警编号、产品描述、品牌、Model／Type、图片、风险和已采取的措施。',
@@ -20473,7 +20473,7 @@ export const knowledgeContent = {
         description: 'CB 证书可以为各国认证提供基础，但采购方仍需核对官方记录、具体型号、签发机构和目的国规则。',
         imageAlt: '黄色背景上的白色电源适配器，用于说明 IECEE CB 证书核查。',
         imageCaption: '电源适配器为编辑用图片；不是 ZimonAI 的供应商、客户、实验室、证书或市场准入证据。',
-        answer: 'IECEE CB 测试证书的作用，是说明证书代表的选定样品已按列明标准完成 CB Scheme 评估，并为后续目的国认证申请提供基础。它不包含持续工厂监督，也不等于所有国家已经自动准入或后续量产都与受测样品一致。海外买家应核对官方状态、签发机构、完整型号和额定值，再确认目的国的国家差异与程序；ZIMONAI 的编辑判断是，CB 文件是目的国认证的基础，不是全球通行证。',
+        answer: '先把报价单上的完整型号和后缀与 IECEE CB 测试证书逐项对照，再看铭牌标注的额定电压、电流是否一致。证书记录的是特定样品依据哪个版本的标准接受了评估，可用于申请目的国认证。买家还应核实证书状态、签发机构、制造商与品牌的关系，并向当地认证机构确认哪些国家差异需要补测，是否另有标志或注册要求。CB 不包括持续的工厂监督，也不能单凭证书判断这批货与受测样品完全一致。',
         takeaways: [
           '用证书编号查询 IECEE 官方数据库，不要把供应商发送的 PDF、标志或报告封面当成最终验证。',
           '将型号、额定值、品牌、制造商、标准版本和 National Differences 与报价产品逐项对应。',
@@ -20529,7 +20529,7 @@ export const knowledgeContent = {
         description: 'USB PD 是供应商声称支持的技术；要证明 USB-IF 认证，还要找到精确产品记录，并对应公司、型号与 TID。',
         imageAlt: '电源适配器旁的 USB-C 线材照片，用于说明 USB-IF 充电器记录核对。',
         imageCaption: '电源适配器和 USB-C 线材为编辑用图片；不是 ZimonAI 的供应商、客户、实验室或认证证据。',
-        answer: 'USB-IF 认证的作用，是确认精确产品通过适用的 Compliance Program，并以型号、产品类别和 Test ID（TID）进入官方记录。报价中的“USB PD”、“USB-C”或“GaN”只是技术或产品主张，标志图片、芯片能力和相似外壳都不等于该型号已经列名。海外买家应把官方记录连回报价型号、功率和接口配置；ZIMONAI 的编辑判断是，核查关键不在有没有标志，而在产品是否具备可追溯的认证身份。',
+        answer: 'USB-IF 认证的作用，是确认精确产品通过适用的 Compliance Program，并以型号、产品类别和 Test ID（TID）进入官方记录。报价中的“USB PD”、“USB-C”或“GaN”只是技术或产品主张，标志图片、芯片能力和相似外壳都不等于该型号已经列名。海外买家应把官方记录连回报价型号、功率和接口配置。如果功率或接口配置不同，请供应商指出哪一条认证记录覆盖报价版本，别把同系列的记录直接套用到这款产品上。',
         takeaways: [
           '先确认供应商是在声称支持 USB 规范，还是声称取得 USB-IF 认证；两种说法需要不同证据。',
           '用精确产品和公司名称查询 USB-IF Product Search，并保存 TID、型号、类别、认证日期和查询日期。',
@@ -20585,7 +20585,7 @@ export const knowledgeContent = {
         description: '欧盟经济运营者的地址可以帮助追溯产品，但它本身无法把中国卖方、精确型号和必要合规文件连起来。',
         imageAlt: '桌面上摆放的充电器照片，用于说明欧盟产品可追溯性。',
         imageCaption: '桌面上的充电器为编辑用图片；不是 ZimonAI 的供应商、客户、核查现场或合规记录。',
-        answer: '欧盟经济运营者联系资料为适用产品提供一个设立在欧盟境内、能够被识别和联系的追溯入口。这个地址不代表中国卖方就是制造商，也不等于报价型号已被 EU 符合性声明覆盖或每批出货持续一致。海外买家在采购前应先确认该主体的法律角色，再把卖方、制造商、合规文件和精确型号连成证据链；ZIMONAI 的编辑判断是，联系地址是打开整条证据链的入口，不是对供应商的合规背书。',
+        answer: '欧盟经济运营者联系资料为适用产品提供一个设立在欧盟境内、能够被识别和联系的追溯入口。这个地址不代表中国卖方就是制造商，也不等于报价型号已被 EU 符合性声明覆盖或每批出货持续一致。海外买家在采购前应先确认该主体的法律角色，再把卖方、制造商、合规文件和精确型号连成证据链。看到联系地址，先确认谁能提供这款产品的资料、具体承担哪些责任。仅凭地址无法证明产品已经获得欧盟批准。',
         takeaways: [
           '先逐字记录产品、包装或随附文件上的欧盟联系资料，再确认它的法律角色。',
           '制造商、欧盟进口商或授权代表要分别确认，也要分别索取对应报价型号的文件。',
@@ -20638,7 +20638,7 @@ export const knowledgeContent = {
         description: '如何用中文企业名称和统一社会信用代码，核对合同、收款账户、营业执照与认证持有人。',
         imageAlt: '合同与钢笔的近景照片，用于说明供应商法律主体核查。',
         imageCaption: '合同上的名称必须能够连回登记主体和预定收款人，才有判断价值。',
-        answer: '完整中文企业名称、18 位统一社会信用代码，是中国供应商法律主体的稳定识别基准，也能回查官方公示记录。英文译名、平台店名或邮件签名容易混淆卖方、签约方和收款方，而企业登记本身也不代表该主体自有工厂或会履行订单。海外买家付款前应比较登记主体、合同方、发票方和银行收款人；ZIMONAI 的编辑判断是，主体一致性是付款核查的第一道门，任何名称差异都应先取得书面说明。',
+        answer: '完整中文企业名称、18 位统一社会信用代码，是中国供应商法律主体的稳定识别基准，也能回查官方公示记录。英文译名、平台店名或邮件签名容易混淆卖方、签约方和收款方，而企业登记本身也不代表该主体自有工厂或会履行订单。海外买家付款前应比较登记主体、合同方、发票方和银行收款人。如果合同方与收款人不一致，付款前请对方书面说明两者的关系，核实谁收款、谁承担合同责任。',
         takeaways: [
           '中文企业名称应按营业执照原样保留，不要自行改成看起来更顺的版本。',
           '结合 18 位统一社会信用代码，可以降低同名和英文译名造成的误判。',
@@ -20692,7 +20692,7 @@ export const knowledgeContent = {
         description: 'FCC Certification 和 SDoC 是不同程序。先确认产品功能与适用路径，再判断查不到 FCC ID 是否真的有问题。',
         imageAlt: '电子电路板微距照片，用于说明 FCC 设备授权核查。',
         imageCaption: '先看产品的射频功能与适用程序，再看标志或数据库。',
-        answer: 'FCC 设备授权核查的作用，是先按产品功能判断适用 Certification 或 SDoC，再寻找相应的授权记录或符合性信息。FCC ID 只对应经 Certification 授权的设备，查不到它不等于产品违规，查到有效记录也不证明电气安全、供应商身份或实际出货配置。海外买家应核对申请人、完整型号和设备类别；ZIMONAI 的编辑判断是，先判断授权路径再查数据库，比把 FCC ID 当成每款充电器的通用证书更可靠。',
+        answer: 'FCC 设备授权核查的作用，是先按产品功能判断适用 Certification 或 SDoC，再寻找相应的授权记录或符合性信息。FCC ID 只对应经 Certification 授权的设备，查不到它不等于产品违规，查到有效记录也不证明电气安全、供应商身份或实际出货配置。海外买家应核对申请人、完整型号和设备类别。请先核实产品有哪些无线功能，再判断适用的授权方式，避免把 FCC ID 当成所有充电器都要有的证书。',
         takeaways: [
           '没有确定适用程序前，不要把“查不到 FCC ID”直接写成不合格。',
           '供应商提供 FCC ID 后，还要核对申请人、产品代码、型号证据和功能说明。',
@@ -20746,7 +20746,7 @@ export const knowledgeContent = {
         description: '如何使用 UL Product iQ 核对供应商的 UL 主张，避免把真实档案误认为覆盖所有型号。',
         imageAlt: '手持多口电源适配器的照片，用于说明 UL 档案核查。',
         imageCaption: '外壳相似的产品可能有不同电气版本，认证范围仍要回到实际型号。',
-        answer: 'UL 档案号或唯一识别码让买家直接在 UL Product iQ 核对档案持有人、产品类别、型号和标志适用地区。真实档案不会自动覆盖共用外壳的不同功率、接口或关键安全元件，也不证明当前卖方与档案持有人存在授权关系。海外买家应把供应商、档案持有人和精确型号连成可追溯关系；ZIMONAI 的编辑判断是，核查重点不是档案是否真实，而是报价产品是否确实落在该档案范围内。',
+        answer: 'UL 档案号或唯一识别码让买家直接在 UL Product iQ 核对档案持有人、产品类别、型号和标志适用地区。真实档案不会自动覆盖共用外壳的不同功率、接口或关键安全元件，也不证明当前卖方与档案持有人存在授权关系。海外买家应把供应商、档案持有人和精确型号连成可追溯关系。档案即使真实，型号后缀或额定参数也可能对不上。请供应商指出档案中哪一项覆盖报价产品。',
         takeaways: [
           '优先查询 UL 官方数据库，不要只看供应商发来的证书 PDF。',
           '比对精确型号、电气额定值和产品类别，不要只比公司名称。',
@@ -20800,7 +20800,7 @@ export const knowledgeContent = {
         description: '供应商称电源适配器“有 CE”时，买家应索取哪些声明、型号和技术证据。',
         imageAlt: '蓝色背景上的欧规双圆脚电源适配器，用于说明 CE 文件核查。',
         imageCaption: 'CE 标志是文件核查的起点，不代表有某个欧盟中央机构批准产品。',
-        answer: 'CE 标志体现制造商在识别适用欧盟规则、完成符合性评估并建立技术文件后，对产品作出的声明；核心文件：EU Declaration of Conformity。欧盟没有统一颁发通用“CE 证书”的中央机构，实验室报告或自愿性证书也不等于精确型号已完成法定程序，更不保证后续量产持续一致。海外买家应核对声明中的制造商、型号和适用规则，再回查支持证据；ZIMONAI 的编辑判断是，CE 核查重在文件的法律角色与产品连接，而非证书名称是否正式。',
+        answer: 'CE 标志体现制造商在识别适用欧盟规则、完成符合性评估并建立技术文件后，对产品作出的声明；核心文件：EU Declaration of Conformity。欧盟没有统一颁发通用“CE 证书”的中央机构，实验室报告或自愿性证书也不等于精确型号已完成法定程序，更不保证后续量产持续一致。海外买家应核对声明中的制造商、型号和适用规则，再回查支持证据。先核实声明由谁签署、对应哪个型号。检测报告和符合性声明用途不同，不能仅凭文件名称或封面判断。',
         takeaways: [
           '索取精确型号和制造商对应的 EU Declaration of Conformity。',
           '核对法规、标准、日期、签署人和产品识别资料。',
@@ -20855,7 +20855,7 @@ export const knowledgeContent = {
         description: 'UN 38.3 锂电池测试摘要应包含哪些字段，以及如何把文件连回实际移动电源型号。',
         imageAlt: '白色移动电源与线材照片，用于说明 UN 38.3 运输文件核查。',
         imageCaption: '运输证据必须跟随产品内部的电池种类、型号和瓦时数。',
-        answer: 'UN 38.3 测试摘要的作用，是通过制造商、实验室、型号和瓦时数等关键字段，说明某一锂电芯或电池类型对应的测试记录与结果。文件真实也不代表它属于报价移动电源内部的实际电池，更不涵盖标称容量、循环寿命、电气安全或本批货物质量。海外买家应把摘要连回物料清单、产品标签和运输资料；ZIMONAI 的编辑判断是，常见风险不在有没有 PDF，而在这份摘要是否真正对应本批电池配置。',
+        answer: 'UN 38.3 测试概要记录了哪一款锂电芯或电池接受过运输测试。海外买家拿到文件后，先将电池型号和瓦时数与本批移动电源的物料清单逐项核对。即使成品名称不变，工厂也可能更换电池。如果换过电池，请供应商提供对应的测试概要，并在出货文件上注明实际使用的电池型号。通过运输测试不能证明标称容量、循环寿命、电气安全或整批产品的质量。',
         takeaways: [
           '测试摘要不是一张只写着“UN 38.3”的通用证书图片。',
           '型号和瓦时数，是把摘要连回移动电源的重要字段。',
@@ -20865,7 +20865,7 @@ export const knowledgeContent = {
           {
             title: '官方测试摘要应包含哪些内容',
             paragraphs: [
-              '第 38.3.5 节列出测试摘要应提供的信息，包括电芯、电池或产品制造商、联系资料、测试实验室、唯一报告编号、报告日期、电池描述、测试与结果、采用的手册修订版，以及用于确认信息有效性的签署。',
+              '根据联合国《试验和标准手册》第八版第 38.3.5 节，先核对制造商和实验室的名称及联系方式、报告编号和日期、电池规格、测试项目及结果。测试概要还应列明采用的手册版本、适用的修正案以及负责人的姓名和职务。如果涉及组装电池，还应核对适用的测试条款。',
               '其中电池描述至少应包含电池种类、重量、瓦时额定值或锂含量、外观描述和型号。买家正是通过这些字段判断文件是否属于正在采购的产品。'
             ]
           },
@@ -20881,14 +20881,14 @@ export const knowledgeContent = {
               '唯一报告编号与报告日期',
               '电池种类、重量与瓦时数',
               '外观描述与型号',
-              '测试项目、结果、手册版本与签署'
+              '测试项目及结果、手册版本和修正案、负责人的姓名和职务'
             ]
           },
           {
             title: '要求提供，不等于每箱货都要附一份',
             paragraphs: [
-              '联合国相关说明指出，测试摘要应当可以提供，但并非要求每次运输都必须随货附上。买家、货运代理或其他有合理需求的单位都可以提出要求。',
-              '建议把摘要和产品规格、运输资料放在同一个项目档案中。如果供应商无法把摘要连回实际电池，应先补齐文件关系，再用它进行物流判断。'
+              '以空运为例，国际航空运输协会（IATA）在 2026 年指南中说明，制造商和后续经销商须确保相关人员能获取测试概要，例如提供文件链接。这并不意味着每箱货物都要附一份纸质文件。',
+              '将测试概要与订单规格、运输文件一并留存。如果无法确认本批货物采用的电池型号，请供应商书面说明。具体航线是否另需文件，再向承运人确认。'
             ]
           }
         ],
@@ -20910,7 +20910,7 @@ export const knowledgeContent = {
         description: '将 Anatel 核准资料对应到手机充电器的精确型号、额定值和制造商。第 5155 号法令界定适用范围，外观标志不等于出货身份依据。',
         imageAlt: '灰色桌面上的白色 USB 手机充电器和线材，作为通用编辑示意照片。',
         imageCaption: '通用充电器示意照片，不表示图中产品已获 Anatel 核准，也不是巴西市场准入证据。',
-        answer: 'Anatel 第 5155 号法令的附件自 2024 年 10 月 14 日起强制适用于特定交流／直流手机充电器、感应式充电器和专用供电 USB 接口；电视、电脑等设备设计内置的 USB 端口不在这项要求范围内。买家应将 Anatel 核准号和证书对应到报价中的精确型号、额定值、制造商及所称系列关系，因为外壳相似或另一变体的真实证书都无法识别眼前的产品。对海外采购来说，这会影响巴西市场规划和 OEM 变更管理；ZIMONAI 的判断是，型号身份链比标志或文件标题更值得优先核对。',
+        answer: 'Anatel 第 5155 号法令的附件自 2024 年 10 月 14 日起强制适用于特定交流／直流手机充电器、感应式充电器和专用供电 USB 接口；电视、电脑等设备设计内置的 USB 端口不在这项要求范围内。买家应将 Anatel 核准号和证书对应到报价中的精确型号、额定值、制造商及所称系列关系，因为外壳相似或另一变体的真实证书都无法识别眼前的产品。对海外采购来说，这会影响巴西市场规划和 OEM 变更管理。先核对登记记录、标签和订单上的完整型号，再判断 Anatel 标志是否对应这款产品。',
         takeaways: [
           '第 5155 号法令列出特定手机充电器类型，包括交流市电与车载直流充电器、感应式充电器和专用供电 USB 接口。',
           '核准资料和证书需要对应报价型号、额定值、制造商和实际产品配置。',

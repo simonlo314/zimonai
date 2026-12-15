@@ -1,12 +1,4 @@
-import {
-  datePattern,
-  demonstrativeQuantityPattern,
-  folioPattern,
-  ordinalPattern,
-  quantityPattern,
-  technicalMeasurementPattern,
-  trailingPunctuationPattern
-} from './assets/cjk-patterns.js';
+import { cjkParts } from './assets/cjk-patterns.js';
 
 const sharedProtectedTerms = [
   "IEC 60320-1:2021", "IEC 60320-1", "IEC 60320-3", "IEC 60320", "SCHURTER", "Hayden Schiff", "EN 50075", "NEMA 1-15", "Product iQ", "6013.0474", "6010.5278",
@@ -151,6 +143,9 @@ const sharedProtectedTerms = [
 
 const protectedTermsByLocale = {
   'zh-tw': [
+    '起售價', '更值得注意的是', '查核重點', '查核點', '兩件事', '核對型號', '發表會上',
+    '持續效能', '持續性能', '主動降噪', '音量控制', '量產版本', '銘牌照片', '型號尾碼',
+    '報價型號', '需求編號', '銷售市場', '公開紀錄', '工廠地址', '額定電流', '儀器序號',
     "電源線", "市場版本", "整組料號", "認證文件", "插座端", "插頭規格", "出貨市場選用", "C7 電源線", "採購要核對", "哪兩端", "交流電源線", "電源入口", "C8 電源入口", "八字形接頭", "器具耦合器",
     "可拆式", "設備端接頭", "輸入側照片", "規格圖", "相配品項", "線組料號", "目的地版本", "整組電源線",
     "整份規格", "牆插規格", "牆插", "插牆", "適用要求", "適用範圍", "插頭照片", "線身印字",
@@ -948,6 +943,9 @@ const protectedTermsByLocale = {
     '可追溯的認證身分'
   ],
   'zh-cn': [
+    '起售价', '更值得关注的是', '核查要点', '核查点', '两件事', '核对型号', '发布会上',
+    '持续性能', '主动降噪', '音量控制', '量产版本', '铭牌照片', '型号后缀', '报价型号',
+    '需求编号', '销售市场', '公开记录', '工厂地址', '额定电流', '仪器编号', '新鲜设计',
     "电源线", "八字形连接器", "原厂料号", "认证记录", "欧规插头", "美规插头", "电源插头", "插头型号", "C7 电源线", "怎么选", "先分清两端", "可拆卸电源线", "交流输入", "交流输入额定值", "C8 输入插座", "输入插座",
     "器具耦合器", "线端接头", "厂商目录", "制造商型录", "验收交货", "认证查询", "认证范围", "错装",
     "替代料", "墙插插头", "插墙插头", "墙插型号", "线组料号", "线组编号", "适用范围", "档案号",
@@ -1741,9 +1739,6 @@ const skipTags = new Set(['code', 'noscript', 'option', 'pre', 'script', 'style'
 const rawTextTags = new Set(['iframe', 'noembed', 'noframes', 'noscript', 'script', 'style', 'textarea', 'title', 'xmp']);
 const voidTags = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
 const hanPattern = /\p{Script=Han}/u;
-const singleHanPattern = /^\p{Script=Han}$/u;
-const singleWordBoundaries = new Set([...'與与和及或並并且是在由的了把被將将會会可要就才已未不也都更仍又後后前中為为向跟則则而但每各這这該该其若如因讓让能需應应']);
-
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
@@ -1751,11 +1746,6 @@ function escapeRegExp(value) {
 function termsFor(locale) {
   return [...new Set([...sharedProtectedTerms, ...(protectedTermsByLocale[locale] || [])])]
     .sort((left, right) => [...right].length - [...left].length || left.localeCompare(right));
-}
-
-function phrasePatternFor(locale) {
-  const alternatives = termsFor(locale).map(escapeRegExp).join('|');
-  return new RegExp(`(?:${folioPattern}|${alternatives}|${technicalMeasurementPattern}|${datePattern}|${ordinalPattern}|${quantityPattern}|${demonstrativeQuantityPattern})(?:${trailingPunctuationPattern})*`, 'gu');
 }
 
 function keep(value, kind) {
@@ -1802,53 +1792,10 @@ function langAttributeFromTag(markup) {
   return '';
 }
 
-function protectSegmentedText(value, segmenter) {
-  const parts = [...segmenter.segment(value)];
-  let result = '';
-  let singleHanRun = '';
-  const flushSingleHanRun = () => {
-    if (!singleHanRun) return;
-    result += [...singleHanRun].length > 1 ? keep(singleHanRun, 'word') : singleHanRun;
-    singleHanRun = '';
-  };
-  for (let index = 0; index < parts.length; index += 1) {
-    const part = parts[index];
-    const length = [...part.segment].length;
-    if (part.isWordLike && singleHanPattern.test(part.segment) && !singleWordBoundaries.has(part.segment)) {
-      singleHanRun += part.segment;
-      continue;
-    }
-    flushSingleHanRun();
-    if (part.isWordLike && length > 1 && hanPattern.test(part.segment)) {
-      let protectedValue = part.segment;
-      while (new RegExp(`^${trailingPunctuationPattern}$`, 'u').test(parts[index + 1]?.segment || '')) {
-        protectedValue += parts[index + 1].segment;
-        index += 1;
-      }
-      result += keep(protectedValue, 'word');
-    } else {
-      result += part.segment;
-    }
-  }
-  flushSingleHanRun();
-  return result;
-}
-
 export function protectCjkText(value, locale) {
-  if (!protectedTermsByLocale[locale]) return value;
-  const hasProtectedTerm = termsFor(locale).some((term) => value.includes(term));
-  const hasTechnicalMeasurement = new RegExp(technicalMeasurementPattern, 'u').test(value);
-  if (!hanPattern.test(value) && !hasProtectedTerm && !hasTechnicalMeasurement) return value;
-  const segmenter = new Intl.Segmenter(locale === 'zh-tw' ? 'zh-Hant' : 'zh-Hans', { granularity: 'word' });
-  const pattern = phrasePatternFor(locale);
-  let result = '';
-  let cursor = 0;
-  for (const match of value.matchAll(pattern)) {
-    result += protectSegmentedText(value.slice(cursor, match.index), segmenter);
-    result += keep(match[0], 'phrase');
-    cursor = match.index + match[0].length;
-  }
-  return result + protectSegmentedText(value.slice(cursor), segmenter);
+  if (!Object.hasOwn(cjkProtectedTerms, locale)) return value;
+  return cjkParts(value, locale, cjkProtectedTerms[locale])
+    .map(({ text, kind }) => kind ? keep(text, kind) : text).join('');
 }
 
 function readMarkup(value, start) {

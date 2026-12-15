@@ -40,8 +40,17 @@ test('checkout validates required consent before asking anonymous visitors to si
 test('checkout sign-in guidance and the dated 65W GaN quote observation are complete in all three languages', () => {
   for (const locale of ['en', 'zh-tw', 'zh-cn']) {
     assert.ok(paymentContent[locale].authGate.validationError);
-    assert.match(paymentContent[locale].authGate.purchaseNote, /Google/);
-    assert.match(paymentContent[locale].authGate.purchaseNote, locale === 'zh-cn' ? /邮箱验证码/ : /Email/);
+    const gate = paymentContent[locale].authGate;
+    const email = /email|邮箱验证码/i;
+    assert.doesNotMatch(gate.purchaseNote, /Google|Email|验证码|驗證碼/i);
+    assert.match(gate.googleOnly, /Google/);
+    assert.doesNotMatch(gate.googleOnly, email);
+    assert.match(gate.emailOnly, email);
+    assert.doesNotMatch(gate.emailOnly, /Google/);
+    assert.match(gate.bothMethods, /Google/);
+    assert.match(gate.bothMethods, email);
+    assert.match(gate.confirmAgain, /won’t charge|不會自動扣款|不会自动扣款/);
+    assert.match(gate.noMethods, /unavailable|暫時無法登入|暂时无法登录/);
 
     const t1 = languages[locale].services.catalog.find((service) => service.id === 't1');
     assert.ok(t1?.marketReference, `${locale} T1 must expose the market-reference limits`);

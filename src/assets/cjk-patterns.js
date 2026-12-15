@@ -6,3 +6,89 @@ export const technicalMeasurementPattern = '[0-9０-９]+(?:[,.，．][0-9０-�
 export const datePattern = '[0-9０-９]{1,2}\\s*月\\s*[0-9０-９]{1,2}\\s*日';
 export const trailingPunctuationPattern = '[，。；：！？、）」』】》〉,.!?;:]';
 export const folioPattern = '\\p{Script=Han}{1,10}\\s*[·•]\\s*[0-9０-９]+';
+
+// Shared by generated HTML and text that appears after the page loads.
+const hanPattern = /\p{Script=Han}/u;
+const opening = /^[（【《〈「『“‘]$/u;
+const closing = new RegExp('^(?:' + trailingPunctuationPattern + '|[”’])$', 'u');
+const technical = new RegExp(technicalMeasurementPattern, 'u');
+const patterns = new WeakMap();
+const segmenters = new Map();
+const singleHanPattern = /^\p{Script=Han}$/u;
+const singleWordBoundaries = new Set([...'與与和及或並并且是在由的了把被將将會会可要就才已未不也都更仍又後后前中為为向跟則则而但每各這这該该其若如因讓让能需應应']);
+
+function escapeRegExp(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function patternFor(locale, terms) {
+  if (!patterns.has(terms)) {
+    const alternatives = terms.map(escapeRegExp).join('|');
+    patterns.set(terms, new RegExp(`(?:${folioPattern}|${alternatives}|${technicalMeasurementPattern}|${datePattern}|${ordinalPattern}|${quantityPattern}|${demonstrativeQuantityPattern})(?:${trailingPunctuationPattern})*`, 'gu'));
+  }
+  return patterns.get(terms);
+}
+
+function segmenterFor(locale) {
+  if (!segmenters.has(locale)) {
+    segmenters.set(locale, new Intl.Segmenter(locale === 'zh-tw' ? 'zh-Hant' : 'zh-Hans', { granularity: 'word' }));
+  }
+  return segmenters.get(locale);
+}
+
+function segmentedParts(value, locale) {
+  const segments = [...segmenterFor(locale).segment(value)];
+  const parts = [];
+  let singleHanRun = '';
+  const flushSingleHanRun = () => {
+    if (!singleHanRun) return;
+    parts.push({ text: singleHanRun, kind: [...singleHanRun].length > 1 ? 'word' : '' });
+    singleHanRun = '';
+  };
+  for (let index = 0; index < segments.length; index += 1) {
+    const part = segments[index];
+    if (part.isWordLike && singleHanPattern.test(part.segment) && !singleWordBoundaries.has(part.segment)) {
+      singleHanRun += part.segment;
+      continue;
+    }
+    flushSingleHanRun();
+    const isWord = part.isWordLike && [...part.segment].length > 1 && hanPattern.test(part.segment);
+    parts.push({ text: part.segment, kind: isWord ? 'word' : '' });
+  }
+  flushSingleHanRun();
+  return parts;
+}
+
+export function cjkParts(value, locale, terms) {
+  if (!terms || (!hanPattern.test(value) && !technical.test(value) && !terms.some(term => value.includes(term)))) {
+    return [{ text: value, kind: '' }];
+  }
+  const pattern = patternFor(locale, terms);
+  const parts = [];
+  let cursor = 0;
+  for (const match of value.matchAll(pattern)) {
+    parts.push(...segmentedParts(value.slice(cursor, match.index), locale));
+    parts.push({ text: match[0], kind: 'phrase' });
+    cursor = match.index + match[0].length;
+  }
+  parts.push(...segmentedParts(value.slice(cursor), locale));
+  // ICU sometimes emits a run of one-character words. Attach punctuation
+  // only after grouping these runs, including at the edge of a glossary match.
+  const joined = [];
+  for (const part of parts) {
+    const previous = joined.at(-1);
+    if (previous && closing.test(part.text) && (previous.kind || singleHanPattern.test(previous.text))) {
+      previous.kind ||= 'word';
+      previous.text += part.text;
+      continue;
+    }
+    if (part.kind || singleHanPattern.test(part.text)) {
+      while (joined.length && opening.test(joined.at(-1).text)) {
+        part.text = joined.pop().text + part.text;
+        part.kind ||= 'word';
+      }
+    }
+    joined.push(part);
+  }
+  return joined;
+}

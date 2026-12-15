@@ -12,7 +12,13 @@ import { knowledgeArticleSpecs, knowledgeCategoryDefinitions, knowledgeContent, 
 import { portalContent } from './portal-content.mjs';
 import { adminContent } from './admin-content.mjs';
 import { protectCjkHtml } from './cjk-linebreak.mjs';
-import { serviceNotes, serviceNoteLabels } from './knowledge-service-notes.mjs';
+import { inquiryCopy } from './inquiry-copy.mjs';
+import { serviceNotes, serviceNoteLabels, inquiryTopics, inquiryGuides } from './knowledge-service-notes.mjs';
+import { initializeNavigation } from './assets/navigation.js';
+
+// The navigation must respond as soon as its markup paints, even if the app
+// module is still loading. Only trusted, dependency-free code is inlined.
+const navigationBootstrap = `<script data-cfasync="false">(${initializeNavigation.toString()})();</script>`;
 
 const pageMap = Object.fromEntries(pages.map((page) => [page.id, page]));
 
@@ -403,18 +409,27 @@ function about(t) {
 function request(t) {
   const f = t.request.fields;
   const p = t.request.placeholders;
-  const field = (id, label, placeholder, type = 'text', required = false, maxLength = 240, autocomplete = '') => `<label class="form-field"><span>${esc(label)}${required ? ` <small>${esc(f.required)}</small>` : ''}</span><input id="${id}" name="${id}" type="${type}" placeholder="${esc(placeholder)}" maxlength="${maxLength}"${autocomplete ? ` autocomplete="${autocomplete}"` : ''} ${required ? 'required' : ''}></label>`;
+  const help = inquiryCopy[t.__key];
+  const guide = inquiryGuides[t.__key];
+  const feedback = id => help[id] ? `<span class="field-error" id="${id}-error" data-field-error="${id}" hidden>${esc(help[id])}</span>` : '';
+  const guidance = id => id === 'product' ? ' aria-describedby="product-hint"' : id === 'question' ? ' aria-describedby="topic-hint"' : '';
+  const topics = Object.values(inquiryTopics).map(id => `<option value="${id}" data-hint="${esc(guide[id][1])}">${esc(guide[id][0])}</option>`).join('');
+  const field = (id, label, placeholder, type = 'text', required = false, maxLength = 240, autocomplete = '') => `<label class="form-field"><span id="${id}-label">${esc(label)}${required ? ` <small>${esc(f.required)}</small>` : ''}</span><input id="${id}" name="${id}" aria-labelledby="${id}-label" type="${type}" placeholder="${esc(placeholder)}" maxlength="${maxLength}"${guidance(id)}${autocomplete ? ` autocomplete="${autocomplete}"` : ''} ${required ? 'required' : ''}>${id === 'product' ? `<span class="field-hint" id="product-hint">${esc(help.market)}</span>` : ''}${feedback(id)}</label>`;
   const status = t.request.status;
   return `<main id="main" class="approved-site approved-request">${approvedPageIntro(t, 'request')}
     <section class="request-layout shell">
-      <form class="request-form reveal" data-inquiry-form data-inquiry-locale="${esc(t.__key)}" data-validation-message="${esc(status.validation)}" data-submitting-message="${esc(status.submitting)}" data-success-title="${esc(status.successTitle)}" data-success-body="${esc(status.successBody)}" data-error-message="${esc(status.error)}" data-rate-limit-message="${esc(status.rateLimit)}" novalidate>
+      <form class="request-form reveal" method="post" data-inquiry-form data-inquiry-locale="${esc(t.__key)}" data-validation-message="${esc(status.validation)}" data-submitting-message="${esc(status.submitting)}" data-success-title="${esc(status.successTitle)}" data-success-body="${esc(status.successBody)}" data-error-message="${esc(status.error)}" data-rate-limit-message="${esc(status.rateLimit)}" novalidate>
         <h2 class="request-form__title">${esc(approvedCopy[t.__key].formTitle)}</h2><div class="form-honesty"><p>${esc(t.request.honest)}</p></div>
         ${serviceChoices(t)}
-        <div class="form-grid">${field('name', f.name, p.name, 'text', true, 120, 'name')}${field('email', f.email, p.email, 'email', true, 254, 'email')}${field('company', f.company, p.company, 'text', false, 180, 'organization')}${field('supplier', f.supplier, p.supplier, 'text', true, 240)}${field('url', f.url, p.url, 'url', false, 500, 'url')}${field('chinese', f.chinese, p.chinese, 'text', false, 240)}${field('product', f.product, p.product, 'text', true, 240)}<label class="form-field form-field--wide"><span>${esc(f.question)} <small>${esc(f.required)}</small></span><textarea id="question" name="question" placeholder="${esc(p.question)}" rows="6" maxlength="4000" required></textarea></label></div>
+        <div class="request-topic" data-topic-field hidden>
+          <label class="form-field"><span>${esc(guide.label)}</span><select id="review-topic" data-review-topic aria-describedby="topic-hint"><option value="">${esc(guide.clear)}</option>${topics}</select></label>
+          <p class="field-hint" id="topic-hint" aria-live="polite"></p>
+        </div>
+        <div class="form-grid">${field('name', f.name, p.name, 'text', true, 120, 'name')}${field('email', f.email, p.email, 'email', true, 254, 'email')}${field('company', f.company, p.company, 'text', false, 180, 'organization')}${field('supplier', f.supplier, p.supplier, 'text', true, 240)}${field('url', f.url, p.url, 'url', false, 500, 'url')}${field('chinese', f.chinese, p.chinese, 'text', false, 240)}${field('product', f.product, p.product, 'text', true, 240)}<label class="form-field form-field--wide"><span id="question-label">${esc(f.question)} <small>${esc(f.required)}</small></span><textarea id="question" name="question" aria-labelledby="question-label" placeholder="${esc(p.question)}" rows="6" maxlength="4000"${guidance('question')} required></textarea>${feedback('question')}<span class="field-error" id="question-length" hidden>${esc(help.long)}</span></label></div>
         <label class="form-trap" aria-hidden="true" inert>Website<input name="website" type="text" tabindex="-1" autocomplete="off" maxlength="200"></label>
-        <label class="consent"><input type="checkbox" name="consent" required><span>${esc(f.consent)} <a href="${pathFor(t.__key, 'privacy')}">${esc(approvedCopy[t.__key].privacyLink)}</a></span></label>
-        <button class="button button--ink magnetic" type="submit" data-inquiry-submit><span data-inquiry-submit-label>${esc(f.send)}</span>${arrow()}</button>
-        <p class="form-note">${esc(t.request.after)}</p><p class="form-error" data-form-error role="alert"></p>
+        <label class="consent"><input type="checkbox" name="consent" aria-labelledby="consent-label" required><span><span id="consent-label">${esc(f.consent)}</span> <a href="${pathFor(t.__key, 'privacy')}">${esc(approvedCopy[t.__key].privacyLink)}</a>${feedback('consent')}</span></label>
+        <button class="button button--ink magnetic" type="submit" disabled data-inquiry-submit><span data-inquiry-submit-label>${esc(f.send)}</span>${arrow()}</button>
+        <p class="form-note">${esc(t.request.after)}</p><p class="form-error" data-form-error role="alert"><span data-error-text></span> <a href="mailto:${esc(brandProfile.email)}" data-error-contact hidden>${esc(help.mail)}</a></p>
         <div class="inquiry-status" data-inquiry-status role="status" aria-live="polite" tabindex="-1" hidden><strong data-inquiry-status-title></strong><p data-inquiry-status-message></p></div>
       </form>
       <aside class="request-aside reveal">
@@ -427,6 +442,7 @@ function request(t) {
 
 function checkoutForm(t, product, modifier = '') {
   const labels = t.payment.payments.labels;
+  const gate = t.payment.authGate;
   const termsHref = pathFor(t.__key, 'paymentTerms');
   const quantity = product.quantity ? `<label class="checkout-field"><span>${esc(labels.quantity)} <small>${esc(labels.required)}</small></span><input type="number" name="quantity" min="1" max="100" step="1" value="1" inputmode="numeric" required></label>` : '';
   const reference = product.reference ? `<label class="checkout-field"><span>${esc(labels.reference)} <small>${esc(labels.required)}</small></span><input type="text" name="reference" maxlength="120" autocomplete="off" required></label>` : '';
@@ -435,8 +451,8 @@ function checkoutForm(t, product, modifier = '') {
     <div class="checkout-resume-notice" data-checkout-resume hidden tabindex="-1"><strong>${esc(t.payment.authGate.resumeTitle)}</strong><p>${esc(t.payment.authGate.resumeText)}</p></div>
     ${quantity}${reference}
     <label class="consent checkout-consent"><input type="checkbox" name="terms" required><span>${esc(labels.terms)} <a href="${termsHref}" target="_blank" rel="noopener">${esc(labels.termsLink)}</a></span></label>
-    <p class="checkout-login-note"><span aria-hidden="true">→</span><span>${esc(t.payment.authGate.purchaseNote)}</span></p>
-    <button class="button button--ink" type="submit" data-checkout-button data-default-label="${esc(product.button)}" data-processing-label="${esc(labels.processing)}">${esc(product.button)}${arrow()}</button>
+    <p class="checkout-login-note"><span aria-hidden="true">→</span><span><span data-login-methods data-google="${esc(gate.googleOnly)}" data-email="${esc(gate.emailOnly)}" data-both="${esc(gate.bothMethods)}" data-none="${esc(gate.noMethods)}">${esc(gate.purchaseNote)}</span> <span data-login-return>${esc(gate.confirmAgain)}</span></span></p>
+    <button class="button button--ink" type="submit" disabled data-checkout-button data-default-label="${esc(product.button)}" data-processing-label="${esc(labels.processing)}">${esc(product.button)}${arrow()}</button>
     <p class="form-error" data-checkout-error role="alert"></p>
   </form>`;
 }
@@ -684,6 +700,7 @@ function knowledge(t, page = pageMap.knowledge) {
       ${featured ? `<div class="knowledge-featured" data-knowledge-featured-region>
         <header class="knowledge-index__heading"><p class="kicker">${esc(copy.hub.featured)}</p><h2 id="knowledge-featured-title">${esc(featured.article.topic)}</h2></header>
         ${knowledgeCard(t, featured.spec, featured.article, true)}
+        <template data-featured-row>${knowledgeIndexRow(t, featured.spec, featured.article)}</template>
       </div>` : ''}
       <div class="knowledge-catalog" data-knowledge-catalog-region${rest.length ? '' : ' hidden'}>
         <header class="knowledge-index__heading knowledge-index__heading--latest"><p class="kicker">${esc(runtimeCopy.allNotes)}</p><span>${featured ? '02' : '01'}—${String(records.length).padStart(2, '0')}</span></header>
@@ -708,12 +725,12 @@ function knowledgeArticle(t, page) {
   const copy = t.knowledge;
   const spec = knowledgeSpecById(page.id);
   const article = copy.articles[spec.key];
-  const summaryLabel = article.labels?.summary || copy.ui.quickAnswer;
+  const summaryLabel = spec.contentType === 'industry-knowledge' ? copy.ui.quickAnswer : article.labels?.summary || copy.ui.quickAnswer;
   const note = serviceNotes[spec.key]?.[t.__key];
   const labels = serviceNoteLabels[t.__key];
   const serviceNote = note ? `<aside id="document-review" class="document-review" aria-labelledby="document-review-title">
     <h2 id="document-review-title">${esc(note.title)}</h2><p>${esc(note.body)}</p>
-    <div class="document-review__actions"><a href="${pathFor(t.__key, 'services')}#t1"><span>${esc(labels.scope)}</span></a><a href="${pathFor(t.__key, 'request')}?service=t1"><span>${esc(note.action)}</span></a></div>
+    <div class="document-review__actions"><a href="${pathFor(t.__key, 'services')}#t1"><span>${esc(labels.scope)}</span></a><a href="${pathFor(t.__key, 'request')}?service=t1&amp;topic=${esc(inquiryTopics[spec.key])}"><span>${esc(note.action)}</span></a></div>
   </aside>` : '';
   const checklistLabel = article.labels?.checklist || copy.ui.buyerChecklist;
   const limitsLabel = article.labels?.limits || copy.ui.limits;
@@ -795,7 +812,7 @@ function footer(t, pageId) {
 
 function supportPanel(t) {
   const copy = t.payment.support;
-  return `<button class="support-launch" type="button" aria-label="${esc(copy.open)}" aria-expanded="false" aria-controls="support-panel" data-support-open><span aria-hidden="true">?</span><strong>${esc(copy.open)}</strong></button><div class="support-backdrop" data-support-backdrop hidden></div><aside class="support-panel" id="support-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="support-title" tabindex="-1" inert data-support-panel><header><div><p class="kicker">ZimonAI</p><h2 id="support-title">${esc(copy.title)}</h2></div><button type="button" aria-label="${esc(copy.close)}" data-support-close>×</button></header><p>${esc(copy.intro)}</p><div class="support-contacts">${approvedContacts(t).map((item) => `<div><span>${esc(item.label)}</span>${item.href ? `<a href="${esc(item.href)}"${item.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(item.value)}${arrow()}</a>` : `<strong>${esc(item.value)}</strong><button type="button" aria-live="polite" data-copy-contact="${esc(item.value)}" data-copy-label="${esc(copy.copy)}" data-copied-label="${esc(copy.copied)}" data-copy-error-label="${esc(copy.copyFailed)}">${esc(copy.copy)}</button>`}</div>`).join('')}</div><a class="button button--ink" href="mailto:${esc(brandProfile.email)}?subject=${encodeURIComponent(t.__key === 'en' ? 'ZimonAI service or payment support' : t.__key === 'zh-tw' ? 'ZimonAI 服務或付款協助' : 'ZimonAI 服务或付款协助')}">${esc(copy.emailAction)}${arrow()}</a><p class="support-panel__note">${esc(copy.paymentHelp)}</p></aside>`;
+  return `<div class="support-backdrop" data-support-backdrop hidden></div><aside class="support-panel" id="support-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="support-title" tabindex="-1" inert data-support-panel><header><div><p class="kicker">ZimonAI</p><h2 id="support-title">${esc(copy.title)}</h2></div><button type="button" aria-label="${esc(copy.close)}" data-support-close>×</button></header><p>${esc(copy.intro)}</p><div class="support-contacts">${approvedContacts(t).map((item) => `<div><span>${esc(item.label)}</span>${item.href ? `<a href="${esc(item.href)}"${item.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(item.value)}${arrow()}</a>` : `<strong>${esc(item.value)}</strong><button type="button" aria-live="polite" data-copy-contact="${esc(item.value)}" data-copy-label="${esc(copy.copy)}" data-copied-label="${esc(copy.copied)}" data-copy-error-label="${esc(copy.copyFailed)}">${esc(copy.copy)}</button>`}</div>`).join('')}</div><a class="button button--ink" href="mailto:${esc(brandProfile.email)}?subject=${encodeURIComponent(t.__key === 'en' ? 'ZimonAI service or payment support' : t.__key === 'zh-tw' ? 'ZimonAI 服務或付款協助' : 'ZimonAI 服务或付款协助')}">${esc(copy.emailAction)}${arrow()}</a><p class="support-panel__note">${esc(copy.paymentHelp)}</p></aside>`;
 }
 
 export function renderPage(langKey, pageId, { protectCjk = true } = {}) {
@@ -1021,12 +1038,12 @@ export function renderPage(langKey, pageId, { protectCjk = true } = {}) {
   ${pageId === 'portal' || pageId === 'admin' ? '<link rel="stylesheet" href="/assets/portal.css">' : ''}
   ${pageId === 'admin' ? '<link rel="stylesheet" href="/assets/admin.css">' : ''}
   <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
-  <script type="module" src="/assets/site.js"></script>
-  ${pageId === 'portal' ? '<script type="module" src="/assets/portal.js"></script>' : ''}
-  ${pageId === 'admin' ? '<script type="module" src="/assets/admin.js"></script>' : ''}
+  <script data-cfasync="false" type="module" src="/assets/site.js"></script>
+  ${pageId === 'portal' ? '<script data-cfasync="false" type="module" src="/assets/portal.js"></script>' : ''}
+  ${pageId === 'admin' ? '<script data-cfasync="false" type="module" src="/assets/admin.js"></script>' : ''}
 </head>
 <body class="${pageId === 'portal' ? 'page-portal' : pageId === 'admin' ? 'page-portal page-admin' : page.kind === 'knowledge-category' ? 'page-public page-public--knowledge page-public--knowledge-category' : `page-public page-public--${pageId}`}">
-  ${header(t, pageId)}
+  ${header(t, pageId)}${navigationBootstrap}
   ${page.kind === 'article' ? knowledgeArticle(t, page) : page.kind === 'knowledge-category' ? knowledge(t, page) : renderers[pageId](t, page)}
   ${footer(t, pageId)}
   ${supportPanel(t)}

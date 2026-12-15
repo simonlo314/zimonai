@@ -1,4 +1,32 @@
 // Opt in per article and locale: news stories and other translations stay editorial-only in the body.
+export const inquiryTopics = {
+  indiaBisCrsAdapterRegistration: 'bis',
+  euCommonChargerRules: 'eu-usb-c',
+  ieceeCbCertificate: 'cb'
+};
+
+// Only the public topic travels in the URL. The form stays usable after a language change.
+export const inquiryGuides = {
+  en: {
+    label: 'What should we compare?', clear: 'Another question',
+    bis: ['BIS registration', 'Include the R-number and the model on your quote. Mention any difference in factory addresses.'],
+    'eu-usb-c': ['EU USB-C declaration', 'Name the device being sold and the model on the EU declaration. Is the charger included or sold separately?'],
+    cb: ['CB certificate', 'Compare the model suffix and the voltage and current ratings. Tell us which details differ on the certificate, nameplate or quote.']
+  },
+  'zh-tw': {
+    label: '你想核對哪份資料？', clear: '其他問題',
+    bis: ['BIS 登錄與型號', '請提供 R 號和報價單上的完整型號。如果工廠地址不同，也請告訴我們。'],
+    'eu-usb-c': ['歐盟 USB-C 文件', '請列出要採購的裝置、符合性聲明上的型號，並說明充電器是隨附還是單獨販售。'],
+    cb: ['CB 證書與報價型號', '請比對型號尾碼、額定電壓和電流，告訴我們證書、銘牌和報價單上哪些地方不同。']
+  },
+  'zh-cn': {
+    label: '你想核对哪份资料？', clear: '其他问题',
+    bis: ['BIS 注册与型号', '请提供 R 号和报价单上的完整型号。如果工厂地址不一致，也请告诉我们。'],
+    'eu-usb-c': ['欧盟 USB-C 文件', '请列出要采购的设备、符合性声明上的型号，并说明充电器是随附还是单独销售。'],
+    cb: ['CB 证书与报价型号', '请对比型号后缀、额定电压和电流，说明证书、铭牌和报价单上哪些地方不一致。']
+  }
+};
+
 export const serviceNotes = {
   indiaBisCrsAdapterRegistration: {
     en: {

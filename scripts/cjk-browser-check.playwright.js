@@ -72,7 +72,11 @@ async (page) => {
   };
   await page.route('**/api/analytics*', analyticsHandler);
   await page.route('**/api/client-errors*', clientErrorsHandler);
-  if (isLocal) await page.route('**/api/portal/me', localPortalHandler);
+  const localMethods = route => route.fulfill({ json: { authCapabilities: { google: true, email: false } } });
+  if (isLocal) {
+    await page.route('**/api/auth/methods', localMethods);
+    await page.route('**/api/portal/me', localPortalHandler);
+  }
   const onPageError = (error) => runtimeErrors.push({ type: 'pageerror', url: page.url(), message: error.message });
   const onConsole = (message) => {
     if (message.type() !== 'error') return;
@@ -195,7 +199,7 @@ async (page) => {
           return invalid.length ? [{ text: element.textContent.trim(), invalid }] : [];
         }).slice(0, 20);
       const structuralTopology = [
-        ['.request-aside li', 2],
+        ['.request-aside li', 1],
         ['.buyer-checklist li', 2],
         ['.registration-evidence__disclosure', 2],
         ['.office-evidence__disclosure', 2],
@@ -441,7 +445,7 @@ async (page) => {
             })
             .slice(0, 20);
           const structuralTopology = [
-            ['.request-aside li', 2],
+            ['.request-aside li', 1],
             ['.buyer-checklist li', 2],
             ['.registration-evidence__disclosure', 2],
             ['.office-evidence__disclosure', 2],
@@ -657,27 +661,25 @@ async (page) => {
         const route = '/' + locale + '/services/';
         for (const width of [320, 768, 1280]) {
           await openInteractionPage(locale, route, width);
-          const serviceTabs = page.locator('[data-service-select]');
-          const tabCount = await serviceTabs.count();
-          if (tabCount !== 6) throw new Error(locale + ' ' + width + 'px ' + route + ': expected 6 service tabs, found ' + tabCount);
-          for (const tier of ['t1', 't2', 't3', 't4', 't5', 't6']) {
-            const tabSelector = '[data-service-select="' + tier + '"]';
-            const panelSelector = '[data-service-panel="' + tier + '"]';
-            await page.locator(tabSelector).click();
-            await page.waitForFunction(({ tabSelector: tab, panelSelector: panel }) => {
-              const tabNode = document.querySelector(tab);
-              const panelNode = document.querySelector(panel);
-              return tabNode?.getAttribute('aria-selected') === 'true' && panelNode?.hidden === false;
-            }, { tabSelector, panelSelector });
-            await auditScope({ locale, width, route, state: 'service-' + tier }, panelSelector);
-            const form = page.locator(panelSelector + ' [data-checkout-form]');
-            if (await form.count()) {
-              await form.evaluate((element) => element.requestSubmit());
-              const errorSelector = panelSelector + ' [data-checkout-error]';
-              await waitForNonEmptyText(errorSelector);
-              await auditScope({ locale, width, route, state: 'service-' + tier + '-checkout-invalid' }, panelSelector);
-              if (!page.url().includes(route)) interactionIssues.push(locale + ' ' + width + 'px service-' + tier + ': invalid checkout unexpectedly navigated');
+          for (const tier of ['t1', 't2', 'advanced']) {
+            const panel = '#' + tier;
+            await page.locator('.service-jump a[href="' + panel + '"]').click();
+            await page.waitForFunction(hash => location.hash === hash, panel);
+            await auditScope({ locale, width, route, state: 'service-' + tier }, panel);
+            if (tier === 'advanced' || !isLocal) continue;
+            const form = page.locator(panel + ' [data-checkout-form]');
+            await form.locator('[data-checkout-button]').click();
+            await waitForNonEmptyText(panel + ' [data-checkout-error]');
+            if (!await form.locator('[name="terms"]').evaluate(el => document.activeElement === el)) {
+              interactionIssues.push(locale + ' ' + width + 'px ' + tier + ': checkout consent not focused');
             }
+            await auditScope({ locale, width, route, state: 'service-' + tier + '-checkout-invalid' }, panel);
+          }
+          for (const tier of ['t3', 't4', 't5', 't6']) {
+            await page.locator('#advanced [data-service-cta="' + tier + '"]').click();
+            await page.waitForFunction(t => document.querySelector('[data-service-interest]')?.value === t, tier);
+            await auditScope({ locale, width, route, state: 'request-' + tier }, '[data-inquiry-form]');
+            await openInteractionPage(locale, route, width);
           }
         }
       }
@@ -686,16 +688,17 @@ async (page) => {
         const route = '/' + locale + '/methodology/';
         for (const width of [390, 768, 1280]) {
           await openInteractionPage(locale, route, width);
-          const nodes = page.locator('[data-method-map] [data-method-node]');
-          const nodeCount = await nodes.count();
-          if (nodeCount !== 7) throw new Error(locale + ' ' + width + 'px ' + route + ': expected 7 methodology nodes, found ' + nodeCount);
-          for (let index = 0; index < nodeCount; index += 1) {
-            await nodes.nth(index).click();
-            await page.waitForFunction((currentIndex) => {
-              const items = [...document.querySelectorAll('[data-method-map] [data-method-node]')];
-              return items[currentIndex]?.getAttribute('aria-selected') === 'true';
-            }, index);
-            await auditScope({ locale, width, route, state: 'methodology-node-' + (index + 1) }, '[data-method-map]');
+          await page.locator('.method-intro a[href="#verification-checks"]').click();
+          const selectors = '.method-reading__checks > details';
+          const count = await page.locator(selectors).count();
+          if (count < 1) throw new Error('Missing methodology disclosures');
+          for (let index = 0; index < count; index += 1) {
+            const detail = selectors + ':nth-of-type(' + (index + 1) + ')';
+            const item = page.locator(detail);
+            if (await item.evaluate(el => el.open)) await item.locator('summary').click();
+            await item.locator('summary').click();
+            await item.locator('dl').waitFor({ state: 'visible', timeout: 5000 });
+            await auditScope({ locale, width, route, state: 'methodology-' + (index + 1) }, detail);
           }
         }
       }
@@ -737,11 +740,11 @@ async (page) => {
           const route = '/' + locale + '/request-verification/';
           const width = 320;
           await openInteractionPage(locale, route, width);
-          await page.locator('[data-inquiry-form]').evaluate((form) => form.requestSubmit());
-          await waitForNonEmptyText('[data-inquiry-form] [data-form-error]');
-          await auditScope({ locale, width, route, state: 'request-validation' }, '[data-inquiry-form]');
           if (!isLocal) continue;
-
+          await page.locator('[data-inquiry-submit]').click();
+          await waitForNonEmptyText('[data-inquiry-form] [data-error-text]');
+          await auditScope({ locale, width, route, state: 'request-validation' }, '[data-inquiry-form]');
+          if (await page.locator('[data-inquiry-form] [aria-invalid=true]').count() !== 6) throw new Error('Expected six localized validation errors');
           inquiryResponseMode = 'success';
           await fillValidInquiry(locale);
           await page.locator('[data-inquiry-form]').evaluate((form) => form.requestSubmit());
@@ -757,7 +760,7 @@ async (page) => {
           await page.locator('[data-inquiry-form]').evaluate((form) => form.requestSubmit());
           await page.waitForFunction(() => {
             const form = document.querySelector('[data-inquiry-form]');
-            const error = form?.querySelector('[data-form-error]');
+            const error = form?.querySelector('[data-error-text]');
             return !form?.hasAttribute('aria-busy') && Boolean(error?.textContent.trim());
           });
           await auditScope({ locale, width, route, state: 'request-rate-limit' }, '[data-inquiry-form]');
@@ -1008,7 +1011,10 @@ async (page) => {
     page.off('pageerror', onPageError);
     page.off('console', onConsole);
     page.off('response', onResponse);
-    if (isLocal) await page.unroute('**/api/portal/me', localPortalHandler);
+    if (isLocal) {
+      await page.unroute('**/api/auth/methods', localMethods);
+      await page.unroute('**/api/portal/me', localPortalHandler);
+    }
     await page.unroute('**/api/analytics*', analyticsHandler);
     await page.unroute('**/api/client-errors*', clientErrorsHandler);
   }

@@ -303,7 +303,6 @@ html[data-layout="cjk"] .portal-workspace__header h1 { font-size: 36px; }
   .portal-account > div:nth-child(even) { padding-left: 0; }
   .portal-account__logout { width: 100%; }
   .portal-page + .site-footer .site-footer__top { padding-block: 26px; }
-  html[data-layout="cjk"] .page-portal:not(.page-admin) .support-launch { top: 110px; bottom: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

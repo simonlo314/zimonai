@@ -65,7 +65,8 @@ if (root) {
       expired: copy.auth.errorExpired,
       invalid: copy.auth.errorInvalid,
       service: copy.auth.errorService,
-      email_link_required: copy.auth.errorEmailLinkRequired
+      email_link_required: () => availableMethods.email
+        ? copy.auth.errorEmailLinkRequired : copy.auth.errorEmailLinkSupport
     };
     url.searchParams.delete('auth_error');
     history.replaceState(history.state, '', `${url.pathname}${url.search}${url.hash}`);
@@ -87,7 +88,7 @@ if (root) {
     signedOut.hidden = false;
     signedOut.toggleAttribute('data-auth-unavailable-state', showUnavailable);
     googleLogin.hidden = !methods.google;
-    emailAuthDivider.hidden = !methods.email;
+    emailAuthDivider.hidden = !(methods.google && methods.email);
     emailAuth.hidden = !methods.email;
     unavailable.hidden = !showUnavailable;
     authFeedback.textContent = message;
@@ -328,7 +329,8 @@ if (root) {
       availableMethods = authCapabilities(data);
       if (response.status === 401) {
         const noneAvailable = data.authEnabled === false || (!availableMethods.google && !availableMethods.email);
-        showSignedOut(availableMethods, { message: startupAuthMessage, showUnavailable: noneAvailable });
+        const message = typeof startupAuthMessage === 'function' ? startupAuthMessage() : startupAuthMessage;
+        showSignedOut(availableMethods, { message, showUnavailable: noneAvailable });
         startupAuthMessage = '';
         return;
       }

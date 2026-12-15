@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { serviceNotes } from '../src/knowledge-service-notes.mjs';
+import { serviceNotes, inquiryTopics, inquiryGuides } from '../src/knowledge-service-notes.mjs';
 import { renderPage } from '../src/template.mjs';
 
 const selected = {
@@ -23,7 +23,8 @@ test('only the selected document guides and languages get in-body service links'
       assert.ok(html.indexOf(note) < html.indexOf('id="section-2"'));
       assert.ok(html.indexOf('href="#document-review"') < html.indexOf('id="section-1"'));
       assert.ok(note.includes(`href="${prefix}/services/#t1"`));
-      assert.ok(note.includes(`href="${prefix}/request-verification/?service=t1"`));
+      assert.ok(note.includes(`href="${prefix}/request-verification/?service=t1&amp;topic=${inquiryTopics[key]}"`));
+      for (const translation of Object.values(inquiryGuides)) assert.ok(translation[inquiryTopics[key]]?.[1]);
     }
     assert.doesNotMatch(renderPage('zh-cn', id), /id="document-review"|href="#document-review"/);
   }

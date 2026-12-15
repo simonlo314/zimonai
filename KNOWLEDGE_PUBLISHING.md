@@ -12,6 +12,10 @@ Do not publish generic SEO filler, broad consumer advice, invented cases, client
 
 ### Industry knowledge
 
+Use the shared industry heading (What to check / 查核重點 / 核查要点). Keep news labels separate. Lead with the record or decision the buyer needs to check, not a repeated brand introduction. Make the practical inference clear and distinguish it from the source; the shared editorial credit identifies the publisher.
+
+Only add a service note for an approved document guide and locale. Link a public topic from `src/knowledge-service-notes.mjs` and use the scope in `shared/service-facts.mjs` and `src/positioning-copy.mjs`. Only T2 includes T1; T3–T6 require a separate written scope and quote. Never put buyer or certificate details in a URL.
+
 Industry-knowledge articles answer one concrete buyer question. They should open with a self-contained reader overview, explain the evidence chain and end with a practical checklist and clear limits. The opening is not a yes/no verdict: it must bring together what the document, record or issue actually does, its most important boundary, what that means for an overseas buyer and a useful ZIMONAI editorial interpretation. Do not begin the overview—or any sentence inside it—with “No,” “Yes,” “It depends,” “Not necessarily,” “不能,” “可以,” “不一定” or an equivalent binary answer.
 
 ### Current affairs
@@ -95,6 +99,8 @@ Visual acceptance is a hard publication gate, not a screenshot-generation task. 
 3. Add and document the local image.
 4. Run `npm run build`, `npm run check`, `npm test` and `git diff --check`.
 5. Review desktop and mobile rendering, including the Chinese line breaks.
+   - The built index must place the CB, BIS, UL and CE guides in the first three results in each language. Keep the check on the generated index in `npm run check`; do not pin unrelated articles or insert search queries into page URLs.
+   - When shared navigation, search, checkout prompts, article-to-request links or the inquiry form change, also run `scripts/buyer-browser-check.playwright.js` on a fresh page served from the local build. It mocks authentication and inquiry responses; never run it against production. Use the existing Chinese browser check for layout and review the affected mobile and desktop screens.
 6. Commit the reviewed changes, fetch and compare the current `origin/main`, and synchronize the release to GitHub through a non-force fast-forward push or the repository's required PR process. Confirm the worktree is clean and `HEAD`, the local `origin/main` and the live `origin/main` all identify the reviewed release. If another change has arrived, review and reconcile it and repeat the affected checks before publishing; never overwrite it.
 7. Follow `docs/PRODUCTION_RELEASE.md`: run the read-only `npm run release:preflight`, then publish only through `npm run deploy:production -- --confirm=deploy-zimonai-production`. A routine article release must stop if preflight reports pending database migrations or an unrelated schema/configuration change; database repair or migration requires its own authorized work. Never bypass the release guard with a direct `wrangler pages deploy`, and never treat `--branch=main` as proof that GitHub has been synchronized.
 8. Verify the production article, image, canonical URL, hreflang links, Article schema and sitemap entry. Record the synchronized Git commit and successful production deployment separately; a push alone is not a publication.

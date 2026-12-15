@@ -42,7 +42,7 @@ html { scroll-behavior: auto; }
 .approved-header .brand { width: 205px; flex: 0 0 205px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-decoration: none; }
 .approved-header .brand__logo { width: 177px; height: auto; }
 .approved-header .brand__tagline { padding-left: 4px; color: var(--ad-slate); font-family: var(--sans); font-size: 12px; line-height: 1.4; font-weight: 500; letter-spacing: 0; white-space: nowrap; }
-.approved-header .site-nav { position: static; inset: auto; margin-left: auto; display: flex; align-items: center; gap: 24px; transform: none; visibility: visible; transition: none; border: 0; box-shadow: none; }
+.approved-header .site-nav { position: static; inset: auto; margin-left: 0; display: flex; align-items: center; gap: 24px; transform: none; visibility: visible; transition: none; border: 0; box-shadow: none; }
 .approved-header .nav-link, .approved-header .lang-switch > button { display: inline-flex; align-items: center; gap: 7px; min-height: 48px; border: 0; border-radius: 0; background: none; padding: 0; color: var(--ad-navy); font-size: 14px; font-weight: 600; line-height: 1.4; letter-spacing: 0; white-space: nowrap; }
 .approved-header .nav-link:hover, .approved-header .nav-link[aria-expanded="true"], .approved-header .nav-link[aria-current] { color: var(--ad-blue); }
 .approved-header .nav-link svg { transition: transform .15s; }
@@ -88,6 +88,11 @@ html { scroll-behavior: auto; }
 .approved-header .lang-switch__menu a { padding: 10px 12px; display: block; font-size: 15px; }
 .approved-header .lang-switch__menu a[aria-current] { background: var(--ad-wash); color: var(--ad-blue); }
 .approved-header .nav-toggle { display: none; }
+/* Help belongs to the header at every width, never on top of a result or field. */
+html .approved-header .site-header__inner .support-launch { position: static; flex: 0 0 44px; width: 44px; height: 44px; min-height: 44px; margin-left: auto; padding: 0; justify-content: center; background: transparent; color: var(--ad-navy); border: 0; box-shadow: none; }
+.approved-header .support-launch strong { display: none; }
+.approved-header .support-launch > span:not(.cjk-keep) { width: 30px; height: 30px; border-color: var(--ad-slate); font: 600 17px/1 var(--sans); }
+.support-panel { bottom: 16px; max-height: calc(100dvh - 110px); }
 
 /* Homepage: the approved photograph, evidence reading, then unequal service density. */
 .approved-site .manufacturing-hero { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.15fr); max-width: 1920px; margin: auto; }
@@ -193,6 +198,12 @@ html { scroll-behavior: auto; }
 .approved-site .service-jump a > span { font-size: 13px; color: var(--ad-blue); padding-top: 3px; }
 .approved-site .service-jump strong { font-size: 19px; line-height: 1.4; }
 .approved-site .service-jump small { grid-column: 2; font-size: 13px; color: var(--ad-slate); }
+.approved-site .scope-example { padding-block: 32px 45px; border-top: 1px solid var(--ad-line); }
+.approved-site .scope-example h2 { max-width: 39em; font-size: clamp(22px, 2.1vw, 30px); line-height: 1.35; }
+.approved-site .scope-example dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px 48px; margin-block: 22px 18px; }
+.approved-site .scope-example dt a { display: inline-block; padding: 8px 0; color: var(--ad-blue); text-decoration: underline; text-underline-offset: 4px; font-size: 17px; font-weight: 650; }
+.approved-site .scope-example dd { margin: 0; font-size: 16px; line-height: 1.7; }
+.approved-site .scope-example__limit { color: var(--ad-slate); font-size: 14px; line-height: 1.65; }
 .approved-site .service-detail { padding-block: 62px; border-top: 1px solid var(--ad-line); }
 .approved-site .service-detail--t1 { background: var(--ad-wash); }
 .approved-site .service-detail__layout { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.25fr); gap: 85px; align-items: start; }
@@ -346,6 +357,15 @@ html { scroll-behavior: auto; }
 .approved-site .consent a { text-decoration: underline; }
 .approved-site .form-note { margin-top: 18px; font-size: 12px; }
 .approved-site .form-error { color: #9b2424; }
+.approved-site .request-form :is(input,textarea,select,[role="status"]) { scroll-margin-block: 112px 36px; }
+.approved-site .request-form .form-grid { align-items: start; }
+.approved-site .request-form .field-hint, .approved-site .request-form .field-error { display: block; margin: 7px 0 0; color: var(--ad-slate); font-size: 14px; line-height: 1.6; font-weight: 400; }
+.approved-site .request-form .field-error { color: #9b2424; }
+.approved-site .request-form [hidden] { display: none; }
+.approved-site .request-form .form-error a { text-decoration: underline; }
+.approved-site .request-topic { margin-block: 0 24px; padding: 16px; border-left: 3px solid var(--ad-blue); background: var(--ad-soft, #f7f9fb); }
+.approved-site .request-topic select { width: 100%; max-width: 100%; }
+.approved-site .inquiry-classification { grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr)); }
 .approved-site .request-aside { display: block; padding-top: 10px; background: none; }
 .approved-site .request-aside h2 { font-size: 25px; }
 .approved-site .request-aside > div + div { border-top: 1px solid var(--ad-line); margin-top: 30px; padding-top: 25px; }
@@ -421,7 +441,6 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   .approved-header .site-header__inner { gap: 24px; }
   .approved-header .site-nav { gap: 17px; }
   .approved-header .brand { width: 190px; flex-basis: 190px; }
-  .approved-header .nav-portal { display: none; }
   .approved-site .manufacturing-hero__copy { padding: 50px 34px 42px 48px; }
   .approved-site .manufacturing-hero h1 { font-size: 46px; }
   .approved-site .hero-lead { font-size: 18px; }
@@ -433,13 +452,16 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   .approved-site .advanced-overview { gap: 40px; }
   .approved-site .services-intro, .approved-site .service-detail__layout, .approved-site .advanced-services > div { gap: 50px; }
 }
-@media (max-width: 1050px) {
+/* Same breakpoint as navigation.js, independent of the page layout. */
+@media not all and (min-width: 1200px) {
   .approved-header.site-header { --ad-header-height: 78px; }
   .approved-header .brand__tagline { display: none; }
-  .approved-header .site-header__inner { width: calc(100% - 48px); min-height: 78px; justify-content: space-between; }
-  .approved-header .nav-toggle { display: grid; min-height: 44px; border: 0; background: none; color: var(--ad-navy); }
-  .approved-header .site-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; bottom: auto; margin: 0; background: #fff; padding: 15px 24px 24px; max-height: calc(100dvh - var(--ad-header-height)); overflow-y: auto; overscroll-behavior: contain; box-shadow: 0 20px 24px #142c4926; border-radius: 0; border: 0; }
-  .approved-header .site-nav.is-open { display: block; }
+  .approved-header .site-header__inner { width: calc(100% - 48px); min-height: 78px; gap: 12px; }
+  .approved-header .nav-toggle { display: grid; grid-template: repeat(2, 1px) / auto 18px; align-content: center; gap: 7px 10px; min-height: 44px; border: 0; background: none; color: var(--ad-navy); }
+  .approved-header .nav-toggle[aria-expanded="true"] i:first-of-type { transform: translateY(4px) rotate(45deg); }
+  .approved-header .nav-toggle[aria-expanded="true"] i:last-of-type { transform: translateY(-4px) rotate(-45deg); }
+  .approved-header .site-nav { display: none; position: absolute; left: auto; right: 0; width: min(100%, 560px); height: auto; top: 100%; bottom: auto; margin: 0; background: #fff; padding: 15px 24px 24px; max-height: calc(100dvh - var(--ad-header-height)); overflow-y: auto; overscroll-behavior: contain; box-shadow: 0 20px 24px #142c4926; border-radius: 0; border: 0; }
+  .approved-header .site-nav.is-open { display: block; opacity: 1; pointer-events: auto; }
   body:has(.approved-header .site-nav.is-open) .support-launch { visibility: hidden; pointer-events: none; }
   .approved-header .nav-link, .approved-header .lang-switch > button { width: 100%; justify-content: space-between; min-height: 49px; font-size: 16px; padding: 5px 0; }
   .approved-header .site-nav > .nav-link, .approved-header .site-nav > .nav-portal { display: flex; font-size: 16px; padding: 5px 0; min-height: 49px; }
@@ -455,6 +477,8 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   .approved-header .mega-eyebrow { margin-bottom: 10px; }
   .approved-header .mega-footer__links { gap: 0 22px; }
   .approved-header .lang-switch__menu { position: static; box-shadow: none; border: 0; background: var(--ad-wash); }
+}
+@media (max-width: 1050px) {
   .approved-site .shell, .approved-footer .shell { width: calc(100% - 64px); }
   .approved-site .manufacturing-hero__copy { min-height: 558px; padding: 45px 30px 38px 32px; }
   .approved-site .manufacturing-image { min-height: 558px; }
@@ -498,8 +522,9 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   .approved-site .shell, .approved-footer .shell { width: calc(100% - 40px); }
   .approved-header.site-header { --ad-header-height: 70px; }
   .approved-header .site-header__inner { width: calc(100% - 36px); min-height: 70px; }
-  .approved-header .brand { width: 157px; flex-basis: 157px; }
-  .approved-header .brand__logo { width: 157px; }
+  .approved-header .brand { width: 157px; flex: 0 1 157px; min-width: 0; }
+  .approved-header .brand__logo { width: 100%; }
+  .approved-header .nav-toggle { flex: none; }
   .approved-header .site-nav { max-height: calc(100dvh - var(--ad-header-height)); }
   .approved-header .mega-categories { grid-template-columns: minmax(0,1fr); }
   .approved-header .mega-service { gap: 8px 12px; }
@@ -645,7 +670,7 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   html:not([lang="en"]) .approved-site .tier-primary h3 { font-size: 27px; }
   html:not([lang="en"]) .approved-site .tier-secondary h3 { font-size: 25px; }
 }
-@media (min-width: 1051px) and (max-height: 640px) {
+@media (min-width: 1200px) and (max-height: 640px) {
   .approved-header .mega-panel { padding-block: 18px 14px; gap: 18px 32px; }
   .approved-header .mega-eyebrow { margin-bottom: 8px; }
   .approved-header .mega-service { padding-block: 12px; }

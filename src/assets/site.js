@@ -1,9 +1,13 @@
 import { initializeQaMode } from './qa-mode.js';
-import { initializeNavigation } from './navigation.js';
-import { observeDynamicCjkText } from './cjk-runtime.js';
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-observeDynamicCjkText();
+if (document.documentElement.dataset.layout === 'cjk') {
+  // Existing text is protected at build time. Do not block any controls or
+  // make English visitors download a Chinese dictionary.
+  void import('./cjk-runtime.js')
+    .then(({ observeDynamicCjkText }) => observeDynamicCjkText())
+    .catch(() => reportClientError({ kind: 'resource', category: 'load', resourceType: 'script' }));
+}
 
 const qaExcluded = initializeQaMode(location, document);
 
@@ -200,42 +204,6 @@ if (reducedMotion || !('IntersectionObserver' in window)) {
   revealItems.forEach((item) => revealObserver.observe(item));
 }
 
-function normalizeKnowledgeSearchText(value) {
-  return String(value || '')
-    .normalize('NFKC')
-    .toLocaleLowerCase()
-    .replace(/[\p{P}\p{S}]+/gu, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function compactKnowledgeSearchText(value) {
-  return normalizeKnowledgeSearchText(value).replace(/\s+/g, '');
-}
-
-function knowledgeQueryGroups(value) {
-  const chunks = String(value || '').normalize('NFKC').trim().split(/\s+/).filter(Boolean);
-  const tokens = chunks.map(compactKnowledgeSearchText).filter(Boolean);
-  const language = document.documentElement.lang;
-  const aliasGroups = language === 'zh-Hant'
-    ? [['充電寶', '行動電源', '移動電源']]
-    : language === 'zh-Hans'
-      ? [['充电宝', '移动电源', '行动电源']]
-      : [['powerbank', 'portablecharger']];
-  const normalizedAliases = aliasGroups.map((group) => group.map(compactKnowledgeSearchText));
-  return tokens.map((token) => normalizedAliases.find((group) => group.includes(token)) || [token]);
-}
-
-function knowledgeRecordHaystack(record) {
-  return compactKnowledgeSearchText([
-    record.searchText,
-    record.title,
-    record.topic,
-    record.description,
-    ...(Array.isArray(record.keywords) ? record.keywords : [])
-  ].filter(Boolean).join(' '));
-}
-
 async function initializeKnowledgeIndex(container) {
   const searchForm = container.querySelector('[data-knowledge-search-form]');
   const searchInput = container.querySelector('[data-knowledge-search]');
@@ -253,13 +221,17 @@ async function initializeKnowledgeIndex(container) {
   if (!searchForm || !searchInput || !productSelect || !marketSelect || !countNode || !recordNodes.length) return;
 
   container.setAttribute('aria-busy', 'true');
-  let payload;
+  let payload, search;
   try {
-    const response = await fetch(container.dataset.knowledgeIndexUrl, {
-      headers: { Accept: 'application/json' },
-      credentials: 'same-origin',
-      cache: 'force-cache'
-    });
+    const [response, helpers] = await Promise.all([
+      fetch(container.dataset.knowledgeIndexUrl, {
+        headers: { Accept: 'application/json' },
+        credentials: 'same-origin',
+        cache: 'force-cache'
+      }),
+      import('./knowledge-search.js')
+    ]);
+    search = helpers;
     if (!response.ok) throw new Error('knowledge_index_unavailable');
     payload = await response.json();
   } catch {
@@ -281,7 +253,7 @@ async function initializeKnowledgeIndex(container) {
     ...record,
     products: Array.isArray(record.products) ? record.products : [],
     markets: Array.isArray(record.markets) ? record.markets : [],
-    haystack: knowledgeRecordHaystack(record)
+    fields: search.prepareRecord(record)
   }]));
   if (recordNodes.some((node) => !recordsById.has(node.dataset.knowledgeRecord))) {
     container.removeAttribute('aria-busy');
@@ -318,28 +290,40 @@ async function initializeKnowledgeIndex(container) {
     countNode.textContent = `${countNode.dataset.resultsLabel || ''} ${count} ${count === 1 ? singular : plural}`.trim();
   }
 
+  const list = catalogRegion.querySelector('.knowledge-list');
+  const featured = featuredRegion?.querySelector('[data-knowledge-record]');
+  const featuredRow = featuredRegion?.querySelector('[data-featured-row]')?.content.firstElementChild;
+  const range = catalogRegion.querySelector('.knowledge-index__heading > span');
+  const originalRows = [...list.children];
+  let ranked = false;
   function applyFilters({ syncUrl = true } = {}) {
-    const queryGroups = knowledgeQueryGroups(state.query);
+    const groups = search.knowledgeQueryGroups(state.query, document.documentElement.lang);
+    const searching = groups.length > 0;
+    const rows = [];
     let visibleCount = 0;
-    recordNodes.forEach((node) => {
+    for (const node of recordNodes) {
       const record = recordsById.get(node.dataset.knowledgeRecord);
-      const matchesQuery = queryGroups.every((group) => group.some((token) => record.haystack.includes(token)));
-      const matchesCategory = !state.category || record.category === state.category;
-      const matchesProduct = !state.product || record.products.includes(state.product);
-      const matchesMarket = !state.market || record.markets.includes(state.market);
-      const visible = matchesQuery && matchesCategory && matchesProduct && matchesMarket;
+      const score = search.knowledgeScore(record.fields, groups);
+      const visible = score >= 0
+        && (!state.category || record.category === state.category)
+        && (!state.product || record.products.includes(state.product))
+        && (!state.market || record.markets.includes(state.market));
       node.hidden = !visible;
       if (visible) visibleCount += 1;
-    });
+      if (node !== featured || searching) rows.push({ node: node === featured ? featuredRow : node, score, visible });
+    }
 
-    if (featuredRegion) {
-      const featuredRecord = featuredRegion.querySelector('[data-knowledge-record]');
-      featuredRegion.hidden = !featuredRecord || featuredRecord.hidden;
+    // Reorder the actual links, including the featured story, for keyboard readers.
+    if (searching) {
+      const ordered = rows.filter(row => row.visible).sort((a, b) => b.score - a.score);
+      list.replaceChildren(...ordered.map(row => row.node));
+    } else if (ranked) {
+      list.replaceChildren(...originalRows);
     }
-    if (catalogRegion) {
-      const catalogRecords = [...catalogRegion.querySelectorAll('[data-knowledge-record]')];
-      catalogRegion.hidden = !catalogRecords.some((node) => !node.hidden);
-    }
+    ranked = searching;
+    if (range) range.hidden = searching || Boolean(state.product || state.market || (!fixedCategory && state.category));
+    if (featuredRegion) featuredRegion.hidden = searching || !featured || featured.hidden;
+    catalogRegion.hidden = !rows.some(row => row.visible);
     if (emptyNode) emptyNode.hidden = visibleCount !== 0;
     setResultCount(visibleCount);
     const hasMutableFilter = Boolean(state.query || state.product || state.market || (!fixedCategory && state.category));
@@ -401,68 +385,24 @@ async function initializeKnowledgeIndex(container) {
 const knowledgeIndex = document.querySelector('[data-knowledge-index]');
 if (knowledgeIndex) void initializeKnowledgeIndex(knowledgeIndex);
 
-initializeNavigation();
-const serviceSelectors = [...document.querySelectorAll('[data-service-select]')];
+const inquiryTopic = document.querySelector('[data-review-topic]');
+const allowedTopics = new Set(Array.from(inquiryTopic?.options || [], option => option.value).filter(Boolean));
 function syncEquivalentLinks() {
+  const params = new URLSearchParams(location.search);
   document.querySelectorAll('[data-equivalent-language]').forEach(link => {
     const url = new URL(link.href);
     url.hash = /^#[a-zA-Z0-9_-]{1,100}$/.test(location.hash) ? location.hash : '';
     // Never propagate authentication tokens, email addresses or arbitrary query data.
-    for (const key of ['service', 'interest']) {
-      const value = new URLSearchParams(location.search).get(key);
-      if (value && /^(t[1-6]|advanced|unsure)$/.test(value)) url.searchParams.set(key, value);
-    }
+    for (const key of ['service', 'interest', 'topic']) url.searchParams.delete(key);
+    const service = params.get('service');
+    if (/^(t1|t2|advanced|unsure)$/.test(service)) url.searchParams.set('service', service);
+    if (service === 'advanced' && /^t[3-6]$/.test(params.get('interest'))) url.searchParams.set('interest', params.get('interest'));
+    if (allowedTopics.has(params.get('topic'))) url.searchParams.set('topic', params.get('topic'));
     link.href = url.href;
   });
 }
 syncEquivalentLinks();
 window.addEventListener('hashchange', syncEquivalentLinks);
-
-const servicePanels = [...document.querySelectorAll('[data-service-panel]')];
-function selectServiceTier(id, updateUrl = false) {
-  if (!serviceSelectors.some((item) => item.dataset.serviceSelect === id)) return;
-  serviceSelectors.forEach((item) => {
-    const active = item.dataset.serviceSelect === id;
-    item.classList.toggle('is-active', active);
-    item.setAttribute('aria-selected', String(active));
-    item.tabIndex = active ? 0 : -1;
-  });
-  servicePanels.forEach((panel) => {
-    const active = panel.dataset.servicePanel === id;
-    panel.hidden = !active;
-    panel.classList.toggle('is-active', active);
-  });
-  if (updateUrl) history.replaceState(null, '', `#${id}`);
-}
-serviceSelectors.forEach((selector) => selector.addEventListener('click', () => {
-  trackAnalytics('tier_select', selector.dataset.serviceSelect || 'unknown');
-  selectServiceTier(selector.dataset.serviceSelect, true);
-}));
-if (serviceSelectors.length) {
-  const requestedTier = location.hash.slice(1);
-  selectServiceTier(serviceSelectors.some((item) => item.dataset.serviceSelect === requestedTier) ? requestedTier : serviceSelectors[0].dataset.serviceSelect);
-  window.addEventListener('hashchange', () => selectServiceTier(location.hash.slice(1)));
-}
-
-const methodNodes = [...document.querySelectorAll('[data-method-node]')];
-const methodFields = {
-  check: document.querySelector('[data-method-check]'),
-  why: document.querySelector('[data-method-why]'),
-  source: document.querySelector('[data-method-source]'),
-  results: document.querySelector('[data-method-results]')
-};
-methodNodes.forEach((node) => node.addEventListener('click', () => {
-  methodNodes.forEach((item) => {
-    const active = item === node;
-    item.classList.toggle('is-active', active);
-    item.setAttribute('aria-selected', String(active));
-  });
-  Object.entries(methodFields).forEach(([key, field]) => {
-    if (!field) return;
-    field.animate?.([{ opacity: .1, transform: 'translateY(5px)' }, { opacity: 1, transform: 'none' }], { duration: reducedMotion ? 1 : 260, easing: 'ease-out' });
-    field.textContent = node.dataset[key] || '';
-  });
-}));
 
 const cursorLabel = document.querySelector('[data-cursor-label]');
 if (cursorLabel && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -501,27 +441,98 @@ function syncServiceInterest() {
   serviceInterest.closest('[data-service-interest-field]').hidden = !advanced;
   if (!advanced) serviceInterest.value = 'unsure';
 }
+function syncInquiryLink() {
+  const url = new URL(location.href);
+  const next = {
+    service: serviceGroup.value === 'unsure' ? '' : serviceGroup.value,
+    interest: serviceGroup.value === 'advanced' && serviceInterest.value !== 'unsure' ? serviceInterest.value : '',
+    topic: inquiryTopic?.value
+  };
+  for (const [key, value] of Object.entries(next)) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  try { history.replaceState(history.state, '', url); }
+  catch { /* A blocked history update must not hide an accepted request. */ }
+  syncEquivalentLinks();
+}
+function syncTopicHint() {
+  const option = inquiryTopic?.selectedOptions[0];
+  if (option) inquiryForm.querySelector('#topic-hint').textContent = option.dataset.hint || '';
+}
+function topicPrefix() {
+  if (!allowedTopics.has(inquiryTopic?.value)) return '';
+  return `[${inquiryTopic.selectedOptions[0].textContent.trim()}]\n`;
+}
+function inquiryFieldValid(field) {
+  const feedback = inquiryForm.querySelector(`[data-field-error="${field.name}"]`);
+  if (!feedback) return true;
+  const value = field.value.trim();
+  let valid = field.validity.valid && (!field.required || Boolean(value));
+  if (field.type === 'email' && valid) {
+    const [local, domain] = value.split('@');
+    valid = local.length <= 64 && !/(^\.|\.\.|\.$)/.test(local) && domain.includes('.');
+  }
+  if (field.type === 'url' && value && valid) valid = /^https?:\/\//i.test(value);
+  feedback.hidden = valid;
+  if (field.name === 'question') {
+    const tooLong = (topicPrefix() + value).length > field.maxLength;
+    inquiryForm.querySelector('#question-length').hidden = !tooLong;
+    if (tooLong) valid = false;
+  }
+  if (valid) field.removeAttribute('aria-invalid');
+  else field.setAttribute('aria-invalid', 'true');
+  const hints = field.name === 'product' ? ['product-hint'] : field.name === 'question' ? ['topic-hint'] : [];
+  if (!valid) hints.push(feedback.hidden ? 'question-length' : feedback.id);
+  if (hints.length) field.setAttribute('aria-describedby', hints.join(' '));
+  else field.removeAttribute('aria-describedby');
+  return valid;
+}
+function inquiryFeedback(message = '', contact = false) {
+  inquiryForm.querySelector('[data-error-text]').textContent = message;
+  inquiryForm.querySelector('[data-error-contact]').hidden = !contact;
+}
 if (serviceGroup && serviceInterest) {
   const params = new URLSearchParams(location.search);
   if (['t1', 't2', 'advanced', 'unsure'].includes(params.get('service'))) serviceGroup.value = params.get('service');
   if (serviceGroup.value === 'advanced' && ['t3', 't4', 't5', 't6'].includes(params.get('interest'))) serviceInterest.value = params.get('interest');
   syncServiceInterest();
-  serviceGroup.addEventListener('change', syncServiceInterest);
+  serviceGroup.addEventListener('change', () => { syncServiceInterest(); syncInquiryLink(); });
+  serviceInterest.addEventListener('change', syncInquiryLink);
+  if (inquiryTopic && allowedTopics.has(params.get('topic'))) {
+    inquiryTopic.value = params.get('topic');
+    inquiryTopic.closest('[data-topic-field]').hidden = false;
+    syncTopicHint();
+    inquiryTopic.addEventListener('change', () => {
+      syncTopicHint();
+      syncInquiryLink();
+      const question = inquiryForm.elements.question;
+      if (question.hasAttribute('aria-invalid')) inquiryFieldValid(question);
+    });
+  }
+  inquiryForm.addEventListener('input', ({ target }) => {
+    if (!target.hasAttribute('aria-invalid')) return;
+    inquiryFieldValid(target);
+    if (!inquiryForm.querySelector('[aria-invalid="true"]')) inquiryFeedback();
+  });
 }
 inquiryForm?.addEventListener('submit', async (event) => {
   event.preventDefault();
-  const error = inquiryForm.querySelector('[data-form-error]');
+  if (inquiryForm.getAttribute('aria-busy') === 'true') return;
   const status = inquiryForm.querySelector('[data-inquiry-status]');
   const statusTitle = inquiryForm.querySelector('[data-inquiry-status-title]');
   const statusMessage = inquiryForm.querySelector('[data-inquiry-status-message]');
   const submit = inquiryForm.querySelector('[data-inquiry-submit]');
   const submitLabel = inquiryForm.querySelector('[data-inquiry-submit-label]');
   const defaultLabel = submitLabel?.textContent || '';
-  if (error) error.textContent = '';
+  inquiryFeedback();
   if (status) status.hidden = true;
-  if (!inquiryForm.checkValidity()) {
-    inquiryForm.reportValidity();
-    if (error) error.textContent = inquiryForm.dataset.validationMessage || '';
+  const errors = [...inquiryForm.querySelectorAll('[data-field-error]')]
+    .map(node => inquiryForm.elements.namedItem(node.dataset.fieldError))
+    .filter(field => !inquiryFieldValid(field));
+  if (errors.length) {
+    inquiryFeedback(inquiryForm.dataset.validationMessage);
+    errors[0].focus();
     return;
   }
   const formData = new FormData(inquiryForm);
@@ -537,7 +548,7 @@ inquiryForm?.addEventListener('submit', async (event) => {
     url: value('url'),
     chinese: value('chinese'),
     product: value('product'),
-    question: value('question'),
+    question: topicPrefix() + value('question'),
     consent: formData.get('consent') === 'on',
     website: value('website')
   };
@@ -553,13 +564,15 @@ inquiryForm?.addEventListener('submit', async (event) => {
     });
     const result = await response.json().catch(() => ({}));
     if (!response.ok || result.accepted !== true || !result.reference) {
-      if (error) error.textContent = response.status === 429
-        ? inquiryForm.dataset.rateLimitMessage || inquiryForm.dataset.errorMessage || ''
-        : inquiryForm.dataset.errorMessage || '';
+      if (response.status === 429) inquiryFeedback(inquiryForm.dataset.rateLimitMessage);
+      else inquiryFeedback(inquiryForm.dataset.errorMessage, true);
       return;
     }
     inquiryForm.reset();
     syncServiceInterest();
+    syncTopicHint();
+    if (inquiryTopic) inquiryTopic.closest('[data-topic-field]').hidden = true;
+    syncInquiryLink();
     if (statusTitle) statusTitle.textContent = inquiryForm.dataset.successTitle || '';
     if (statusMessage) statusMessage.textContent = `${inquiryForm.dataset.successBody || ''} ${result.reference}`.trim();
     if (status) {
@@ -569,13 +582,15 @@ inquiryForm?.addEventListener('submit', async (event) => {
     trackAnalytics('request_submit', 'accepted');
     trackAnalytics('inquiry_classified', `${payload.serviceGroup}:${payload.serviceInterest}`);
   } catch {
-    if (error) error.textContent = inquiryForm.dataset.errorMessage || '';
+    inquiryFeedback(inquiryForm.dataset.errorMessage, true);
   } finally {
     inquiryForm.removeAttribute('aria-busy');
     if (submit) submit.disabled = false;
     if (submitLabel) submitLabel.textContent = defaultLabel;
   }
 });
+
+if (inquiryForm) inquiryForm.querySelector('[data-inquiry-submit]').disabled = false;
 
 const supportOpen = document.querySelector('[data-support-open]');
 const supportClose = document.querySelector('[data-support-close]');
@@ -678,6 +693,25 @@ function currentLocale() {
 }
 
 const checkoutForms = [...document.querySelectorAll('[data-checkout-form]')];
+async function showLoginMethods() {
+  try {
+    const response = await fetch('/api/auth/methods', {
+      credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' }
+    });
+    if (!response.ok) return;
+    const { authCapabilities: methods } = await response.json();
+    if (typeof methods?.google !== 'boolean' || typeof methods.email !== 'boolean') return;
+    const key = methods.google ? (methods.email ? 'both' : 'google') : (methods.email ? 'email' : 'none');
+    for (const form of checkoutForms) {
+      const note = form.querySelector('[data-login-methods]');
+      note.textContent = note.dataset[key];
+      form.querySelector('[data-login-return]').hidden = key === 'none';
+    }
+  } catch {
+    // The static message promises no particular sign-in option.
+  }
+}
+if (checkoutForms.length) void showLoginMethods();
 const paymentParams = new URLSearchParams(location.search);
 const requestedPaymentItem = paymentParams.get('item');
 const resumedPaymentItem = paymentParams.get('resume_purchase');
@@ -721,7 +755,6 @@ if (resumedPaymentItem) {
   if (intent?.product === resumedPaymentItem && intent.locale === currentLocale()) {
     const form = document.querySelector(`[data-checkout-form][data-product="${CSS.escape(intent.product)}"]`);
     if (form) {
-      if (['t1', 't2'].includes(intent.product)) selectServiceTier(intent.product, true);
       const quantity = form.querySelector('[name="quantity"]');
       const reference = form.querySelector('[name="reference"]');
       if (quantity) quantity.value = String(intent.quantity);
@@ -742,6 +775,7 @@ if (resumedPaymentItem) {
 checkoutForms.forEach((form) => form.addEventListener('submit', async (event) => {
   event.preventDefault();
   const button = form.querySelector('[data-checkout-button]');
+  if (button.disabled) return;
   const error = form.querySelector('[data-checkout-error]');
   if (error) error.textContent = '';
   if (!form.checkValidity()) {
@@ -766,6 +800,7 @@ checkoutForms.forEach((form) => form.addEventListener('submit', async (event) =>
     return;
   }
   try {
+    button.disabled = true;
     const sessionResponse = await fetch('/api/portal/me', {
       credentials: 'same-origin',
       headers: { Accept: 'application/json' }
@@ -813,6 +848,7 @@ checkoutForms.forEach((form) => form.addEventListener('submit', async (event) =>
     button.innerHTML = `${button.dataset.defaultLabel}<svg class="icon-arrow" aria-hidden="true" viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5"/></svg>`;
   }
 }));
+for (const form of checkoutForms) form.querySelector('[data-checkout-button]').disabled = false;
 
 const paymentResult = document.querySelector('[data-payment-result]');
 const receipt = document.querySelector('.payment-receipt');

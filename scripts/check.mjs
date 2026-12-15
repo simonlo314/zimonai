@@ -13,6 +13,7 @@ import {
   knowledgePageDefinitions
 } from '../src/knowledge-content.mjs';
 import { knowledgeSummaryIssues } from '../src/knowledge-summary-policy.mjs';
+import { knowledgeQueryGroups, knowledgeScore, prepareRecord } from '../src/assets/knowledge-search.js';
 import { portalContent } from '../src/portal-content.mjs';
 import { adminContent } from '../src/admin-content.mjs';
 import { cjkProtectedTerms, stripCjkProtectionMarkup } from '../src/cjk-linebreak.mjs';
@@ -160,15 +161,20 @@ for (const [cssFile, cssSource] of [
     }
   }
 }
-for (const required of ['Intl.Segmenter', "'zh-tw'", "'zh-cn'", 'cjk-keep--${kind}', 'ordinalPattern']) {
+const generatedPatterns = await readFile(path.join(dist, 'assets', 'cjk-patterns.js'), 'utf8');
+for (const required of ['Intl.Segmenter', 'ordinalPattern', 'datePattern', 'technicalMeasurementPattern', 'technical.test(value)', 'export function cjkParts']) {
+  if (!generatedPatterns.includes(required)) errors.push(`shared CJK module missing ${required}`);
+}
+for (const required of ["'zh-tw'", "'zh-cn'", 'cjk-keep--${kind}', 'cjkParts(value, locale', 'cjk-patterns.js']) {
   if (!sourceCjkLinebreak.includes(required)) errors.push(`CJK semantic line-break source missing ${required}`);
 }
-for (const required of ['MutationObserver', 'characterData', 'cjk-terms.js', 'cjk-patterns.js', 'technicalMeasurementPattern', 'datePattern', 'hasTechnicalMeasurement', 'observeDynamicCjkText']) {
+for (const required of ['MutationObserver', 'characterData', 'cjk-terms.js', 'cjk-patterns.js', 'cjkParts(node.data, locale', 'observeDynamicCjkText']) {
   if (!`${sourceCjkRuntime}\n${sourceJs}`.includes(required)) errors.push(`dynamic CJK semantic line-break source missing ${required}`);
 }
 const generatedCjkTerms = await readFile(path.join(dist, 'assets', 'cjk-terms.js'), 'utf8');
 const generatedSiteJs = await readFile(path.join(dist, 'assets', 'site.js'), 'utf8');
 const generatedCjkRuntime = await readFile(path.join(dist, 'assets', 'cjk-runtime.js'), 'utf8');
+if (!/\.\/knowledge-search\.js\?v=[a-f0-9]{12}/.test(generatedSiteJs)) errors.push('knowledge search import is not cache-versioned');
 if (!/\.\/cjk-runtime\.js\?v=[a-f0-9]{12}/.test(generatedSiteJs)) errors.push('dynamic CJK runtime import is not cache-versioned');
 if (!/\.\/cjk-terms\.js\?v=[a-f0-9]{12}/.test(generatedCjkRuntime)) errors.push('dynamic CJK vocabulary import is not cache-versioned');
 if (!/\.\/cjk-patterns\.js\?v=[a-f0-9]{12}/.test(generatedCjkRuntime)) errors.push('dynamic CJK pattern import is not cache-versioned');
@@ -181,7 +187,7 @@ for (const locale of ['zh-tw', 'zh-cn']) {
     }
   }
 }
-if (/&nbsp;|word-break:\s*keep-all|<br\s*\/>/i.test(sourceCjkLinebreak)) errors.push('CJK semantic protection uses a forbidden hard-break workaround');
+if (/&nbsp;|word-break:\s*keep-all|<br\s*\/>/i.test(sourceCjkLinebreak + generatedPatterns)) errors.push('CJK semantic protection uses a forbidden hard-break workaround');
 if (/font-size:\s*(?:8|9|10|11)px/.test(`${sourceCss}\n${sourcePortalCss}\n${sourceAdminCss}`)) errors.push('CSS contains public text below the 12px readability floor');
 if (!sourcePolicy.includes('Traditional and Simplified Chinese are separate editorial versions')) errors.push('content policy does not preserve independent Chinese writing');
 if (brandProfile.office.address !== brandProfile.registration.registeredAddressZhHans) errors.push('approved reception address differs from registered address');
@@ -244,7 +250,10 @@ for (const [langKey, lang] of Object.entries(languages)) {
     continue;
   }
   if (index.locale !== langKey || !/^[a-f0-9]{12}$/.test(index.generatedFrom || '')) errors.push(`${indexFile}: invalid locale or version`);
-  if (!Array.isArray(index.records) || index.records.length !== knowledgeArticleSpecs.length) errors.push(`${indexFile}: incomplete article records`);
+  if (!Array.isArray(index.records) || index.records.length !== knowledgeArticleSpecs.length) {
+    errors.push(`${indexFile}: incomplete article records`);
+    continue;
+  }
   const recordIds = new Set();
   for (const record of index.records || []) {
     if (recordIds.has(record.id)) errors.push(`${indexFile}: duplicate article ${record.id}`);
@@ -256,6 +265,22 @@ for (const [langKey, lang] of Object.entries(languages)) {
       if (!Array.isArray(record[field]) || !record[field].length) errors.push(`${indexFile}: ${record.id || 'unknown'} missing ${field}`);
     }
     if (/[?#]/.test(record.url || '')) errors.push(`${indexFile}: article URL must not contain a query or hash`);
+  }
+
+  // Test the serialized index, not a reconstruction from article source.
+  const records = index.records.filter(r => Array.isArray(r.keywords))
+    .map(record => ({ id: record.id, fields: prepareRecord(record) }));
+  const guides = {
+    CB: 'knowledge-iecee-cb-certificate',
+    BIS: 'knowledge-india-bis-crs-adapter-registration',
+    UL: 'knowledge-ul-file',
+    CE: 'knowledge-ce-marking'
+  };
+  for (const [query, expected] of Object.entries(guides)) {
+    const groups = knowledgeQueryGroups(query, lang.htmlLang);
+    const top = records.map(({ id, fields }) => ({ id, score: knowledgeScore(fields, groups) }))
+      .filter(({ score }) => score >= 0).sort((a, b) => b.score - a.score).slice(0, 3);
+    if (!top.some(({ id }) => id === expected)) errors.push(`${indexFile}: ${query} should surface ${expected} in the first three results`);
   }
 
   for (const page of knowledgeCategoryPages) {
@@ -522,7 +547,14 @@ for (const href of ['mailto:simonlo@zimonai.com', 'tel:+8619575746458', 'tel:+88
 for (const dialogAttribute of ['role="dialog"', 'aria-modal="true"', 'aria-labelledby="support-title"', 'data-copy-error-label=']) {
   if (!sourceTemplate.includes(dialogAttribute)) errors.push(`support dialog accessibility hook missing: ${dialogAttribute}`);
 }
-if (!sourceTemplate.includes('class="support-launch" type="button" aria-label="${esc(copy.open)}"')) errors.push('support launcher is missing its explicit localized accessible name');
+for (const [locale, language] of Object.entries(languages)) {
+  const home = await readFile(path.join(dist, language.prefix || '', 'index.html'), 'utf8');
+  const launchers = home.match(/<button\b[^>]*\bdata-support-open\b[^>]*>/g) || [];
+  if (launchers.length !== 1 || !launchers[0].includes(`aria-label="${paymentContent[locale].support.open}"`)
+    || !launchers[0].includes('aria-controls="support-panel"')) {
+    errors.push(`${locale}: support launcher needs a unique localized accessible name and a dialog target`);
+  }
+}
 for (const behavior of ['supportPanel.inert = !open', "event.key !== 'Tab'", "document.execCommand('copy')", "classList.toggle('is-copied'"]) {
   if (!sourceJs.includes(behavior)) errors.push(`support dialog behavior missing: ${behavior}`);
 }

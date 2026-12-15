@@ -21,9 +21,9 @@ Every commercial page should answer concrete buyer questions: who the service is
 ## Approved category and service architecture
 
 - Public positioning is limited to chargers, power adapters, power banks, GaN fast chargers and their upstream components.
-- The service catalogue is a T1–T6 staircase. A higher tier inherits the work named in the lower tier and adds the stated access or execution.
+- Use `shared/service-facts.mjs` for the public names, prices, limits and timing, and `src/positioning-copy.mjs` for scope. Only T2 includes T1. T3–T6 are separately quoted assignments; their IDs imply no inherited work. Confirm the scope in writing.
 - Every tier must visibly state what it excludes and whether supplier consent is required.
-- Never invent a business-model exclusion. ZimonAI may search for and recommend suppliers, perform agreed quality work and manage verification across a sourcing process. Exact inclusions are defined by the selected tier and assignment.
+- Review suppliers already identified by the buyer. Do not offer supplier sourcing, referrals, product quality inspection, product certification or bank verification of account ownership. Distinguish an agreed evidence review from a guarantee of safety, quality or delivery.
 - Taipei and Shenzhen are the operating bases. Do not publish a fixed list of serviceable cities or imply that all work is limited to South China.
 
 ## Chinese is independently written

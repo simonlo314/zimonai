@@ -1314,7 +1314,8 @@ html[data-layout="cjk"] .knowledge-hero h1 { max-width: 11em; letter-spacing: 0;
 .knowledge-search__field:focus-within { border-color: var(--blue); background: #fff; box-shadow: 0 0 0 4px rgba(45,100,174,.11); }
 .knowledge-search__field svg { width: 23px; height: 23px; fill: none; stroke: var(--blue); stroke-width: 1.7; }
 .knowledge-search__field input { width: 100%; min-width: 0; height: 58px; padding: 0; border: 0; color: var(--ink); background: transparent; font-size: 17px; }
-.knowledge-search__field input:focus-visible { outline: 3px solid #1d718a; outline-offset: 3px; border-radius: 4px; }
+.knowledge-search__field:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+.knowledge-search__field input:focus-visible { outline: none; }
 .knowledge-search__field input::placeholder { color: #586b82; opacity: 1; }
 .knowledge-search > p { grid-column: 2; margin: -8px 0 0; color: #586a80; font-size: 13px; line-height: 1.55; }
 .knowledge-filters { padding: 25px 35px 29px; border-top: 1px solid #d3dde7; background: #f1f5f8; }

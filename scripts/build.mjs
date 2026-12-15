@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { languages, pages } from '../src/content.mjs';
 import { knowledgeArticleSpecs, knowledgeContent } from '../src/knowledge-content.mjs';
 import { cjkProtectedTerms } from '../src/cjk-linebreak.mjs';
+import { knowledgeBody } from '../src/knowledge-index.mjs';
 import { renderPage } from '../src/template.mjs';
 import { buildDirectory } from './build-directory.mjs';
 
@@ -33,6 +34,8 @@ assetHash.update(await readFile(path.join(root, 'src', 'cjk-linebreak.mjs')));
 const assetVersion = assetHash.digest('hex').slice(0, 12);
 const knowledgeIndexVersion = createHash('sha256')
   .update(await readFile(path.join(root, 'src', 'knowledge-content.mjs')))
+  .update(await readFile(path.join(root, 'src', 'knowledge-index.mjs')))
+  .update(await readFile(path.join(sourceAssets, 'knowledge-search.js')))
   .digest('hex')
   .slice(0, 12);
 
@@ -66,9 +69,9 @@ await writeFile(
   'utf8'
 );
 for (const [file, dependency] of [
-  ['site.js', 'navigation.js'],
   ['site.js', 'qa-mode.js'],
   ['site.js', 'cjk-runtime.js'],
+  ['site.js', 'knowledge-search.js'],
   ['cjk-runtime.js', 'cjk-terms.js'],
   ['cjk-runtime.js', 'cjk-patterns.js']
 ]) {
@@ -80,22 +83,6 @@ await cp(path.join(sourceAssets, 'zimonai-shield-icon-mono-white.svg'), path.joi
 await cp(path.join(sourceAssets, 'zimonai-shield-favicon.png'), path.join(dist, 'zimonai-shield-favicon.png'));
 await cp(path.join(sourceAssets, 'favicon.ico'), path.join(dist, 'favicon.ico'));
 await cp(path.join(sourceAssets, 'apple-touch-icon.png'), path.join(dist, 'apple-touch-icon.png'));
-
-function searchableStrings(value) {
-  if (typeof value === 'string') return [value];
-  if (Array.isArray(value)) return value.flatMap(searchableStrings);
-  if (value && typeof value === 'object') return Object.values(value).flatMap(searchableStrings);
-  return [];
-}
-
-function normalizeSearchText(value) {
-  return String(value || '')
-    .normalize('NFKC')
-    .toLocaleLowerCase()
-    .replace(/[\p{P}\p{S}]+/gu, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
 
 function knowledgeArticlePath(langKey, spec) {
   const prefix = languages[langKey].prefix;
@@ -118,7 +105,7 @@ for (const langKey of Object.keys(languages)) {
       keywords,
       datePublished: spec.datePublished,
       readTime: article.readTime,
-      searchText: normalizeSearchText(searchableStrings({ article, sources: spec.sources, keywords }).join(' '))
+      searchText: knowledgeBody(article)
     };
   });
   await writeFile(

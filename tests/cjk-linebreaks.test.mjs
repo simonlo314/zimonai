@@ -782,6 +782,11 @@ test('demonstratives and non-numeric quantifiers stay attached to their measure 
 
 test('closing punctuation stays with the semantic unit before it', () => {
   for (const [locale, value, expected] of [
+    ['zh-tw', '均熱板。Apple', '均熱板。'],
+    ['zh-tw', '降噪，高階版', '降噪，'],
+    ['zh-tw', 'Level 3「電源適配器或充電器」', '「電源適配器'],
+    ['zh-cn', 'Level 3“电源适配器或充电器”', '“电源适配器'],
+    ['zh-cn', '预售，10 月 23 日开售。', '预售，'],
     ['zh-tw', '符合性聲明，下一步', '符合性聲明，'],
     ['zh-tw', '插腳、電路板', '插腳、'],
     ['zh-cn', '欧盟联系地址，下一步', '欧盟联系地址，'],
@@ -832,8 +837,8 @@ test('visually reviewed summary phrases are protected without broad grammatical 
 
 test('single-character ICU segments are coalesced into local technical compounds', () => {
   for (const [locale, value, compounds] of [
-    ['zh-tw', '風道、感測器與韌體、雙風道、獨立評測與合規', ['風道', '感測器', '韌體', '雙風道', '獨立評測', '合規']],
-    ['zh-cn', '风道、传感器与固件、双风道、独立评测与合规', ['风道', '传感器', '固件', '双风道', '独立评测', '合规']]
+    ['zh-tw', '風道、感測器與韌體、雙風道、獨立評測與合規', ['風道、', '感測器', '韌體、', '雙風道、', '獨立評測', '合規']],
+    ['zh-cn', '风道、传感器与固件、双风道、独立评测与合规', ['风道、', '传感器', '固件、', '双风道、', '独立评测', '合规']]
   ]) {
     const protectedText = protectCjkText(value, locale);
     assert.equal(removeProtectionMarkup(protectedText), value);

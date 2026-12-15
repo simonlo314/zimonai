@@ -3,7 +3,7 @@ export function initializeNavigation(root = document, view = window) {
   const nav = root.querySelector('[data-nav]');
   const toggle = root.querySelector('[data-nav-toggle]');
   if (!nav || !toggle) return;
-  const desktop = view.matchMedia('(min-width: 1051px)');
+  const desktop = view.matchMedia('(min-width: 1200px)');
   const hover = view.matchMedia('(hover: hover) and (pointer: fine)');
   const language = root.querySelector('[data-lang-switch]');
   const languageButton = root.querySelector('[data-lang-button]');

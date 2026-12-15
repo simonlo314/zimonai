@@ -34,6 +34,14 @@ const summaryRules = {
   }
 };
 
+// An actionable interpretation can stand on its own without a publisher
+// catchphrase. This is a screening rule; editors still check the evidence.
+const practicalJudgement = {
+  en: /(?:^|[.!?;]\s+)(?:(?:if|when|before|unless|where|without|for buyers|for procurement)\b[^.!?]{0,150}\b(?:ask|check|compare|match|request|look|use|treat|keep|hold|review|verify|confirm|trace|separate|require|flag|do not|have|record|identify|seek|specify|wait|get)\b|(?:ask|request|check|compare|match|use|treat|keep|hold|review|verify|confirm|trace|separate|flag|look|record|identify|specify|list|put|write|start|require|tie|read|follow|map|make|give|seek|allow|plan)\b[^.!?]{28,})/i,
+  'zh-tw': /(?:^|[。！？；])[^。！？；]{0,46}(?:先|若|如果|請|建議|再向|應將|應把|要讓|就要|才能|才有|才知道|才看得出|才足以|可把|不妨|必要時|較有用|值得|關鍵在於)[^。！？；]{6,}/,
+  'zh-cn': /(?:^|[。！？；])[^。！？；]{0,46}(?:先|若|如果|请|建议|再向|应将|应把|要让|就要|才能|才有|才知道|才看得出|才足以|可把|不妨|必要时|更有用|值得|关键在于)[^。！？；]{6,}/
+};
+
 const supportedContentTypes = new Set(['industry-knowledge', 'current-affairs']);
 
 function countCompleteSentences(summary, locale) {
@@ -62,7 +70,7 @@ export function knowledgeSummaryIssues(locale, contentType, value) {
 
   if (contentType === 'industry-knowledge') {
     if (!rules.buyerPerspective.test(summary)) issues.push('summary lacks a buyer or procurement perspective');
-    if (!rules.editorialInsight.test(summary)) issues.push('summary lacks a clear editorial insight');
+    if (!rules.editorialInsight.test(summary) && !practicalJudgement[locale].test(summary)) issues.push('summary lacks a clear editorial insight');
   } else if (contentType === 'current-affairs') {
     if (!rules.newsSignificance.test(summary)) issues.push('news summary lacks a clear significance statement');
     if (!rules.newsImpact.test(summary)) issues.push('news summary lacks a buyer or industry impact');

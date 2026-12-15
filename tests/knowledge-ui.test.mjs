@@ -1,53 +1,41 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import vm from 'node:vm';
+import { knowledgeQueryGroups, prepareRecord, knowledgeScore } from '../src/assets/knowledge-search.js';
+import { knowledgeBody } from '../src/knowledge-index.mjs';
 import { knowledgeArticleSpecs, knowledgeContent } from '../src/knowledge-content.mjs';
 import { stripCjkProtectionMarkup } from '../src/cjk-linebreak.mjs';
 import { renderPage } from '../src/template.mjs';
 
 const siteJs = await readFile(new URL('../src/assets/site.js', import.meta.url), 'utf8');
 const siteCss = await readFile(new URL('../src/assets/site.css', import.meta.url), 'utf8');
-const searchHelpers = siteJs.slice(
-  siteJs.indexOf('function normalizeKnowledgeSearchText'),
-  siteJs.indexOf('async function initializeKnowledgeIndex')
-);
-
-function searchableStrings(value) {
-  if (typeof value === 'string') return [value];
-  if (Array.isArray(value)) return value.flatMap(searchableStrings);
-  if (value && typeof value === 'object') return Object.values(value).flatMap(searchableStrings);
-  return [];
-}
-
-function searchApi(htmlLang) {
-  const context = { document: { documentElement: { lang: htmlLang } } };
-  vm.runInNewContext(`${searchHelpers}\nthis.api = { normalizeKnowledgeSearchText, knowledgeQueryGroups, knowledgeRecordHaystack };`, context);
-  return context.api;
-}
-
 function matchingIds(locale, htmlLang, query, product = '', market = '') {
-  const api = searchApi(htmlLang);
-  const groups = api.knowledgeQueryGroups(query);
-  return knowledgeArticleSpecs.filter((spec) => {
-    const article = knowledgeContent[locale].articles[spec.key];
-    const searchText = api.normalizeKnowledgeSearchText(searchableStrings({
-      article,
-      sources: spec.sources,
-      keywords: spec.keywords[locale]
-    }).join(' '));
-    const haystack = api.knowledgeRecordHaystack({
-      searchText,
-      title: article.title,
-      topic: article.topic,
-      description: article.description,
-      keywords: spec.keywords[locale]
-    });
-    return groups.every((group) => group.some((token) => haystack.includes(token)))
-      && (!product || spec.products.includes(product))
-      && (!market || spec.markets.includes(market));
-  }).map((spec) => spec.id);
+  const groups = knowledgeQueryGroups(query, htmlLang);
+  return knowledgeArticleSpecs
+    .filter(spec => (!product || spec.products.includes(product)) && (!market || spec.markets.includes(market)))
+    .map(spec => {
+      const article = knowledgeContent[locale].articles[spec.key];
+      const item = prepareRecord({ ...article, keywords: spec.keywords[locale], searchText: knowledgeBody(article) });
+      return { id: spec.id, score: knowledgeScore(item, groups) };
+    })
+    .filter(item => item.score >= 0).sort((a, b) => b.score - a.score).map(item => item.id);
 }
+
+test('short technical searches rank dedicated guides, not incidental letters or attribution', () => {
+  const body = knowledgeBody({ imageCaption: 'CC BY, UL', answer: 'Rubbish [[source:1]]', sections: [{ title: 'Price' }] });
+  for (const term of ['CB', 'BIS', 'UL', 'CE']) {
+    assert.equal(knowledgeScore(prepareRecord({ searchText: body }), knowledgeQueryGroups(term, 'en')), -1);
+  }
+  for (const [locale, lang] of [['en', 'en'], ['zh-tw', 'zh-Hant'], ['zh-cn', 'zh-Hans']]) {
+    for (const [term, slug] of [['CB', 'iecee-cb-certificate'], ['BIS', 'india-bis-crs-adapter-registration'], ['UL', 'ul-file'], ['CE', 'ce-marking']]) {
+      const ids = matchingIds(locale, lang, term);
+      assert.ok(ids.slice(0, 3).includes('knowledge-' + slug), [locale, term, ...ids.slice(0, 3)].join(' '));
+    }
+    const usb = matchingIds(locale, lang, 'USB-C');
+    assert.ok(usb.includes('knowledge-eu-common-charger-rules'));
+    for (const term of ['USB C', 'USB‑C', 'ＵＳＢ－Ｃ']) assert.deepEqual(matchingIds(locale, lang, term), usb);
+  }
+});
 
 test('knowledge hub and category pages expose progressive, crawlable collection UI', () => {
   const hub = renderPage('zh-tw', 'knowledge');

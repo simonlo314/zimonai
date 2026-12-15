@@ -95,9 +95,9 @@ test('knowledge taxonomy keeps five stable category definitions', () => {
 });
 
 test('Chinese article-summary labels stay natural and format-specific', () => {
-  assert.equal(knowledgeContent.en.ui.quickAnswer, 'Executive summary');
-  assert.equal(knowledgeContent['zh-tw'].ui.quickAnswer, '懶人包');
-  assert.equal(knowledgeContent['zh-cn'].ui.quickAnswer, '总结');
+  assert.equal(knowledgeContent.en.ui.quickAnswer, 'What to check');
+  assert.equal(knowledgeContent['zh-tw'].ui.quickAnswer, '查核重點');
+  assert.equal(knowledgeContent['zh-cn'].ui.quickAnswer, '核查要点');
   assert.equal(knowledgeContent['zh-tw'].articles.ankerMagGo2Pro.labels.summary, '新聞摘要');
   assert.equal(knowledgeContent['zh-cn'].articles.ankerMagGo2Pro.labels.summary, '新闻摘要');
 });
@@ -264,16 +264,21 @@ test('a factual English sentence beginning with No is not mistaken for a standal
   assert.ok(!knowledgeSummaryIssues('en', 'industry-knowledge', summary).includes('summary opens a sentence with a binary verdict'));
 });
 
-test('editorial insight can use natural non-template phrasing in every locale', () => {
-  const replacements = {
-    en: ['ZIMONAI’s editorial view is', 'From ZIMONAI’s perspective,'],
-    'zh-tw': ['ZIMONAI 的判讀是', '依 ZIMONAI 的實務經驗，'],
-    'zh-cn': ['ZIMONAI 的编辑判断是', '从 ZIMONAI 的实务角度看，']
+test('practical guidance does not require a brand phrase, but neutral text is not an assessment', () => {
+  const examples = {
+    en: ['From ZIMONAI’s perspective, scope matters.', 'The company was founded several years ago.'],
+    'zh-tw': ['依 ZIMONAI 的實務經驗，文件涵蓋範圍很重要。', '公司在多年前成立。'],
+    'zh-cn': ['从 ZIMONAI 的实务角度看，文件覆盖范围很重要。', '公司在多年前成立。']
   };
+  const lacksInsight = (locale, text) =>
+    knowledgeSummaryIssues(locale, 'industry-knowledge', text).includes('summary lacks a clear editorial insight');
   for (const locale of locales) {
-    const [original, replacement] = replacements[locale];
-    const summary = knowledgeContent[locale].articles.reachSvhcDeclaration.answer.replace(original, replacement);
-    assert.ok(!knowledgeSummaryIssues(locale, 'industry-knowledge', summary).includes('summary lacks a clear editorial insight'));
+    const [editorial, neutral] = examples[locale];
+    const example = knowledgeContent[locale].articles.reachSvhcDeclaration.answer;
+    assert.doesNotMatch(example, /ZIMONAI/i);
+    assert.equal(lacksInsight(locale, example), false);
+    assert.equal(lacksInsight(locale, editorial), false);
+    assert.equal(lacksInsight(locale, neutral), true);
   }
 });
 
