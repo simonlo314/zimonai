@@ -2058,3 +2058,18 @@ test('Battery black mass reporting keeps trade terms and the waste code together
     }
   }
 });
+
+test('C7 cord-set guide preserves both connector names and regional ordering terms', () => {
+  const terms = {
+    'zh-tw': ['C7 電源線', '電源線', '市場版本', '整組料號', 'C8 電源入口', '歐規兩腳插頭', '交流輸入額定值', '線組料號', '替代線組'],
+    'zh-cn': ['C7 电源线', '电源线', '八字形连接器', 'C8 输入插座', '认证范围', '交流输入额定值', '墙插型号', '包材编号']
+  };
+  for (const [locale, words] of Object.entries(terms)) {
+    for (const term of [...words, 'IEC 60320-1', 'EN 50075', 'NEMA 1-15', 'Hayden Schiff']) {
+      const text = term + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});

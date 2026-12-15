@@ -1,5 +1,11 @@
 # Third-party visual assets
 
+## IEC 60320 C7 power cords — 15 December 2026
+
+- Local asset: `src/assets/editorial-iec60320-c7-cord-connectors.jpg`, 1450 × 1008 JPEG. Photograph by Hayden Schiff, 14 September 2025. [Original file page](https://commons.wikimedia.org/wiki/File:IEC_60320_plugs_HS1.jpg); [4673 × 3250 original JPEG](https://upload.wikimedia.org/wikipedia/commons/0/00/IEC_60320_plugs_HS1.jpg), SHA-1 `f1d4c1607e7743f465f11244b426bad4525690ac`. Downloaded 15 December 2026.
+- The own-work declaration and [CC BY 4.0 terms](https://creativecommons.org/licenses/by/4.0/) were checked that day. Credit, original source, licence and modification notice are visible. Proportional downsize and JPEG compression with responsive CSS crops. The photo shows connector shapes including C7 and C5. It supplies editorial context, with no approval, shipment or supplier claims.
+- Crop positions were selected separately for the 16:10 card slot (56% 34%), article desktop (51% 31%) and article mobile (59% 42%). The C7 and C5 faces are the priority in each view. Ordinary article entries use the existing text card. The Infineon story remains the editorial lead after review on 15 December.
+
 ## US maritime-fee suspension — 13 November 2026
 
 - Local asset: `src/assets/editorial-us-china-ship-fee-pause.jpg`, 2000 × 1207 JPEG. Real photograph by Downtowngal, taken 18 September 2021. [Original file page](https://commons.wikimedia.org/wiki/File:View_of_Port_of_Los_Angeles_with_container_ships.jpg); original 4334 × 2364 JPEG at https://upload.wikimedia.org/wikipedia/commons/9/9a/View_of_Port_of_Los_Angeles_with_container_ships.jpg . Downloaded 13 November 2026.

@@ -7,6 +7,90 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: specify the exact detachable C7 cord set supplied with a power adapter.
+  // Related questions: C7 vs C8; destination plug; cord model and ratings; approval scope; substitutions and receiving.
+  {
+    "id": "knowledge-power-adapter-iec60320-c7-power-cord",
+    "key": "iec60320C7PowerCord",
+    "contentType": "industry-knowledge",
+    "slug": "knowledge/power-adapter-iec60320-c7-power-cord",
+    "category": "product-transport-documents",
+    "products": [
+      "power-adapter"
+    ],
+    "markets": [
+      "global"
+    ],
+    "keywords": {
+      "en": [
+        "IEC 60320 C7 power cord",
+        "C7 connector and C8 inlet",
+        "power adapter cord set procurement"
+      ],
+      "zh-tw": [
+        "IEC 60320 C7 電源線",
+        "C7 接頭與 C8 電源入口",
+        "電源適配器電源線採購"
+      ],
+      "zh-cn": [
+        "IEC 60320 C7 电源线",
+        "C7 连接器和 C8 输入插座",
+        "电源适配器线组采购"
+      ]
+    },
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "image": "/assets/editorial-iec60320-c7-cord-connectors.jpg",
+    "imageWidth": 1450,
+    "imageHeight": 1008,
+    "imageCrop": {
+      "card": "56% 34%",
+      "article": "51% 31%",
+      "mobile": "59% 42%"
+    },
+    "photo": {
+      "photographer": "Hayden Schiff",
+      "page": "https://commons.wikimedia.org/wiki/File:IEC_60320_plugs_HS1.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "IEC",
+        "title": "IEC 60320-1:2021 — appliance coupler requirements",
+        "url": "https://webstore.iec.ch/en/publication/64901"
+      },
+      {
+        "publisher": "IEC",
+        "title": "IEC 60320-3 — consolidated standard sheets and gauges",
+        "url": "https://webstore.iec.ch/en/publication/79313"
+      },
+      {
+        "publisher": "SCHURTER",
+        "title": "2578 C8 inlet and compatible C7 cord sets",
+        "url": "https://www.schurter.com/en/datasheet/typ_2578.pdf#page=1"
+      },
+      {
+        "publisher": "SCHURTER",
+        "title": "6013.0474 — C7 cord set with Europlug",
+        "url": "https://www.schurter.com/en/datasheet/typ_6013.0474.pdf#page=1"
+      },
+      {
+        "publisher": "SCHURTER",
+        "title": "6010.5278 — C7 cord set with NEMA 1-15 plug",
+        "url": "https://www.schurter.com/en/datasheet/typ_6010.5278.pdf#page=1"
+      },
+      {
+        "publisher": "UL Solutions",
+        "title": "Product iQ — how to search for UL certification records",
+        "url": "https://www.ul.com/software/product-sourcing-and-certifications-database"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY 4.0 licence for the photograph",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
   // Search intent: understand where the EU battery black mass export ban applies.
   // Related questions: start date; scope and waste code; OECD shipments; sources of recycling feedstock; evidence of refining throughput.
   {
@@ -2611,7 +2695,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-12",
+  "featuredReviewedThrough": "2026-12-15",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5853,6 +5937,52 @@ export const knowledgeContent = {
           "Customer disclosures linking recovered material to dated deliveries."
         ],
         "limitsText": "Coverage checked December 12, 2026. The EU sources establish the effective date and scope. The cited materials do not give post-ban shipment volumes, delivery dates or a price effect for an individual buyer. The implications for refinery throughput and purchasing are ZIMONAI editorial analysis."
+      },
+      iec60320C7PowerCord: {
+        "topic": "Detachable mains cords",
+        "published": "15 December 2026",
+        "readTime": "4 min read",
+        "title": "How to specify a C7 power cord for an adapter",
+        "description": "A C7 connector fits a matching C8 inlet. Use two manufacturer part numbers to see why the wall plug and the cord set’s approval still need separate checks.",
+        "imageAlt": "Four appliance connectors held together, with a two-hole C7 at the back and a three-hole C5 at right.",
+        "imageCaption": "Hayden Schiff photographed these IEC 60320 connectors on 14 September 2025. The C7 is the figure-eight connector at the back. Published via Wikimedia Commons under CC BY 4.0. Resized, compressed and cropped for display. The photo illustrates connector shapes.",
+        "answer": "The IEC 60320 C7 designation identifies the appliance end of a detachable mains cord. SCHURTER lists C7 cords that mate with its C8 inlet and offers versions with different wall plugs [[source:1]][[source:3]][[source:4]][[source:5]]. Buyers ordering the same adapter for two markets still need to specify the complete cord set for each destination. ZIMONAI’s editorial view is to give each approved cord its own order line so the factory and receiving team can check the same part.",
+        "takeaways": [
+          "C7 identifies the cord connector. C8 identifies the matching inlet.",
+          "SCHURTER’s EU and US examples share a C7 connector and carry different wall plugs.",
+          "Match the approval record to the complete cord set and its destination before accepting a substitution."
+        ],
+        "sections": [
+          {
+            "title": "Identify the end that plugs into the adapter",
+            "paragraphs": [
+              "IEC 60320-1 sets general requirements for appliance couplers. Part 3 covers dimensions and gauges. SCHURTER’s 2578 page identifies an example of a C8 appliance inlet and lists compatible C7 cords [[source:1]][[source:2]][[source:3]]. These references help you read the adapter drawing. Ask the supplier to point to the inlet on the exact adapter model and on a photo of the sample.",
+              "In a quote, record which end the code describes. For a detachable mains cord, record the type at the adapter end and the plug at the wall. A photo showing only the C7 end leaves the second field unanswered. Keep the adapter’s AC input rating and the cord markings with the same record."
+            ]
+          },
+          {
+            "title": "The same C7 fits different market variants",
+            "paragraphs": [
+              "SCHURTER lists its 6013.0474 with a C7 connector and an EN 50075 Europlug. Its US 6010.5278 also uses C7 at the appliance end and uses NEMA 1-15 at the wall. The catalogue lists them under separate order numbers [[source:4]][[source:5]]. The catalogue names and ratings belong to those individual parts. Check the destination socket, mains supply and applicable requirements for your own order.",
+              "A purchase line that says only “adapter with C7 cord” could describe either of those two configurations. Put the exact cord model and wall plug on each country’s line, along with the required cord length and marked ratings. Check that the adapter’s own nameplate and approved configuration cover that destination."
+            ]
+          },
+          {
+            "title": "Tie certification and delivery to the same cord model",
+            "paragraphs": [
+              "When a supplier claims UL certification for a cord set, UL Solutions’ Product iQ allows searches by file number, category code and other identifiers [[source:6]]. Check what the returned record covers and ask the supplier to tie it to the complete cord it is quoting. A mark on a plug or designation on the cable jacket is one clue. It leaves the approval for the assembled cord to be confirmed.",
+              "ZIMONAI would put the destination, adapter model, cord model, both ends, markings and supporting record on one purchase line. Match that line to the approved sample and the packing record. If a supplier changes the cord maker or model, ask which evidence covers the replacement before allowing it into the same box."
+            ]
+          }
+        ],
+        "checklist": [
+          "Record the destination and the exact adapter model and AC input rating.",
+          "Match the C7 connector and C8 inlet against the drawing and the approved sample.",
+          "List the wall plug, cord set model, length and ratings on the order.",
+          "Check the scope of the cited approval and retain evidence for the complete cord set.",
+          "Compare both ends and markings at receiving. Require review of substitutions."
+        ],
+        "limitsText": "Sources reviewed on 15 December 2026. IEC describes the appliance coupler, and the manufacturer pages document the named examples. A purchase decision also depends on the applicable destination requirements and evidence for the actual cord set and packaged adapter."
       },
       powerAdapterMtbf: {
         "topic": "Adapter reliability",
@@ -10892,6 +11022,52 @@ export const knowledgeContent = {
         ],
         "limitsText": "資料核對至 2026 年 12 月 12 日。歐盟文書確認措施的範圍和起算日；目前引用資料尚無禁令生效後的完整流量、特定客戶的交期或成本變化。精煉與採購影響為 ZIMONAI 編輯判讀。"
       },
+      iec60320C7PowerCord: {
+        "topic": "交流電源線",
+        "published": "2026 年 12 月 15 日",
+        "readTime": "約 4 分鐘",
+        "title": "C7 電源線採購要核對哪兩端？",
+        "description": "C7 接頭搭配 C8 電源入口。同一種設備端接頭可配不同插頭，採購要把市場版本、整組料號與認證文件對在一起。",
+        "imageAlt": "手持四種電源線接頭，後方是兩孔的八字形 C7，右側是三孔的 C5。",
+        "imageCaption": "Hayden Schiff 於 2025 年 9 月 14 日拍攝的 IEC 60320 接頭。後方八字形接頭為 C7。照片來自 Wikimedia Commons，採 CC BY 4.0 授權，經等比例縮小、壓縮與版面裁切，僅供辨識外型。",
+        "answer": "可拆式交流電源線上的 C7，指插進電源適配器的接頭。SCHURTER 的型錄列出能搭配 C8 電源入口的 C7 線組，插頭卻有歐規與美規等不同版本 [[source:3]][[source:4]][[source:5]]。採購若把兩地訂單都寫成「附 C7 電源線」，工廠仍無法從這一欄辨認該裝哪個版本。ZIMONAI 的編輯判讀是，把線組列成獨立料號，並跟市場、兩端照片和佐證文件綁在同一筆訂單上，換料和驗收才有相同的比對依據。",
+        "takeaways": [
+          "C7 是設備端接頭，對應的設備電源入口是 C8。",
+          "同樣標 C7 的電源線，插牆的一端可能不同。",
+          "認證資料要核對到要出貨的整組電源線，並確認適用範圍。"
+        ],
+        "sections": [
+          {
+            "title": "先辨認適配器的電源入口",
+            "paragraphs": [
+              "IEC 60320-1 涵蓋器具耦合器的一般要求，IEC 60320-3 則定義相關尺寸與量規 [[source:1]][[source:2]]。以 SCHURTER 的 2578 為例，這是 C8 電源入口，原廠列出的相配品項包括帶 C7 接頭的線組 [[source:3]]。一個編號寫的是適配器上的入口，另一個寫的是線上的接頭。",
+              "看到報價只寫「八字線」，先拿同一個適配器型號的輸入側照片和規格圖比對，再確認報價寫的接頭是哪一端。請供應商一併標明交流輸入額定值及線組標示，避免用外型代替整份規格。"
+            ]
+          },
+          {
+            "title": "插頭依出貨市場選用",
+            "paragraphs": [
+              "SCHURTER 的 6013.0474 用 C7 接頭，插座端是 EN 50075 歐規兩腳插頭。另一款 6010.5278 也用 C7，插座端則是 NEMA 1-15 美規插頭。原廠將兩款列為不同料號 [[source:4]][[source:5]]。這個例子只證明兩款線各自的配置，採購仍要查目的地的插座、市電和適用要求。",
+              "同一台電源適配器若賣到不同市場，可以在訂單各列一筆線組，把插頭規格、長度、標示額定值與包裝版本寫清楚。適配器本身的輸入額定值和核准配置也要對到同一個市場。"
+            ]
+          },
+          {
+            "title": "讓認證文件對到交貨線組",
+            "paragraphs": [
+              "供應商宣稱線組具 UL 認證時，可在 UL Solutions 的 Product iQ 查詢檔案號或類別代碼，再看登錄範圍 [[source:6]]。若對方只交來插頭照片、線身印字或單一零件的文件，請他說明哪一筆紀錄涵蓋實際要配進盒內的完整線組。",
+              "驗收時可依核准樣品比對兩端接頭、線身印字和包裝料號。ZIMONAI 建議事先在訂單列明換料怎麼審。即使替代線也有 C7 接頭，供應商仍需交代整組料號、目的地版本與對應文件，才能確認它符合原先約定。"
+            ]
+          }
+        ],
+        "checklist": [
+          "記下目的地、適配器完整料號與交流輸入額定值。",
+          "把 C7 接頭和 C8 電源入口對回規格圖與核准樣品。",
+          "逐市場列出插頭規格、線組料號、線長及額定值。",
+          "核對認證文件的涵蓋範圍是否對應整組電源線。",
+          "到貨比對兩端、線身印字和外箱料號，替代線組另行審核。"
+        ],
+        "limitsText": "資料核對截至 2026 年 12 月 15 日。IEC 文件的公開說明及原廠型錄用於釐清介面、型號與市場版本。特定訂單的符合性仍須依實際線組、包裝配置、目的地要求及適用文件確認。"
+      },
       powerAdapterMtbf: {
         "topic": "適配器可靠度",
         "published": "2026 年 12 月 9 日",
@@ -15890,6 +16066,52 @@ export const knowledgeContent = {
           "新产出的再生材料何时进入客户交付？"
         ],
         "limitsText": "资料核对截至 2026 年 12 月 12 日。欧盟文件确认生效日期和运输范围，现有来源未提供实施后的完整贸易量或单个客户的交期、价格变化。供应影响属于 ZIMONAI 编辑判断。"
+      },
+      iec60320C7PowerCord: {
+        "topic": "可拆卸电源线",
+        "published": "2026 年 12 月 15 日",
+        "readTime": "约 4 分钟",
+        "title": "C7 电源线怎么选？先分清两端",
+        "description": "同样是 C7 线组，插座一端的插头可能不同。用两款原厂料号说明怎样核对插头和认证记录。",
+        "imageAlt": "四种电源线连接器握在手中，后方是两孔的 C7，右侧是三孔的 C5。",
+        "imageCaption": "Hayden Schiff 于 2025 年 9 月 14 日拍摄。后方的八字形连接器为 C7。照片通过 Wikimedia Commons 按 CC BY 4.0 授权使用，做了等比缩放、压缩和版面裁切，仅用于说明接口外形。",
+        "answer": "供应商报价里的 C7，说明的是电源线插入适配器的一端。SCHURTER 的同一款 C8 输入插座可搭配多个 C7 线组料号，其中有欧规插头版本，也有美规插头版本 [[source:3]][[source:4]][[source:5]]。对采购方来说，订单只写 C7，目的地需要的插头和整套线组的认证范围依然没有落实。ZIMONAI 的判断是，按市场把线组单列为可追溯料号，验货人员才有依据识别错装或未经确认的替代料。",
+        "takeaways": [
+          "C7 指线端连接器，配对的设备输入插座是 C8。",
+          "设备端相同的两条线可以使用不同的电源插头。",
+          "认证查询应落到完整线组的型号，插头上的标志只是线索。"
+        ],
+        "sections": [
+          {
+            "title": "从设备端确定接口",
+            "paragraphs": [
+              "IEC 60320-1 规定家用和类似场合的器具耦合器的一般要求，IEC 60320-3 涵盖尺寸和量规 [[source:1]][[source:2]]。SCHURTER 的 2578 型录将它标为 C8 输入插座，并列出可配的 C7 线组 [[source:3]]。核对供应商资料时，可以用这两个字段分别指向设备输入端和线端。",
+              "索要所报适配器型号的输入端照片及规格图，确认是可拆卸电源线，记录接口和设备的交流输入额定值。再单独查看线组两端的照片。只有设备端的特写时，插墙插头还要向供应商确认。"
+            ]
+          },
+          {
+            "title": "一项接口对应多个料号",
+            "paragraphs": [
+              "原厂把 6013.0474 列为采用 EN 50075 欧规插头的 C7 线组，把 6010.5278 列为采用 NEMA 1-15 美规插头的 C7 线组。两款的设备端相同，订货编号各自独立 [[source:4]][[source:5]]。采购不宜只凭国家或地区的商品名称推断适用性，还要核对目的地的插座、市电和有关要求。",
+              "把适配器版本、线组编号、插头型号、线长和标称额定值写进订单。若同款适配器分别供给多个市场，按目的地分行，并核查每行配货采用的包装标识和适配器输入条件。"
+            ]
+          },
+          {
+            "title": "把证据和装箱线组对应起来",
+            "paragraphs": [
+              "核实 UL 认证声明时，可通过 UL Solutions 的 Product iQ 用档案号、类别代码等信息搜索，再查返回记录的适用范围 [[source:6]]。若手上的文件只涉及插头或电缆材料，需要请供应商提供能对应完整线组的资料。",
+              "收货时，先按核准样品看线端和插头，再核对线身印字与包材编号。ZIMONAI 建议把首次核准时的照片和文件留作验收依据。线组改用新厂家或新料号时，仍按这些字段核对后再决定是否接受。"
+            ]
+          }
+        ],
+        "checklist": [
+          "记录目的地、适配器型号和交流输入额定值。",
+          "用规格图与核准样品核对 C7 线端和 C8 输入插座。",
+          "按市场填写插墙插头、线组料号、线长和额定值。",
+          "核对认证记录的范围与实际装箱线组。必要时向发证机构确认。",
+          "到货比对接头和标识，替代料号需重新核对。"
+        ],
+        "limitsText": "资料核对日期为 2026 年 12 月 15 日。这里使用 IEC 的公开标准简介和制造商型录说明接口与下单字段。具体市场的准入及某批货的符合性，由适用要求和所交付组合的证据确定。"
       },
       powerAdapterMtbf: {
         "topic": "适配器可靠性",
