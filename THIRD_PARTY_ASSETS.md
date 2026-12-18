@@ -1,5 +1,11 @@
 # Third-party visual assets
 
+## Sharp’s Kameyama Plant No. 2 — 18 December 2026
+
+- Local asset `src/assets/editorial-sharp-kameyama-plant-2.jpg` (1800 × 1350 JPEG). Mj-bird photographed Sharp's Kameyama Plant No. 2 in Mie on 13 August 2016. [Creator's file page](https://commons.wikimedia.org/wiki/File:SHARP_Kameyama_Plant_No2,.jpg) and [original 3264 × 2448 JPEG](https://upload.wikimedia.org/wikipedia/commons/5/5d/SHARP_Kameyama_Plant_No2%2C.jpg) checked and downloaded 18 December 2026. Original SHA-1 `daf0e299a82d812dd855a43df6e57185142b2ca5`.
+- The photographer declared own work under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The resized, compressed photo and responsive crops retain that licence. Each language credits the author, links the file and licence, and identifies the changes. The archival exterior illustrates the actual plant in the Renesas agreement. It predates the transaction and documents no conversion work, customer relationship or site visit.
+- Card `66% 62%`, desktop hero `61% 55%`, mobile hero `68% 47%`. Keep the stepped roof, window bands and right-hand factory facade visible. The ordinary index uses text rows. The Infineon feature remains the more direct entry into charger manufacturing after review on 18 December.
+
 ## IEC 60320 C7 power cords — 15 December 2026
 
 - Local asset: `src/assets/editorial-iec60320-c7-cord-connectors.jpg`, 1450 × 1008 JPEG. Photograph by Hayden Schiff, 14 September 2025. [Original file page](https://commons.wikimedia.org/wiki/File:IEC_60320_plugs_HS1.jpg); [4673 × 3250 original JPEG](https://upload.wikimedia.org/wikipedia/commons/0/00/IEC_60320_plugs_HS1.jpg), SHA-1 `f1d4c1607e7743f465f11244b426bad4525690ac`. Downloaded 15 December 2026.

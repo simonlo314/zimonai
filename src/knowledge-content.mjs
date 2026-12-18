@@ -7,6 +7,93 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: when could Sharp's Kameyama Plant No. 2 supply Renesas power chips?
+  // Related questions: what does ¥85 billion buy? Why use an LCD plant? What changes for 300 mm production?
+  // How does handover differ from opening? What would justify revising a MOSFET delivery schedule?
+  {
+    "id": "knowledge-renesas-sharp-kameyama-power-chips",
+    "key": "renesasSharpKameyama",
+    "contentType": "current-affairs",
+    "slug": "knowledge/renesas-sharp-kameyama-power-chips",
+    "category": "factory-onsite",
+    "products": [
+      "general"
+    ],
+    "markets": [
+      "japan"
+    ],
+    "keywords": {
+      "en": [
+        "Renesas Sharp Kameyama Plant No. 2",
+        "300 mm power MOSFET production",
+        "LCD fab conversion"
+      ],
+      "zh-tw": [
+        "瑞薩電子收購夏普",
+        "龜山第二工廠",
+        "功率半導體量產",
+        "液晶面板廠轉型"
+      ],
+      "zh-cn": [
+        "瑞萨电子收购夏普",
+        "龟山第二工厂",
+        "功率芯片投产时间",
+        "液晶面板厂改造"
+      ]
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "image": "/assets/editorial-sharp-kameyama-plant-2.jpg",
+    "imageWidth": 1800,
+    "imageHeight": 1350,
+    "imageCrop": {
+      "card": "66% 62%",
+      "article": "61% 55%",
+      "mobile": "68% 47%"
+    },
+    "photo": {
+      "photographer": "Mj-bird",
+      "page": "https://commons.wikimedia.org/wiki/File:SHARP_Kameyama_Plant_No2,.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "Renesas and Sharp",
+        "title": "Kameyama Plant No. 2 agreement and production plans · 15 December 2026",
+        "url": "https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring"
+      },
+      {
+        "publisher": "Sharp",
+        "title": "Fixed asset sale and scheduled transfer · 15 December 2026 (Japanese, PDF)",
+        "url": "https://corporate.jp.sharp/ir/pdf/2026/261215-1.pdf"
+      },
+      {
+        "publisher": "Mynavi TECH+",
+        "title": "Kameyama conversion costs and production outlook · 16 December 2026 (Japanese)",
+        "url": "https://news.mynavi.jp/techplus/article/20261216-5551105/"
+      },
+      {
+        "publisher": "Central News Agency",
+        "title": "Kameyama operating timeline · 15 December 2026 (Traditional Chinese)",
+        "url": "https://www.cna.com.tw/news/afe/202612150261.aspx"
+      },
+      {
+        "publisher": "Renesas",
+        "title": "Kofu factory opening and planned volume production · 12 April 2024",
+        "url": "https://www.renesas.com/en/about/newsroom/renesas-commences-operations-kofu-factory-dedicated-300-mm-wafer-fab-power-semiconductors"
+      },
+      {
+        "publisher": "Renesas",
+        "title": "How power MOSFETs switch current in power supplies · 12 January 2011",
+        "url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-introduces-new-high-voltage-power-mosfet-product-approximately-52-percent-lower"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY-SA 4.0 · Mj-bird’s photograph and its crops",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
   // Search intent: specify the exact detachable C7 cord set supplied with a power adapter.
   // Related questions: C7 vs C8; destination plug; cord model and ratings; approval scope; substitutions and receiving.
   {
@@ -2695,7 +2782,7 @@ export const knowledgeArticleSpecs = [
     "global"
   ],
   "featured": true,
-  "featuredReviewedThrough": "2026-12-15",
+  "featuredReviewedThrough": "2026-12-18",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5889,6 +5976,55 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      renesasSharpKameyama: {
+        "topic": "Power semiconductors in Japan",
+        "published": "18 December 2026",
+        "readTime": "3 min read",
+        "title": "Renesas signs ¥85 billion deal for Sharp’s Kameyama LCD plant",
+        "description": "Renesas plans a 300 mm power chip line at Kameyama.",
+        "imageAlt": "Street view of the white exterior and dark window bands of Sharp’s Kameyama Plant No. 2 in Mie, Japan.",
+        "imageCaption": "Sharp’s Kameyama Plant No. 2 on August 13, 2016, before the conversion plans. Archival photograph by Mj-bird via Wikimedia Commons. Resized, compressed and cropped under the same CC BY-SA 4.0 licence.",
+        "labels": {
+          "summary": "News summary",
+          "checklist": "What to watch next",
+          "limits": "What remains unknown"
+        },
+        "answer": "On December 15, 2026, Renesas agreed to buy Sharp’s Kameyama Plant No. 2 in Japan for ¥85 billion. The chipmaker plans to reuse the LCD factory to make power semiconductors for AI data centers [[source:1]]. The companies scheduled the property transfer for April 9, 2027. They left the start of volume production open [[source:3]]. What matters for buyers is which chips will come off the line first. ZIMONAI sees a potential head start on construction, but little reason to shorten a delivery forecast until Renesas identifies the parts qualified at Kameyama.",
+        "takeaways": [
+          "The ¥85 billion price covers land, buildings and associated facilities. The cost of fitting out the chip line remains open.",
+          "Renesas plans to put wafer fabrication and back-end operations on the same site. Power MOSFETs are among the planned products.",
+          "A factory can open well before it ships in volume. Renesas separated the two milestones in its own plans for Kofu."
+        ],
+        "sections": [
+          {
+            "title": "What ¥85 billion buys in Mie",
+            "paragraphs": [
+              "Sharp built the plant in 2006 to make LCD panels. Two decades later, the company is selling the property as part of a drive to reduce the assets it owns in its device business. Sharp’s filing gives April 9, 2027 as the planned transfer date [[source:2]].",
+              "The site has about 310,000 square meters of floor space. Renesas says it can save time by reusing the buildings and infrastructure [[source:1]]. Japan’s TECH+ reports that the companies have yet to put a price on equipping the new line [[source:3]]."
+            ]
+          },
+          {
+            "title": "From glass panels to silicon wafers",
+            "paragraphs": [
+              "AI data centers need devices that convert and control electrical power. One of the products Renesas plans to make is the power MOSFET. These transistors act as switches in circuits that convert power, including those in server power supplies [[source:6]]. It also sees scope to add analog chips, including memory interfaces, later [[source:1]].",
+              "The building gives Renesas room to process 300 mm wafers and carry out later steps such as assembly on the same site. Renesas cites the wide choice of tools and materials for that wafer size. It still needs to refit cleanrooms, install equipment and complete quality certifications before volume production [[source:1]]."
+            ]
+          },
+          {
+            "title": "How far is opening day from delivery?",
+            "paragraphs": [
+              "Taiwan’s Central News Agency reported a possible start of operations around 2027 or 2028 [[source:4]]. Opening a plant and starting volume production can fall in different years. In April 2024 it announced that its Kofu factory had opened, while scheduling volume production of power devices for 2025 [[source:5]]. That was a plan for a different site, with a different mix of products.",
+              "Consider two power supplies that use different MOSFETs. If the first Kameyama line qualifies for only one of those parts, only that design gains a potential new source. For ZIMONAI, the first useful sign of relief for an existing order would be a shipment commitment tied to its part number."
+            ]
+          }
+        ],
+        "checklist": [
+          "Does the transfer go ahead on April 9, and when does equipment installation begin?",
+          "Which power devices complete qualification at Kameyama first?",
+          "When does Renesas give customers a volume shipment date for those parts?"
+        ],
+        "limitsText": "As of December 18, 2026, the cited disclosures give no monthly output, customer allocations or first shipment dates. The purchasing implications are ZIMONAI’s assessment. The Kofu example describes the schedule Renesas published in 2024."
+      },
       euBatteryBlackMassExportBan: {
         "topic": "Battery recycling trade",
         "published": "12 December 2026",
@@ -10973,6 +11109,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      renesasSharpKameyama: {
+        "topic": "日本功率半導體",
+        "published": "2026 年 12 月 18 日",
+        "readTime": "約 3 分鐘",
+        "title": "瑞薩簽約收購夏普龜山二廠，布局功率晶片",
+        "description": "龜山二廠預計在 2027 年 4 月移交，功率晶片何時量產？",
+        "imageAlt": "日本三重縣夏普龜山第二工廠，白色廠房前方有一排路樹。",
+        "imageCaption": "夏普龜山第二工廠外觀。Mj-bird 於 2016 年 8 月 13 日拍攝，早於本次改建計畫。編輯用歷史照片取自 Wikimedia Commons，縮圖、壓縮與裁切後沿用 CC BY-SA 4.0 授權。",
+        "labels": {
+          "summary": "新聞摘要",
+          "checklist": "接下來值得觀察",
+          "limits": "尚待確認的事項"
+        },
+        "answer": "瑞薩電子於 2026 年 12 月 15 日簽約，將以 850 億日圓收購夏普在日本三重縣的龜山第二工廠。瑞薩打算沿用液晶面板廠的廠房，轉做 AI 資料中心需要的功率半導體。雙方預計在 2027 年 4 月 9 日移交廠房，量產日期尚未公布 [[source:1]] [[source:3]]。對電源供應器廠而言，更值得注意的是首批量產的零組件。ZIMONAI 認為，沿用廠房有機會省下建廠時間，但採購端要縮短備料時間，還得等新產線通過驗證，開始供應自家產品用到的料號。",
+        "takeaways": [
+          "850 億日圓是土地、建物與附屬設施的成交價。增設半導體產線還要另外投資。",
+          "瑞薩規劃在同一座廠內完成 300 mm 晶圓製造與後段組裝，產品包括功率 MOSFET。",
+          "瑞薩過去在甲府廠分開公布啟用與預定量產時間，兩者落在不同年度。"
+        ],
+        "sections": [
+          {
+            "title": "夏普賣的是哪座廠？",
+            "paragraphs": [
+              "這座廠位在日本三重縣龜山市，夏普在 2006 年建廠生產液晶面板。夏普表示，出售閒置資產有助於改善財務體質。夏普在公告中列出這筆交易的範圍與時程 [[source:2]]。土地、建物與附屬設施預計在 2027 年 4 月 9 日移交。",
+              "根據雙方的聯合公告 [[source:1]]，廠房的總樓地板面積約 31 萬平方公尺。瑞薩看上的是現成的空間與基礎設施。日本媒體 TECH+ 報導 [[source:3]]，雙方尚未公布建置半導體產線所需的額外投資。"
+            ]
+          },
+          {
+            "title": "面板廠能省下哪些時間？",
+            "paragraphs": [
+              "AI 資料中心用電增加，帶動瑞薩布局電力轉換與控制元件。龜山二廠規劃生產的功率 MOSFET，可用在電源供應器裡，透過開關動作控制電流 [[source:6]]。瑞薩在公告中提到 [[source:1]]，未來也考慮擴大產品線，納入記憶體介面等類比晶片。",
+              "瑞薩評估，沿用廠房比從頭蓋廠快。廠內空間足以容納前段晶圓製造和後段組裝，採用 300 mm 晶圓，設備和材料的選擇也較多。不過，量產前還得整修無塵室、裝設機台並完成品質認證 [[source:1]]。"
+            ]
+          },
+          {
+            "title": "啟用之後，何時供貨？",
+            "paragraphs": [
+              "中央社報導，龜山二廠預計在 2027 年或 2028 年啟動營運 [[source:4]]。營運和量產可能落在不同年度。瑞薩在 2024 年 4 月宣布甲府廠啟用時，把功率元件量產排在 2025 年 [[source:5]]。兩座廠的產品與改建條件不同，甲府的時程無法直接套用。",
+              "假設兩款電源供應器分別使用不同型號的功率 MOSFET，新廠若只通過其中一種的驗證，另一款就還得靠原來的供貨管道。ZIMONAI 認為，瑞薩若能列出龜山廠量產的料號與出貨時間，買家就有依據評估哪些訂單可能提早交貨。"
+            ]
+          }
+        ],
+        "checklist": [
+          "預定移交日過後，瑞薩何時開始裝機？",
+          "首批完成驗證的功率元件，涵蓋哪些料號？",
+          "瑞薩何時會公布這些料號的量產與出貨時程？"
+        ],
+        "limitsText": "資料核對至 2026 年 12 月 18 日。上述公告未列出每月產量、客戶配額或首批交貨日。甲府案例引用當時的量產計畫。交期影響為 ZIMONAI 編輯判讀。"
+      },
       euBatteryBlackMassExportBan: {
         "topic": "電池回收與貿易",
         "published": "2026 年 12 月 12 日",
@@ -16018,6 +16203,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      renesasSharpKameyama: {
+        "topic": "日本功率芯片制造",
+        "published": "2026 年 12 月 18 日",
+        "readTime": "约 3 分钟",
+        "title": "瑞萨签约收购夏普龟山二厂，瞄准功率芯片",
+        "description": "瑞萨签下 850 亿日元收购协议，量产还要等多久？",
+        "imageAlt": "从路边望向日本三重县的夏普龟山第二工厂，白色外墙上有成排的深色玻璃窗。",
+        "imageCaption": "图为 2016 年 8 月 13 日的夏普龟山第二工厂，摄于此次改造计划公布前。资料照片由 Mj-bird 拍摄，来自 Wikimedia Commons。经缩放、压缩和裁切，仍按 CC BY-SA 4.0 许可使用。",
+        "labels": {
+          "summary": "新闻摘要",
+          "checklist": "后续看点",
+          "limits": "待披露信息"
+        },
+        "answer": "看好 AI 数据中心对功率器件的需求，瑞萨电子计划把夏普位于日本三重县的龟山第二工厂改造成一座功率芯片厂。双方于 2026 年 12 月 15 日签订买卖合同，交易金额为 850 亿日元，预计在 2027 年 4 月 9 日交接 [[source:1]]。这笔交易涵盖原液晶面板厂的土地、厂房和配套设施，改造产线还需要额外投入，量产时间尚未公布 [[source:3]]。ZIMONAI 认为，对采购团队来说，更值得关注的是首批通过验证的器件型号。即便工厂如期开工，其他型号的交期也未必会缩短。",
+        "takeaways": [
+          "瑞萨打算利用现有厂房，建设覆盖晶圆制造和后段组装的生产线。",
+          "功率 MOSFET 已列入生产计划，具体型号和月产量尚未披露。",
+          "2027 年 4 月是计划交接时间。瑞萨仍需改造洁净室、安装设备并完成质量认证。"
+        ],
+        "sections": [
+          {
+            "title": "面板厂换了买家",
+            "paragraphs": [
+              "夏普在 2006 年建成龟山第二工厂，用于生产液晶面板。如今，夏普希望通过出售闲置资产改善财务状况。根据夏普的资产转让公告 [[source:2]]，双方预计于 2027 年 4 月 9 日交接。",
+              "瑞萨看重的是时间。这里有约 31 万平方米的建筑面积，现成的厂房和基础设施可以缩短建厂周期。日本媒体 TECH+ 指出，850 亿日元是收购价，另建芯片生产线需要追加多少投资，双方还没有公布 [[source:1]] [[source:3]]。"
+            ]
+          },
+          {
+            "title": "瑞萨准备生产哪些芯片？",
+            "paragraphs": [
+              "服务器电源要把交流电转换为直流电。瑞萨计划在龟山生产的功率 MOSFET 就能在电源转换电路中充当开关 [[source:6]]。按瑞萨公布的规划 [[source:1]]，这座工厂今后还可能生产存储器接口等模拟芯片。",
+              "按照瑞萨的设想，前段晶圆制造和后段组装都放在龟山厂。选用 300 mm 晶圆，一个原因是配套设备和材料的选择多。从厂房交接到批量生产，中间还隔着洁净室改造、设备安装和质量认证等环节 [[source:1]]。"
+            ]
+          },
+          {
+            "title": "开厂和交货相隔多久？",
+            "paragraphs": [
+              "据台湾中央社报道，龟山二厂有望在 2027 年或 2028 年开始运营 [[source:4]]。瑞萨在日本的另一家工厂曾给出两个时间点。公司于 2024 年 4 月宣布甲府工厂启动运营，当时计划在 2025 年量产功率器件 [[source:5]]。两家工厂的产品和改造条件各异，难以据此推算龟山厂的交货日期。",
+              "假如电源厂采购两种功率 MOSFET，龟山厂仅完成其中一种的验证，那么另一种仍要按原有渠道安排交货。ZIMONAI 认为，瑞萨公布首批量产型号和供货时间后，采购团队才有依据重新评估订单交期。"
+            ]
+          }
+        ],
+        "checklist": [
+          "厂房能否按计划交接，生产设备何时进场？",
+          "首批通过验证的功率器件对应哪些型号？",
+          "哪些型号有了明确的批量供货日期？"
+        ],
+        "limitsText": "截至 2026 年 12 月 18 日，所引公告尚未披露月产量、客户配额或首批发货日期。甲府案例引用的是当年的计划。对订单交期的分析为 ZIMONAI 编辑判断。"
+      },
       euBatteryBlackMassExportBan: {
         "topic": "电池回收与贸易",
         "published": "2026 年 12 月 12 日",

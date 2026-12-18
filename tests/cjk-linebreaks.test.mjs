@@ -2078,3 +2078,18 @@ test('C7 cord-set guide preserves both connector names and regional ordering ter
     }
   }
 });
+
+test('Kameyama reporting keeps plant names, power devices and transaction values intact in each locale', () => {
+  const words = {
+    'zh-tw': ['瑞薩電子', '瑞薩簽約收購', '夏普龜山二廠', '龜山第二工廠', '甲府廠', '850 億日圓', '31 萬平方公尺', '液晶面板廠', 'AI 資料中心', '前段晶圓製造', '記憶體介面', '電源供應器廠', '產品線', '成交價', '控制元件', '這座'],
+    'zh-cn': ['瑞萨电子', '瑞萨签约收购', '夏普龟山二厂', '龟山第二工厂', '甲府工厂', '850 亿日元', '31 万平方米', '液晶面板厂', 'AI 数据中心', '前段晶圆制造', '存储器接口', '服务器电源', '产品线', '成交价', '月产量', '这座', '电源转换电路']
+  };
+  for (const [locale, terms] of Object.entries(words)) {
+    for (const term of [...terms, '功率 MOSFET', '300 mm', 'Mj-bird', 'TECH+']) {
+      const text = term + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});
