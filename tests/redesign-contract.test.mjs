@@ -128,6 +128,44 @@ test('approved public views do not render discarded fake report or decorative ti
   }
 });
 
+test('phone shortcuts land on the public historical excerpt, not the PDF or a checkout', () => {
+  for (const locale of Object.keys(languages)) {
+    const copy = approvedCopy[locale];
+    for (const page of ['home', 'services', 'methodology']) {
+      const html = stripCjkProtectionMarkup(renderPage(locale, page));
+      const preview = html.match(/<aside [^>]*id="report-preview"[^>]*>[\s\S]*?<\/aside>/)?.[0];
+      assert.ok(preview, locale + '/' + page);
+      assert.equal(html.match(/id="report-preview"/g)?.length, 1);
+      assert.match(preview, /E-01/);
+      assert.ok(preview.includes(copy.mobile.evidence) && preview.includes(copy.mobile.limit));
+      assert.ok(preview.includes(copy.reportGap));
+      assert.ok(preview.indexOf(copy.mobile.limit) < preview.indexOf('class="report-artifact__actions"'));
+      if (page !== 'methodology') {
+        const shortcut = html.indexOf('href="#report-preview"');
+        assert.ok(shortcut > html.indexOf('<main') && shortcut < html.indexOf('id="report-preview"'));
+        if (page === 'home') assert.ok(shortcut < html.indexOf('class="manufacturing-image"'));
+      }
+    }
+  }
+});
+
+test('phone service links preserve the matching inquiry selection and return to comparison', () => {
+  for (const [locale, lang] of Object.entries(languages)) {
+    const html = stripCjkProtectionMarkup(renderPage(locale, 'services'));
+    const base = (lang.prefix ? '/' + lang.prefix : '') + '/request-verification/?service=';
+    const index = html.match(/<nav class="service-jump" id="pricing"[\s\S]*?<\/nav>/)?.[0];
+    assert.ok(index);
+    for (const id of ['t1', 't2', 'advanced']) {
+      assert.ok(index.includes('href="#' + id + '"'));
+      assert.ok(index.includes(approvedCopy[locale].mobile[id]));
+      const block = html.split('id="' + id + '"')[1].split('</header>')[0];
+      assert.ok(block.includes('href="' + base + id + '"'));
+      assert.ok(block.includes('href="#pricing"'));
+      assert.doesNotMatch(block, /<form\b/);
+    }
+  }
+});
+
 test('public sample entry offers an unauthenticated PDF and download in all marketing locales', () => {
   const publicPdf = readFileSync(new URL('../src/assets/zimonai-public-sample-report.pdf', import.meta.url));
   assert.equal(publicPdf.subarray(0, 5).toString(), '%PDF-');

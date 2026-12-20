@@ -4,6 +4,17 @@ import { applyApprovedPositioning } from './positioning-copy.mjs';
 // are intentionally absent here; those come from shared/service-facts.mjs.
 export const approvedCopy = {
   en: {
+    mobile: {
+      sample: 'View sample report',
+      reference: 'August 2026 report, p. 5 · E-01',
+      finding: 'The store showed 2 years in business. The company had been registered for about', age: '13 months.',
+      evidence: 'The report compared the 1688 store profile with China’s official business registry.',
+      limit: 'The review did not cover past ownership of the store account.',
+      t1: 'Compare a quote, product model and certificates.',
+      t2: 'Includes T1. Investigate discrepancies and links between companies.',
+      advanced: 'Arrange supplier interviews, site visits or ongoing reviews.',
+      ask: 'Help me choose', t1Ask: 'Ask about T1', t2Ask: 'Ask about T2', back: 'Compare all services'
+    },
     hero: ['Know your supplier.', 'Before you pay.'],
     context: 'Independent supplier verification in China',
     heroLead: 'We check the company behind the quote, the documents behind the claims, and what still needs an answer.',
@@ -68,6 +79,17 @@ export const approvedCopy = {
     methodPhotoLink: 'Explore the checks below'
   },
   'zh-tw': {
+    mobile: {
+      sample: '查看報告範例',
+      reference: '2026 年 8 月報告，第 5 頁 · E-01',
+      finding: '店鋪顯示已經營 2 年，公司卻才成立約', age: '13 個月。',
+      evidence: '我們比對了 1688 店鋪資料和中國企業登記的成立日期。',
+      limit: '報告沒有查證店鋪帳號過去由誰持有。',
+      t1: '核對報價單、產品型號和證書是否相符。',
+      t2: '包含 T1，進一步釐清資料落差和公司之間的關係。',
+      advanced: '訪談供應商、實地查核或持續追蹤。',
+      ask: '詢問適合的方案', t1Ask: '詢問 T1 服務', t2Ask: '詢問 T2 服務', back: '回到方案比較'
+    },
     hero: ['付款之前，', '先查清楚供應商。'],
     context: '中國供應商獨立查核',
     heroLead: '核對報價背後的公司、文件能支持的說法，以及哪些關鍵問題仍然沒有答案。',
@@ -132,6 +154,17 @@ export const approvedCopy = {
     methodPhotoLink: '查看下方查核項目'
   },
   'zh-cn': {
+    mobile: {
+      sample: '查看报告示例',
+      reference: '2026 年 8 月报告，第 5 页 · E-01',
+      finding: '店铺标注的经营年限是 2 年，当时公司才注册约', age: '13 个月。',
+      evidence: '报告对照了 1688 店铺资料和企业登记信息中的成立日期。',
+      limit: '当时未核实店铺账号此前归谁所有。',
+      t1: '核对报价单、产品型号和证书是否一致。',
+      t2: '在 T1 基础上追查疑点，调查企业之间的关联。',
+      advanced: '适合需要供应商访谈、实地核查或持续跟进的项目。',
+      ask: '咨询方案选择', t1Ask: '咨询 T1 服务', t2Ask: '咨询 T2 服务', back: '返回方案对比'
+    },
     hero: ['付款之前，', '先查清供应商。'],
     context: '中国供应商独立核查',
     heroLead: '核对报价背后的公司、文件能够支持的说法，以及哪些关键问题仍然没有答案。',

@@ -690,6 +690,83 @@ html:not([lang="en"]) .approved-site .tier-primary p, html:not([lang="en"]) .app
   .approved-site .advanced-overview { padding-inline: 20px; }
   .approved-site .advanced-overview h3 { font-size: 23px; }
 }
+/* Keep the existing tablet/desktop composition, including the original cover. */
+.approved-site .mobile-only { display: none; }
+
+@media screen and (max-width: 600px) {
+  .approved-home .manufacturing-hero__copy { padding-block: 26px 24px; }
+  .approved-home .hero-context { margin-bottom: 14px; }
+  .approved-home .hero-lead { margin-top: 16px; }
+  .approved-home .hero-actions { margin-top: 20px; gap: 6px 16px; }
+  .approved-home .hero-actions > a { font-size: 14px; }
+  .approved-home .hero-report { display: inline-flex; align-self: flex-start; margin-top: 4px; font-size: 15px; color: #fff; }
+  .approved-home .hero-principle { margin-top: 9px; font-size: 13px; }
+  .approved-home :is(.timing-note, .service-disclaimer) { font-size: 14px; }
+  .approved-home .advanced-overview .button { font-size: 14px; }
+
+  /* The evidence comes before the original, non-interactive cover. */
+  .approved-site .report-artifact {
+    grid-template-columns: minmax(0,1fr);
+    gap: 16px;
+    border-top: 2px solid var(--ad-navy);
+    padding-top: 20px;
+    scroll-margin-top: 84px;
+  }
+  .approved-site .report-artifact__caption h3 { font-size: 22px; line-height: 1.3; text-wrap: balance; }
+  .approved-site .report-artifact__caption p { font-size: 16px; line-height: 1.6; margin-top: 10px; }
+  .approved-site .report-excerpt { display: block; background: var(--ad-wash); margin-block: 18px; padding: 16px; border-left: 3px solid var(--ad-blue); }
+  .approved-site .report-excerpt__age { white-space: nowrap; }
+  .approved-site .report-excerpt__source { display: block; color: var(--ad-blue); font-size: 14px; font-weight: 600; }
+  .approved-site .report-excerpt .report-excerpt__finding { font-size: 18px; line-height: 1.45; font-weight: 650; color: var(--ad-navy); }
+  .approved-site .report-artifact__actions { gap: 6px 18px; align-items: center; margin-top: 16px; }
+  .approved-site .report-artifact__actions .text-link { margin: 0; font-size: 16px; min-height: 48px; }
+  .approved-site .report-artifact__actions a:first-child {
+    padding: 10px 16px;
+    background: var(--ad-blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    justify-content: center;
+  }
+  .approved-site .report-artifact__note { font-size: 14px; line-height: 1.65; }
+  .approved-site .report-artifact__stage { order: 1; padding: 18px; }
+  .approved-site .report-artifact__stage img { width: min(100%, 148px); margin-inline: auto; }
+
+  /* Native links keep history, locale switching and the existing intake paths. */
+  .approved-services .services-intro { gap: 18px; padding-block: 26px 20px; }
+  .approved-services .services-intro .page-context { margin-bottom: 12px; }
+  html .approved-services .services-intro h1 { font-size: 30px; text-wrap: balance; }
+  .approved-services .services-intro .section-lead { font-size: 16px; margin-top: 14px; }
+  .approved-services .service-jump { border-top: 1px solid var(--ad-navy); }
+  .approved-services .service-jump a { grid-template-columns: auto minmax(0,1fr); padding: 14px 0; gap: 4px 8px; }
+  .approved-services .service-jump a > span:first-child { font-size: 16px; font-weight: 650; padding: 0; }
+  .approved-services .service-jump small { grid-row: 1; justify-self: end; font-size: 15px; font-weight: 600; color: var(--ad-navy); }
+  .approved-services .service-jump strong { grid-column: 1/-1; text-wrap: pretty; }
+  .approved-services .service-jump .service-jump__purpose { display: block; grid-column: 1/-1; color: var(--ad-slate); font-size: 15px; padding: 0; line-height: 1.45; }
+  .approved-services .scope-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px; }
+  .approved-services .scope-links .text-link { font-size: 15px; min-height: 46px; }
+  .approved-services .scope-example dt a { min-height: 44px; }
+  .approved-services .advanced-services .scope-links .text-link { color: white; }
+  .approved-services .service-detail, .approved-services .advanced-services { padding-block: 30px; }
+  .approved-services .service-detail__price { margin-top: 18px; }
+  .approved-services .service-mode { margin-top: 8px; }
+  .approved-services .service-detail__photo { margin-top: 18px; }
+  .approved-services .advanced-services__list .text-link { font-size: 15px; }
+  .approved-services :is(section,article,nav)[id] { scroll-margin-top: 78px; }
+}
+
+@media screen and (max-width: 374px) {
+  .approved-home .hero-actions { column-gap: 12px; }
+  .approved-home .hero-actions > a { font-size: 13px; }
+  .approved-home .hero-actions .button { padding-inline: 10px; }
+  .approved-home .manufacturing-hero h1 { font-size: 34px; }
+  html:not([lang="en"]) .approved-home .manufacturing-hero h1 { font-size: 32px; }
+  .approved-home .hero-lead { font-size: 16px; line-height: 1.55; }
+  .approved-site .report-artifact__actions a:first-child { flex: 1 0 100%; }
+  .approved-site .report-artifact__actions { justify-content: center; }
+  html[lang="en"] .approved-services .service-jump a:last-child small { grid-column: 1/-1; grid-row: auto; justify-self: start; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .approved-header .nav-link svg { transition: none; }
 }
