@@ -2093,3 +2093,18 @@ test('Kameyama reporting keeps plant names, power devices and transaction values
     }
   }
 });
+
+test('Common Charger artwork keeps the port rating and the dynamic guarantee distinct and copyable', () => {
+  const words = {
+    'zh-tw': ['歐盟通用充電器', '標誌該填幾瓦', '外接式電源供應器', '銘牌額定輸出功率', '動態電源', '保證輸出功率', '功率分配表', '共用功率', '電源轉接器', '固定式充電線', '功率曲線上', '判讀方式', '維基共享資源', '第 2025/2052 號規則'],
+    'zh-cn': ['欧盟通用充电器', '标志该标多少瓦', '外部电源', '最高额定输出功率', '动态电源', '保证输出功率', '功率共享', '互操作性要求', '多口动态分配', '笔记本电脑', '产品说明书', '对比度', '短时高功率输出', '维基共享资源', '第 2025/2052 号法规']
+  };
+  for (const [locale, terms] of Object.entries(words)) {
+    for (const term of [...terms, '2025/2052', 'USB-PD', '60 W', '60W', '40W', '5 毫米', '7 毫米', 'j5create', 'OnionBulb']) {
+      const text = term + '。';
+      const html = protectCjkText(text, locale);
+      assert.ok(html.includes('>' + text + '</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), text);
+    }
+  }
+});

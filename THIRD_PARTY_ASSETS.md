@@ -1,5 +1,11 @@
 # Third-party visual assets
 
+## EU Common Charger logo wattage — 21 December 2026
+
+- Local asset `src/assets/editorial-eu-common-charger-logo.jpg` (1920 × 1080 JPEG). OnionBulb photographed a j5create JUP44100 charger connected to a USB meter on 5 September 2021. [Creator's file page](https://commons.wikimedia.org/wiki/File:ACadapterJUP44100j5createPDCharger20210905TestPD.jpg) and [original 4032 × 2268 JPEG](https://upload.wikimedia.org/wikipedia/commons/7/78/ACadapterJUP44100j5createPDCharger20210905TestPD.jpg) checked and downloaded on 21 December 2026. Original SHA-1 `cd0efb53df1aa1c5a5c2411039fc83748d6863a3`.
+- The photographer declared own work under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The proportionally resized and compressed photograph and responsive crops remain under the same licence. All editions identify the creator, source, changes and licence. The picture illustrates port layout only. It does not show either example, verify a power rating or document a ZIMONAI test or supplier relationship.
+- Card `12% 48%`, desktop hero `39% 45%`, mobile hero `11% 52%`. Preserve the meter and the charger’s four ports. Selected for the knowledge hub on 21 December because the guide answers a specific packaging question using primary sources and published power splits.
+
 ## Sharp’s Kameyama Plant No. 2 — 18 December 2026
 
 - Local asset `src/assets/editorial-sharp-kameyama-plant-2.jpg` (1800 × 1350 JPEG). Mj-bird photographed Sharp's Kameyama Plant No. 2 in Mie on 13 August 2016. [Creator's file page](https://commons.wikimedia.org/wiki/File:SHARP_Kameyama_Plant_No2,.jpg) and [original 3264 × 2448 JPEG](https://upload.wikimedia.org/wikipedia/commons/5/5d/SHARP_Kameyama_Plant_No2%2C.jpg) checked and downloaded 18 December 2026. Original SHA-1 `daf0e299a82d812dd855a43df6e57185142b2ca5`.

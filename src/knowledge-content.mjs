@@ -7,6 +7,100 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: which wattage belongs in an EU Common Charger logo when the box and one port differ?
+  // Which supplies qualify and when? Which port sets the rating? What changes under shared capacity?
+  // How does a dynamic boost affect the figure? What should a buyer verify before approving print?
+  {
+    "id": "knowledge-eu-common-charger-logo-wattage",
+    "key": "euCommonChargerLogo",
+    "contentType": "industry-knowledge",
+    "slug": "knowledge/eu-common-charger-logo-wattage",
+    "category": "certification-market-access",
+    "products": [
+      "charger",
+      "power-adapter",
+      "gan-charger"
+    ],
+    "markets": [
+      "european-union"
+    ],
+    "featured": true,
+    "featuredReviewedThrough": "2026-12-21",
+    "keywords": {
+      "en": [
+        "Common Charger logo wattage",
+        "USB-C shared capacity",
+        "dynamic external power supply"
+      ],
+      "zh-tw": [
+        "歐盟通用充電器標誌",
+        "多孔充電器功率分配",
+        "保證輸出功率"
+      ],
+      "zh-cn": [
+        "欧盟通用充电器标志",
+        "多口充电器功率分配",
+        "保证输出功率"
+      ]
+    },
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "image": "/assets/editorial-eu-common-charger-logo.jpg",
+    "imageWidth": 1920,
+    "imageHeight": 1080,
+    "imageCrop": {
+      "card": "12% 48%",
+      "article": "39% 45%",
+      "mobile": "11% 52%"
+    },
+    "photo": {
+      "photographer": "OnionBulb",
+      "page": "https://commons.wikimedia.org/wiki/File:ACadapterJUP44100j5createPDCharger20210905TestPD.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "EUR-Lex",
+        "title": "Regulation (EU) 2025/2052 · Article 10, application dates",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2052/oj/eng#art_10"
+      },
+      {
+        "publisher": "EUR-Lex",
+        "title": "Annex III, point 1(4) · Wattage in the Common Charger logo",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2052/oj/eng#anx_III"
+      },
+      {
+        "publisher": "EUR-Lex",
+        "title": "Annex II, points 3 and 5 · Interoperability, exemptions and marking",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2052/oj/eng#anx_II"
+      },
+      {
+        "publisher": "EUR-Lex",
+        "title": "Annex I · Dynamic supplies and shared capacity",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2052/oj/eng#anx_I"
+      },
+      {
+        "publisher": "Belkin",
+        "title": "WCH003dq2MWH-B6 · Single and dual USB-C outputs",
+        "url": "https://www.belkin.com/p/dual-usb-c-gan-wall-charger-68w-plus-usb-c-cable/WCH003dq2MWH-B6.html"
+      },
+      {
+        "publisher": "Apple",
+        "title": "iPhone User Guide · Recommended third-party power adapter ratings",
+        "url": "https://support.apple.com/en-ie/guide/iphone/iph8c1e31583/27/ios/27"
+      },
+      {
+        "publisher": "European Commission",
+        "title": "Common Charger logo artwork guidance · November 2025 (PDF)",
+        "url": "https://energy-efficient-products.ec.europa.eu/document/download/704e60fe-512c-4feb-8146-719e05ab5fdc_en?filename=CommonChargerLogo_do_do_not.pdf"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY-SA 4.0 · OnionBulb’s photograph and its crops",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
   // Search intent: when could Sharp's Kameyama Plant No. 2 supply Renesas power chips?
   // Related questions: what does ¥85 billion buy? Why use an LCD plant? What changes for 300 mm production?
   // How does handover differ from opening? What would justify revising a MOSFET delivery schedule?
@@ -2781,8 +2875,6 @@ export const knowledgeArticleSpecs = [
     "european-union",
     "global"
   ],
-  "featured": true,
-  "featuredReviewedThrough": "2026-12-18",
   "keywords": {
     "en": [
       "Infineon Villach 300mm GaN",
@@ -5976,6 +6068,54 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      euCommonChargerLogo: {
+        "topic": "EU charger labelling",
+        "published": "21 December 2026",
+        "readTime": "3 min read",
+        "title": "Which wattage goes in the EU Common Charger logo?",
+        "description": "A 68 W charger can top out at 60 W on one port.",
+        "imageAlt": "A red USB cable runs from a four-port j5create charger to a USB power meter.",
+        "imageCaption": "A j5create charger illustrates the port layout. The examples below concern other products. Photo by OnionBulb, 5 September 2021, via Wikimedia Commons. Resized, compressed and cropped under CC BY-SA 4.0.",
+        "answer": "The EU Common Charger logo tells a shopper how much power an interoperable external power supply can offer through one port. The marking rule applies from 14 December 2028 [[source:1]]. Compare the nameplate ratings of the USB-C and USB-PD ports and use the highest individual value. Dynamic supplies use guaranteed output power instead [[source:2]]. A carton may quote a higher total for two devices. For buyers approving artwork, the most useful line on a supplier’s power table identifies the port and operating mode behind the logo. In ZIMONAI’s view, comparing that row with the two-device split can catch an overstated laptop charging claim before the box goes to print.",
+        "takeaways": [
+          "The logo applies to interoperable supplies. A USB-C socket alone does not establish eligibility.",
+          "On a shared charger, a second device can change how much power the first one receives.",
+          "A brief peak on a power meter tells you little about what a dynamic supply can sustain."
+        ],
+        "sections": [
+          {
+            "title": "Check where and when the mark belongs",
+            "paragraphs": [
+              "Commission Regulation (EU) 2025/2052 was published on 24 November 2025. The marking requirements discussed here apply from 14 December 2028. Buyers planning packaging in advance should distinguish that date from publication [[source:1]].",
+              "Ask which provision of Annex II covers the exact adapter. For instance, a supply with a nameplate output above 100 W is exempt from the duty to be interoperable. That exemption alone says nothing about whether the design actually qualifies. Check that a USB-C or USB-PD port offers the highest individual output and that none of those ports has a captive cable. These are two of the design checks in point 3 [[source:3]].",
+              "Compare the logo on the nameplate or housing with the packaging, manual and manufacturer’s public website [[source:3]]. Measure the logo on the print proof. Annex III sets two minimum heights [[source:2]]. Allow at least 5 mm on the nameplate. The housing, box and manual each require at least 7 mm. The artwork guide keeps the digits next to the W, as in 60W [[source:7]]."
+            ]
+          },
+          {
+            "title": "Why a 68 W box could carry a 60W logo",
+            "paragraphs": [
+              "Belkin lists up to 60 W with one USB-C device connected to its 68 W dual-port charger. With two devices, the published split is up to 50 W for a laptop or tablet and 18 W for a phone [[source:5]]. The laptop loses 10 W of available power in that pairing, even as the combined figure rises.",
+              "Suppose the nameplate of an interoperable, non-dynamic supply confirms the same figures. With 60 W as the highest individual USB-C port rating, the logo reads 60W [[source:2]]. The higher figure on the box describes both ports together. Promising full laptop power while the phone charges would contradict the published split.",
+              "Ports share capacity when their individual ratings add up to more than they can supply together [[source:4]]. Annex II calls for individual port markings and a graphic showing the combined maximum for shared USB-PD ports [[source:3]]. Ask the supplier for the split on the two ports your customer will use."
+            ]
+          },
+          {
+            "title": "When a 60 W maximum could mean 40W",
+            "paragraphs": [
+              "Time matters even with one device connected. A dynamic supply is designed to deliver its maximum for only a few minutes before settling at a lower level it can maintain indefinitely [[source:4]]. The word “dynamic” in a description of how ports share power does not establish that behaviour.",
+              "Apple’s recommendations for third-party adapters for the iPhone 17 list 40 W sustained and 60 W maximum [[source:6]]. If an eligible dynamic model’s file confirms 40 W as its guaranteed output, the logo reads 40W [[source:2]]. Apple’s figures describe a recommendation. The supplier still has to identify the rating of the model on order.",
+              "For a useful sample review, keep the output record running beyond the initial boost at the specified load. A drop after several minutes and a drop when another cable is connected point to different questions for the engineer. Record the time and the connected devices together."
+            ]
+          }
+        ],
+        "checklist": [
+          "Match the model and revision on the order, nameplate drawing and power allocation table.",
+          "Mark the row used for the logo. Record each port alone, the simultaneous combinations sold to customers and any guaranteed dynamic rating.",
+          "Ask the supplier for a revised allocation table after any change to the power-sharing firmware.",
+          "Check the print proof at actual size. Keep the number next to W without a space and preserve the official type and contrast."
+        ],
+        "limitsText": "Reviewed 21 December 2026. Both calculations illustrate how to read the rule. Neither source establishes EU conformity for a specific product. The suggested sample review is an editorial recommendation and does not replace the prescribed tests."
+      },
       renesasSharpKameyama: {
         "topic": "Power semiconductors in Japan",
         "published": "18 December 2026",
@@ -11109,6 +11249,54 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      euCommonChargerLogo: {
+        "topic": "歐盟充電器標示",
+        "published": "2026 年 12 月 21 日",
+        "readTime": "約 3 分鐘",
+        "title": "歐盟通用充電器標誌該填幾瓦？",
+        "description": "雙孔合計 68 W，單孔最高 60 W。買家審包裝稿時，該用哪個數字？",
+        "imageAlt": "紅色充電線連接白色四孔充電器與 USB 功率計。",
+        "imageCaption": "圖中的 j5create 充電器僅供辨認插孔，與文中範例機種不同。照片攝於 2021 年 9 月 5 日，取自維基共享資源。縮圖、壓縮、裁切均沿用 CC BY-SA 4.0 授權。",
+        "answer": "歐盟通用充電器標誌用來說明單孔能提供幾瓦，適用於符合互通性要求的外接式電源供應器。標示規定自 2028 年 12 月 14 日起適用。[[source:1]]一般機種取銘牌上單一 USB-C 或 USB-PD 連接埠的最高額定功率。動態電源則採用保證輸出功率。[[source:2]]海外買家拿到包裝稿時，盒面醒目的瓦數可能是雙孔合計值。ZIMONAI 建議在功率分配表上圈出標誌採用的數字，再列出接上手機後，筆電還能分到幾瓦。兩者並排，買家就知道雙孔同時使用時，筆電能否達到包裝宣稱的瓦數。",
+        "takeaways": [
+          "先確認這款電源供應器符合互通性要求。光看 USB-C 插孔還不夠。",
+          "同時替兩台裝置充電，各孔能分到的功率可能跟單獨使用時不同。",
+          "功率計顯示的瞬間峰值，無法代表動態電源能持續供應的功率。"
+        ],
+        "sections": [
+          {
+            "title": "哪些機種要用這個標誌？",
+            "paragraphs": [
+              "歐盟執委會的第 2025/2052 號規則於 2025 年 11 月 24 日公布。第 10 條明訂，這項標示規定自 2028 年 12 月 14 日起適用。[[source:1]]規劃包裝時，先按預計上市時間確認適用規定。",
+              "附件二第 3 點列出互通性要求及其例外。[[source:3]]銘牌額定輸出功率超過 100 W 的機種可免除互通性要求。廠商若想使用標誌，仍須提出符合條件的依據。審圖時先確認最高單孔輸出來自 USB-C 或 USB-PD 連接埠，再看這些連接埠有沒有固定式充電線。這只是其中兩項條件。",
+              "核對銘牌或機殼、包裝、說明書及製造商公開網站的標誌。[[source:3]]送印前按實際尺寸量一次。附件三[[source:2]]規定銘牌上的標誌至少高 5 毫米，印在機殼、包裝、說明書上則至少高 7 毫米。歐盟執委會的製圖指引[[source:7]]也提醒，數字要緊貼字母 W，寫成「60W」。"
+            ]
+          },
+          {
+            "title": "雙孔合計 68 W，單孔最高 60 W",
+            "paragraphs": [
+              "Belkin 的產品頁[[source:5]]列出雙孔充電器的兩種用法。只接一台裝置時，單孔最高可達 60 W。筆電和手機一起充電時，筆電這孔最高 50 W，手機那孔最高 18 W。兩孔加起來正好是 68 W，筆電可用的功率上限卻少了 10 W。",
+              "把這組數字代入附件三。[[source:2]]假設機種符合互通性要求，採用一般供電設計，銘牌也確認單孔最高額定功率為 60 W，標誌就填「60W」。包裝如果另稱手機接上後筆電仍有 60 W，這份功率分配表就無法支持那句文案。",
+              "附件一[[source:4]]說明了共用功率的判斷方式。各孔單獨使用的額定功率加總，超過同時使用的總輸出上限，就屬於共用功率的設計。依附件二的標示規定，[[source:3]]除了各孔的最高功率，共用功率的 USB-PD 連接埠還要用圖示標明合計上限。"
+            ]
+          },
+          {
+            "title": "峰值同樣是 60 W，為何可能填 40W？",
+            "paragraphs": [
+              "另一個容易忽略的條件是時間。依照附件一的定義，[[source:4]]動態電源只能維持最高輸出幾分鐘，接著降到能長時間穩定供應的功率。型錄寫著「動態分配」，可能只是說明兩孔如何分電，還得看單孔持續供電的表現。",
+              "Apple 為 iPhone 17 列出的第三方電源轉接器建議規格，持續輸出為 40 W，最高輸出為 60 W。[[source:6]]假設買家採購的是符合互通性要求的動態電源，技術文件也確認保證輸出功率為 40 W，依附件三[[source:2]]就填「40W」。這項判斷需要該型號的文件，光憑手機廠的建議規格還不夠。",
+              "檢視樣品的測試紀錄時，留意功率下降的時間點。筆電單獨充電幾分鐘後就降功率，還是插上手機那一刻才降功率？請工程人員在功率曲線上註明負載條件與插拔時間，兩種情況就容易分辨。"
+            ]
+          }
+        ],
+        "checklist": [
+          "訂單、銘牌圖和功率分配表是否對應同一個型號和版本？",
+          "標誌上的數字取自哪一孔、哪種使用情境？動態機種的保證值列在哪裡？",
+          "手機和筆電同時充電時，各孔的電壓、電流、功率各是多少？",
+          "供應商若更新分配功率的韌體，包裝稿和分配表是否一起複核？"
+        ],
+        "limitsText": "資料核對至 2026 年 12 月 21 日。兩組數字用來說明標示規則，實際機種是否符合歐盟規定仍須另行評估。樣品紀錄的判讀方式是編輯建議，正式測試須依適用規範辦理。"
+      },
       renesasSharpKameyama: {
         "topic": "日本功率半導體",
         "published": "2026 年 12 月 18 日",
@@ -16203,6 +16391,54 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      euCommonChargerLogo: {
+        "topic": "欧盟充电器标识",
+        "published": "2026 年 12 月 21 日",
+        "readTime": "约 3 分钟",
+        "title": "欧盟通用充电器标志该标多少瓦？",
+        "description": "双口合计 68 W，单口最高 60 W，包装标志用哪个数值？",
+        "imageAlt": "白色四口充电器通过红色线缆接入 USB 功率计。",
+        "imageCaption": "图中是 j5create 多口充电器，仅用于展示接口布局，与下文举例的产品无关。照片拍摄于 2021 年 9 月 5 日，来自维基共享资源。缩放、压缩、裁剪后的照片沿用 CC BY-SA 4.0 许可。",
+        "answer": "欧盟通用充电器标志用瓦数表示符合互操作性要求的外部电源能为单台设备提供多大功率。这项规定自 2028 年 12 月 14 日起适用。[[source:1]]常规机型取铭牌上单个 USB-C 或 USB-PD 接口的最高额定输出功率。动态电源另有规定，标志采用保证输出功率。[[source:2]]采购多口充电器时，报价单上的总功率很难说明笔记本电脑能分到多少瓦。ZIMONAI 建议对照包装卖点审核标志。让供应商按实际接入设备的组合列出各接口的功率，就能发现哪些单口参数被误写成了同时充电时的承诺。",
+        "takeaways": [
+          "确认产品是否符合通用充电器的条件，接口外形只是判断依据之一。",
+          "双口同时使用时，整机输出可能增加，笔记本电脑分到的功率反而会下降。",
+          "审核动态电源的标志时，重点看厂家承诺能持续提供的功率。"
+        ],
+        "sections": [
+          {
+            "title": "适用范围决定包装方案",
+            "paragraphs": [
+              "欧盟委员会于 2025 年 11 月 24 日在欧盟官方公报上公布了第 2025/2052 号法规。根据第 10 条，本文讨论的标志要求从 2028 年 12 月 14 日起适用。[[source:1]]提前备货的买家需要考虑产品投放欧盟市场的时间。",
+              "以铭牌额定输出功率超过 100 W 的外部电源为例，附件二第 3 点豁免了这类产品的互操作性义务。[[source:3]]如果厂家仍打算使用标志，就要说明产品符合哪些条件。例如，最高单口输出应由 USB-C 或 USB-PD 接口提供，这些接口也不得带有固定连接的线缆。具体要求还要对照附件全文。",
+              "核准数值后，对照铭牌或外壳、包装、说明书和制造商公开网站上的标志。[[source:3]]按附件三[[source:2]]的规定，标志印在铭牌上，高度至少为 5 毫米。印在外壳、包装、说明书上，高度至少为 7 毫米。欧盟委员会的制图指南[[source:7]]要求数字紧挨字母 W。打样时还要检查标志与底色的对比度。"
+            ]
+          },
+          {
+            "title": "接上手机，笔记本电脑少了 10 W",
+            "paragraphs": [
+              "Belkin 的一款双口充电器标称 68 W。产品页[[source:5]]列出了两种用法。单独接一台设备，最高输出为 60 W。笔记本电脑和手机一起充电，电脑最多分到 50 W，手机最多分到 18 W。两项相加刚好是 68 W。",
+              "假设一款符合互操作性要求的常规电源采用这套分配方案，铭牌确认最高单口额定输出为 60 W，按附件三[[source:2]]应在标志中填入“60W”。如果采购合同还要求双口同时使用时给电脑留出 60 W，这套方案就差了 10 W。",
+              "附件一[[source:4]]给出了判断功率共享的方法。先算各接口单独使用时的额定功率之和，再看结果是否高于同时使用时的最大总功率。前者更高就说明这些接口共享功率。根据附件二，[[source:3]]除了标出各接口的功率上限，共享功率的 USB-PD 接口还要通过图示注明合计上限。"
+            ]
+          },
+          {
+            "title": "最高输出 60 W，为何标 40W？",
+            "paragraphs": [
+              "只接一台设备，几分钟后输出就回落，这时要查供电设计。附件一[[source:4]]所说的动态电源只能维持几分钟的最大功率，随后按较低功率持续运行。厂家宣传的多口动态分配描述的是接口之间如何分配功率，单凭这句话还无法给电源归类。",
+              "苹果在 iPhone 17 的第三方电源适配器选购建议里分列了两个指标，持续输出 40 W，最高输出 60 W。[[source:6]]如果供应商的技术文件确认所购型号属于符合互操作性要求的动态电源，保证输出功率为 40 W，按附件三[[source:2]]就应标为“40W”。苹果的建议只提供了选配参数，具体型号的保证值要向厂家核实。",
+              "索取样品的功率曲线时，请厂家标明测试负载，再注明第二台设备接入的时刻。对照记录，才能分清功率回落是因为短时高功率输出结束，还是因为多个接口重新分配功率。"
+            ]
+          }
+        ],
+        "checklist": [
+          "核对包装文件、铭牌图纸、订单上的型号和版本。",
+          "在规格表中标明取值的接口及其工作模式，动态电源另列保证输出功率。",
+          "按承诺的设备组合记录每个接口的电压、电流、功率。",
+          "如果固件改变了双口分配方案，请复核包装文案及产品说明书。"
+        ],
+        "limitsText": "资料核对至 2026 年 12 月 21 日。文中以公开参数演示标志的取值方法，未对具体型号作出合规认定。样品记录的核对方法属于编辑建议，不能替代法规要求的测试。"
+      },
       renesasSharpKameyama: {
         "topic": "日本功率芯片制造",
         "published": "2026 年 12 月 18 日",
