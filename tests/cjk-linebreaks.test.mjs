@@ -8,6 +8,20 @@ function removeProtectionMarkup(value) {
   return stripCjkProtectionMarkup(value);
 }
 
+test('Micron packaging dates and process terms stay readable in both Chinese editions', () => {
+  const terms = {
+    'zh-tw': ['高頻寬記憶體', '先進封裝廠', '無塵室', '小量試產線', '奧奈達郡政府', '交貨日期', '碳化矽材料', '科技媒體', '散熱模組', '250 億美元', 'HBM 封裝廠'],
+    'zh-cn': ['高带宽内存', '先进封装厂', '洁净室', '小批量试产线', '奥奈达县政府', '时间表', '涉及', '碳化硅材料', '财报电话会议', '散热模组', '250 亿美元', 'HBM 封装厂']
+  };
+  for (const [locale, words] of Object.entries(terms)) {
+    for (const term of [...words, '美光', 'Wolfspeed', 'Thingreenline4546']) {
+      const html = protectCjkText(term + '。', locale);
+      assert.ok(html.includes('>' + term + '。</span>'), locale + ': ' + term);
+      assert.equal(removeProtectionMarkup(html), term + '。');
+    }
+  }
+});
+
 test('US maritime suspension preserves native fee and deadline vocabulary', () => {
   const terms = {"zh-tw":["美國貿易代表署","聯邦公報","對中","船舶收費","暫停期","海運措施","海運服務費","港口設備","附加關稅","貨物裝卸設備","美東時間","支付義務","政府收費","政府費用","費用分攤","造船業","造船能力","航商","承運方","訂艙","到港","觸發條件","最終公告","洛杉磯港","延長","續停","跨年交貨","公告日","生效日","截止時間","商業中斷","成本變數","岸橋","美中磋商","報價假設","書面決定", "車輛運輸船", "不確定性", "兩個月", "更長"],"zh-cn":["美国贸易代表办公室","联邦公报","涉华","船舶收费","暂停期","海运措施","海运服务费","港口设备","附加关税","货物装卸设备","美东时间","付款责任","政府收费","政府费用","成本分担","造船业","造船能力","船公司","承运方","订舱","到港","触发条件","最终决定","洛杉矶港","延长","跨年交付","发布日期","生效日期","截止时间","商业中断","成本依据","岸桥","美中磋商","报价前提","书面决定", "车辆运输船", "不确定性", "两个月", "更长"]};
   for (const [locale, words] of Object.entries(terms)) for (const term of [...words, 'USTR', 'Section 301', 'FreightWaves', 'Downtowngal']) {

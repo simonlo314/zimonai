@@ -7,6 +7,86 @@ export const knowledgeCategoryDefinitions = [
 ];
 
 export const knowledgeArticleSpecs = [
+  // Search intent: when will Micron's Marcy plant support HBM supply for AI servers?
+  // What starts in 2028? Why lease from Wolfspeed? Why do the county and Micron cite different years?
+  // Where do Clay wafers fit? What can samples tell a cooling designer before a volume order?
+  {
+    "id": "knowledge-micron-marcy-hbm-packaging",
+    "key": "micronMarcyHbm",
+    "contentType": "current-affairs",
+    "slug": "knowledge/micron-marcy-hbm-packaging",
+    "category": "factory-onsite",
+    "products": [
+      "general"
+    ],
+    "markets": [
+      "united-states"
+    ],
+    "keywords": {
+      "en": [
+        "Micron Marcy HBM packaging",
+        "Wolfspeed pilot line",
+        "New York memory production timeline"
+      ],
+      "zh-tw": [
+        "美光紐約州封裝廠",
+        "高頻寬記憶體試產",
+        "馬西廠供貨時程"
+      ],
+      "zh-cn": [
+        "美光纽约州先进封装",
+        "HBM 产能释放",
+        "马西试产线"
+      ]
+    },
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "image": "/assets/editorial-micron-taichung.jpg",
+    "imageWidth": 1800,
+    "imageHeight": 1350,
+    "imageCrop": {
+      "card": "42% 32%",
+      "article": "44% 39%",
+      "mobile": "39% 35%"
+    },
+    "photo": {
+      "photographer": "Thingreenline4546",
+      "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sources": [
+      {
+        "publisher": "Micron",
+        "title": "Marcy advanced packaging investment and production targets · 17 Dec 2026",
+        "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory"
+      },
+      {
+        "publisher": "Wolfspeed",
+        "title": "Micron collaboration and cleanroom lease · 17 Dec 2026",
+        "url": "https://www.wolfspeed.com/company/news-events/news/micron-and-wolfspeed-announce-600-million-strategic-collaboration/"
+      },
+      {
+        "publisher": "Oneida County",
+        "title": "Marcy Nanocenter operating timetable · 17 Dec 2026",
+        "url": "https://oneidacountyny.gov/news/picente-announces-historic-25-billion-micron-investment-at-marcy-nanocenter/"
+      },
+      {
+        "publisher": "Micron",
+        "title": "Fiscal Q1 2027 prepared remarks, pp. 5–6 · 17 Dec 2026",
+        "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=5"
+      },
+      {
+        "publisher": "Tom’s Hardware",
+        "title": "New York’s HBM packaging plans · 17 Dec 2026",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs"
+      },
+      {
+        "publisher": "Creative Commons",
+        "title": "CC BY-SA 4.0 · Photograph and responsive crops",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
   // Search intent: which wattage belongs in an EU Common Charger logo when the box and one port differ?
   // Which supplies qualify and when? Which port sets the rating? What changes under shared capacity?
   // How does a dynamic boost affect the figure? What should a buyer verify before approving print?
@@ -25,7 +105,7 @@ export const knowledgeArticleSpecs = [
       "european-union"
     ],
     "featured": true,
-    "featuredReviewedThrough": "2026-12-21",
+    "featuredReviewedThrough": "2026-12-24",
     "keywords": {
       "en": [
         "Common Charger logo wattage",
@@ -6068,6 +6148,55 @@ export const knowledgeContent = {
       editorialCredit: 'Produced by the ZIMONAI Editorial Desk at Zhimengwan Technology.'
     },
     articles: {
+      micronMarcyHbm: {
+        "topic": "Memory manufacturing",
+        "published": "24 December 2026",
+        "readTime": "3 min read",
+        "title": "Micron plans a $25 billion HBM packaging plant in New York",
+        "description": "Micron targets a pilot line in Marcy by 2028 and HBM production support in 2031.",
+        "imageAlt": "A blue Micron sign on a white factory building behind trees in Taichung, Taiwan.",
+        "imageCaption": "Micron’s Taichung fab in Taiwan, photographed on 24 November 2023. This archival view shows a different site from the proposed Marcy plant. Photo by Thingreenline4546 via Wikimedia Commons. Resized, compressed and cropped under CC BY-SA 4.0.",
+        "labels": {
+          "summary": "News summary",
+          "checklist": "What to watch next",
+          "limits": "What remains unknown"
+        },
+        "answer": "Micron announced plans on December 17, 2026, to invest $25 billion in its first US advanced packaging plant for high-bandwidth memory (HBM). It expects the new site in Marcy, New York, to support production in 2031. A nearby pilot line in space Micron will lease from Wolfspeed is due by 2028 [[source:1]]. What matters for AI server buyers is how much testing can happen in those intervening years. ZIMONAI sees a chance to qualify new designs earlier, but the announcements give no delivery date for customers.",
+        "takeaways": [
+          "Micron plans to start small in an existing cleanroom while it develops the new site.",
+          "Oneida County lists 2030 for operations. Micron cites 2031 for support of HBM production.",
+          "The deal with Wolfspeed includes work on heat management for advanced packaging."
+        ],
+        "sections": [
+          {
+            "title": "A pilot line next door",
+            "paragraphs": [
+              "The first samples could come from a building that already stands in Marcy. Wolfspeed will lease Micron part of its Mohawk Valley cleanroom for development and sampling. The agreement also covers land for the larger plant next door [[source:2]].",
+              "The companies value their collaboration at $600 million. That figure includes a $200 million equity investment by Micron, the leases and joint development. One project will explore how 300 mm silicon carbide technology can help manage heat in advanced packages [[source:2]]."
+            ]
+          },
+          {
+            "title": "Three dates for one town",
+            "paragraphs": [
+              "By 2028, Micron aims to have a low-volume pilot line in the leased space. For the new facility, Oneida County expects operations to begin in 2030 [[source:3]]. Micron puts support for HBM production around 2031 [[source:1]]. The county leaves open which operations would start first.",
+              "There is a second reason to read the dates closely. Micron also expects initial wafer output in 2030 at its first New York fab in Clay [[source:4]]. Under that plan, Clay would fabricate memory wafers and Marcy would handle packaging. As Tom’s Hardware notes, having both stages nearby could spare wafers an overseas trip for packaging [[source:5]]."
+            ]
+          },
+          {
+            "title": "What a sample can tell a server designer",
+            "paragraphs": [
+              "Consider a team deciding whether to reuse a cooling system for its next AI server. A sample with the intended memory stack could help engineers measure temperatures and revise the design before ordering hardware. That test says little about how many finished units a factory can ship each week.",
+              "In ZIMONAI’s view, the useful question is whether samples arrive while the team can still change the cooling system. A later sample may help the next server design even if it misses the current one. Buyers scheduling a rollout need a separate commitment on volume and timing."
+            ]
+          }
+        ],
+        "checklist": [
+          "When will the pilot line send its first samples to customers?",
+          "Which tests will carry over when production moves to the new building?",
+          "When will Micron quote shipment volumes for a specific HBM generation from Marcy?"
+        ],
+        "limitsText": "As of December 24, 2026, the announcements leave the first customer shipment and monthly output open. A pilot could bring design decisions forward. The first sign of a change in supply would be a delivery commitment for a named product."
+      },
       euCommonChargerLogo: {
         "topic": "EU charger labelling",
         "published": "21 December 2026",
@@ -11249,6 +11378,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙灣科技編輯部製作。'
     },
     articles: {
+      micronMarcyHbm: {
+        "topic": "美國記憶體封裝",
+        "published": "2026 年 12 月 24 日",
+        "readTime": "約 3 分鐘",
+        "title": "美光擬斥資 250 億美元在紐約州興建 HBM 封裝廠",
+        "description": "美光規劃先租無塵室試產，新廠預計 2031 年支援生產。",
+        "imageAlt": "美光台中廠白色外牆上的藍色招牌，前方有樹木與公車站。",
+        "imageCaption": "資料照片為美光台中廠，與紐約州新廠分屬不同廠區。Thingreenline4546 於 2023 年 11 月 24 日拍攝，取自維基共享資源。縮圖、壓縮與裁切後沿用 CC BY-SA 4.0 授權。",
+        "labels": {
+          "summary": "新聞摘要",
+          "checklist": "接下來值得觀察",
+          "limits": "尚待確認的事項"
+        },
+        "answer": "美光於 2026 年 12 月 17 日宣布，選定紐約州馬西為廠址，計畫斥資 250 億美元，興建美光在美國的首座高頻寬記憶體（HBM）先進封裝廠。新廠預計於 2031 年支援生產，美光會先向鄰近的 Wolfspeed 租用無塵室，目標是在 2028 年底前建好小量試產線 [[source:1]]。對 AI 伺服器廠來說，更值得注意的是樣品能否趕上新機種的散熱測試。ZIMONAI 認為，若能在設計定案前發現散熱問題，採購團隊就有時間調整零組件規格。至於新廠何時能按訂單交貨，美光尚未公布。",
+        "takeaways": [
+          "美光打算租用現成的無塵室，讓研發團隊提早試做、送樣。",
+          "地方政府預估新廠在 2030 年開始營運，美光則把支援 HBM 生產的時間訂在 2031 年。",
+          "雙方還要研究如何利用碳化矽，改善先進封裝的散熱效果。"
+        ],
+        "sections": [
+          {
+            "title": "先租無塵室，再蓋新廠",
+            "paragraphs": [
+              "美光在馬西選了兩處相鄰的廠址。依雙方的合作公告 [[source:2]]，美光將租用 Wolfspeed 莫霍克谷廠的部分無塵室，讓研發團隊試做樣品。美光也將租下一旁的土地，興建兼顧研發與量產的封裝廠。",
+              "根據 Wolfspeed 的說明 [[source:2]]，合作金額為 6 億美元，涵蓋租約、共同研發，以及美光對 Wolfspeed 的 2 億美元股權投資。雙方將研究如何利用 300 毫米碳化矽材料，改善先進封裝的散熱效果。"
+            ]
+          },
+          {
+            "title": "為何會有三個年份？",
+            "paragraphs": [
+              "美光規劃最晚在 2028 年設好試產線。至於隔壁的新廠，奧奈達郡政府預估 2030 年開始營運，但沒說最先啟用哪一道製程 [[source:3]]。美光自己提出的時程，則是 2031 年開始支援 HBM 生產 [[source:1]]。",
+              "美光在紐約州克萊的首座晶圓廠，也預計在 2030 年產出首批晶圓 [[source:4]]。科技媒體 Tom’s Hardware 指出 [[source:5]]，若當地能同時承接晶圓製造與封裝，就能省去晶圓送往海外封裝的往返運輸。"
+            ]
+          },
+          {
+            "title": "樣品趕得上哪一代伺服器？",
+            "paragraphs": [
+              "假設伺服器廠想沿用上一代的散熱模組，工程師需要拿到符合新規格的樣品，才能實測溫度。設計定案前若發現過熱，團隊還有機會換零件，重新估算成本。等到備料後才拿到樣品，這次測試可能就只趕得上下一代機種。",
+              "依 ZIMONAI 的判讀，試產線最先影響的是設計選擇。至於伺服器何時能整批出貨，採購端還需要美光確認每週能交付多少顆指定規格的記憶體。"
+            ]
+          }
+        ],
+        "checklist": [
+          "馬西試產線何時能把第一批樣品交給客戶？",
+          "從試產線移到新廠後，哪些測試結果可以沿用？",
+          "美光何時會公布各款 HBM 的出貨量與交期？"
+        ],
+        "limitsText": "截至 2026 年 12 月 24 日，公開資料尚未列出馬西廠的月產量與首批交貨日期。提早送樣有機會讓新設計趕上產品開發時程，供貨是否增加，則要看後續接單與交貨情形。"
+      },
       euCommonChargerLogo: {
         "topic": "歐盟充電器標示",
         "published": "2026 年 12 月 21 日",
@@ -16391,6 +16569,55 @@ export const knowledgeContent = {
       editorialCredit: '本文由 ZIMONAI｜智蒙湾科技编辑部制作。'
     },
     articles: {
+      micronMarcyHbm: {
+        "topic": "美国先进封装",
+        "published": "2026 年 12 月 24 日",
+        "readTime": "约 3 分钟",
+        "title": "美光拟在纽约州投建 250 亿美元 HBM 封装厂",
+        "description": "美光拟先租用洁净室试产，纽约州新厂预计 2031 年支持生产。",
+        "imageAlt": "从路边望向美光台中工厂，树冠上方可以看到蓝色的美光标志。",
+        "imageCaption": "图为美光台中厂，拍摄地点并非纽约州。资料照片由 Thingreenline4546 摄于 2023 年 11 月 24 日，来自维基共享资源。缩放、压缩和裁剪后仍按 CC BY-SA 4.0 许可使用。",
+        "labels": {
+          "summary": "新闻摘要",
+          "checklist": "后续看点",
+          "limits": "尚未明确的信息"
+        },
+        "answer": "美光计划投资 250 亿美元，在纽约州马西建设该公司在美国的首座高带宽内存（HBM）先进封装厂。按美光于 2026 年 12 月 17 日公布的安排，新厂预计从 2031 年起支持 HBM 生产。美光还将租用附近的洁净室，争取在 2028 年底前建成小批量试产线 [[source:1]]。对服务器厂商而言，值得关注的是样品能否赶上新机型的散热测试。ZIMONAI 认为，提前送样有助于采购团队尽早选定散热方案，批量备货还要等美光明确供货数量和交期。",
+        "takeaways": [
+          "美光将借助 Wolfspeed 现有的厂房开展研发和试产，另租相邻地块建设新厂。",
+          "当地政府预计新厂将于 2030 年投入运营，美光给出的 HBM 生产节点则在 2031 年。",
+          "美光与 Wolfspeed 还将研究如何利用碳化硅解决先进封装的散热问题。"
+        ],
+        "sections": [
+          {
+            "title": "新厂旁边先建一条试产线",
+            "paragraphs": [
+              "按双方披露的租赁方案 [[source:2]]，美光将租下 Wolfspeed 莫霍克谷工厂的部分洁净室，用来开发封装工艺和制作样品。美光计划在这里搭建试产线，另租相邻地块建设新厂，承担后续的量产任务。",
+              "据双方公告 [[source:2]]，合作总额为 6 亿美元，其中包括美光对 Wolfspeed 的 2 亿美元股权投资。合作还涉及场地租赁和联合研发，双方将研究如何利用 300 毫米碳化硅材料改善先进封装的散热性能。"
+            ]
+          },
+          {
+            "title": "投运时间和生产计划相差一年",
+            "paragraphs": [
+              "奥奈达县政府预计新厂将于 2030 年开始运营，公告没有列出首批启动的业务 [[source:3]]。据美光财报电话会议发言稿 [[source:4]]，马西新厂预计在 2031 年前后开始支持高带宽内存生产。",
+              "美光在纽约州克莱的首座晶圆厂也有一份时间表。公司预计首批晶圆将在 2030 年下线 [[source:4]]。据科技媒体 Tom’s Hardware 分析 [[source:5]]，如果晶圆在纽约州内就能完成封装，厂商就可以省去将晶圆运到海外加工再运回来的环节。"
+            ]
+          },
+          {
+            "title": "送样时间如何影响散热方案？",
+            "paragraphs": [
+              "以一款计划沿用原有散热模组的 AI 服务器为例，工程团队拿到新款内存样品后，可以测试满负荷运行时的温度。若发现现有模组散热能力不足，产品定型前还有机会更换零件，采购人员也能重新询价。",
+              "ZIMONAI 认为，越早拿到样品，服务器厂商就越有机会在定型前调整设计。即便样品通过测试，要排出整批服务器的交付计划，仍需了解供应商每周能交付多少颗符合规格的内存芯片。"
+            ]
+          }
+        ],
+        "checklist": [
+          "马西试产线何时开始向客户送样？",
+          "新厂接手量产时，哪些测试需要重做？",
+          "美光何时会披露马西厂具体产品的供货量和交期？"
+        ],
+        "limitsText": "截至 2026 年 12 月 24 日，美光尚未在上述公告中明确马西厂的月产量和首批交货时间。试产有望提前解决设计问题，供货能否跟上服务器厂商的排产节奏，还要看后续的交付安排。"
+      },
       euCommonChargerLogo: {
         "topic": "欧盟充电器标识",
         "published": "2026 年 12 月 21 日",

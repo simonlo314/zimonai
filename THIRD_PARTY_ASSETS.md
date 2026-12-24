@@ -1,5 +1,11 @@
 # Third-party visual assets
 
+## Micron's Marcy HBM packaging plan — 24 December 2026
+
+- Local asset `src/assets/editorial-micron-taichung.jpg` (1800 × 1350 JPEG). [Thingreenline4546's photograph of Micron in Taichung, Taiwan](https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg) was taken on 24 November 2023. The photographer identifies it as their own work. [Original 4032 × 3024 JPEG](https://upload.wikimedia.org/wikipedia/commons/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg) downloaded on 24 December 2026, SHA-1 `4362b603bf4fcb546bb381a95e0b3eb83d4621c6`.
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The proportional resize, compression and display crops retain the same licence. All three editions credit the photographer, link the file and licence and state the location and edits. This archival company photograph shows a different site. It does not depict the planned New York facility or any ZIMONAI inspection. The joint announcement photo had no clear reuse grant and Micron's image gallery permits resizing only.
+- Knowledge card `42% 32%`, desktop article `44% 39%`, phone `39% 35%`. Keep the blue Micron name and the facade above the treeline in view. The EU charger guide remains the hub lead for its direct relevance to packaging approval and demonstrated reader interest.
+
 ## EU Common Charger logo wattage — 21 December 2026
 
 - Local asset `src/assets/editorial-eu-common-charger-logo.jpg` (1920 × 1080 JPEG). OnionBulb photographed a j5create JUP44100 charger connected to a USB meter on 5 September 2021. [Creator's file page](https://commons.wikimedia.org/wiki/File:ACadapterJUP44100j5createPDCharger20210905TestPD.jpg) and [original 4032 × 2268 JPEG](https://upload.wikimedia.org/wikipedia/commons/7/78/ACadapterJUP44100j5createPDCharger20210905TestPD.jpg) checked and downloaded on 21 December 2026. Original SHA-1 `cd0efb53df1aa1c5a5c2411039fc83748d6863a3`.
